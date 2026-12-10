@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Abdallah Mohamed — Graphic Designer</title>
-<meta name="claude:search" content="A single-page creative portfolio for an independent graphic designer, built like a white gallery with gray type and red accents. Visitors see the designer's photo and name, filter work by social media, branding and printing, open full-screen project stories, read about the designer and send a project enquiry. Oversized Swiss-style typography, a cinematic preloader, custom cursor and scroll-driven motion.">
+<meta name="claude:search" content="A single-page creative portfolio for an independent graphic designer, built like a white gallery with gray type and blue accents. Visitors see the designer's photo and name, filter work by social media, branding and printing, open project stories that explain the thinking behind each design, browse a wall of client logos and send a project enquiry. Oversized Swiss-style typography, a cinematic preloader, custom cursor and scroll-driven motion.">
 <meta name="description" content="Abdallah Mohamed — Independent Graphic Designer & Visual Creative. Social media, branding and printing.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -13,9 +13,9 @@
 /* VOICE: confident, editorial, gallery-quiet so the artwork speaks
    IDEA: a printed exhibition catalogue that moves — black rooms, white walls, red signal
    PICTURE: the name itself as a monumental type sculpture, then the work at full colour
-   COLOUR+TYPE: white #FFF + soft #F3F3F3 grounds, gray ink #444, signal red #FF2020 · Space Grotesk / Inter / JetBrains Mono
+   COLOUR+TYPE: white #FFF + soft #F3F3F3 grounds, gray ink #444, accent blue #0f7ae2 · Space Grotesk / Inter / JetBrains Mono
    LAYOUT: alternating black/white bands, asymmetric 12-col grid, full-bleed moments */
-:root{/* --k = background, --w = gray text */--k:#FFFFFF;--w:#444444;--r:#FF2020;--c:#F3F3F3;--g:#8a8a8a;--disp:"Space Grotesk",system-ui,sans-serif;--body:"Inter",system-ui,sans-serif;--mono:"JetBrains Mono",ui-monospace,monospace;--ease:cubic-bezier(.77,0,.18,1);--out:cubic-bezier(.16,1,.3,1)}
+:root{/* --k = background, --w = gray text */--k:#FFFFFF;--w:#444444;--r:#0f7ae2;--c:#F3F3F3;--g:#8a8a8a;--disp:"Space Grotesk",system-ui,sans-serif;--body:"Inter",system-ui,sans-serif;--mono:"JetBrains Mono",ui-monospace,monospace;--ease:cubic-bezier(.77,0,.18,1);--out:cubic-bezier(.16,1,.3,1)}
 *{box-sizing:border-box;min-width:0}
 html{scroll-behavior:smooth;scroll-padding-top:0}
 body{margin:0;background:var(--k);color:var(--w);font:16px/1.6 var(--body);overflow-x:clip;-webkit-font-smoothing:antialiased}
@@ -72,7 +72,7 @@ img,svg{display:block;max-width:100%}
 .cur{position:fixed;left:0;top:0;width:12px;height:12px;margin:-6px 0 0 -6px;border-radius:50%;background:var(--r);pointer-events:none;z-index:300;display:grid;place-items:center;transition:width .35s var(--out),height .35s var(--out),margin .35s var(--out),background .3s;mix-blend-mode:normal}
 .cur span{font:500 10px/1.1 var(--mono);letter-spacing:.1em;color:#fff;opacity:0;transition:opacity .2s;text-align:center}
 .cur.big{width:96px;height:96px;margin:-48px 0 0 -48px}.cur.big span{opacity:1}
-.cur.btn{width:56px;height:56px;margin:-28px 0 0 -28px;background:rgba(255,32,32,.25);border:1px solid var(--r)}
+.cur.btn{width:56px;height:56px;margin:-28px 0 0 -28px;background:rgba(15,122,226,.18);border:1px solid var(--r)}
 .has-cur,.has-cur a,.has-cur button{cursor:none}
 @media (hover:none),(pointer:coarse){.cur{display:none}}
 #prog{position:fixed;top:0;left:0;height:2px;width:100%;background:var(--r);transform-origin:0 50%;transform:scaleX(0);z-index:120}
@@ -91,10 +91,10 @@ nav.top.hide{transform:translateY(-110%)}
 .menu-open .burger i:nth-child(1){top:23px;transform:rotate(45deg)}.menu-open .burger i:nth-child(2){top:23px;transform:rotate(-45deg)}
 #ov{position:fixed;inset:0;z-index:105;background:var(--k);color:var(--w);clip-path:circle(0 at calc(100% - 48px) 44px);transition:clip-path .9s var(--ease);display:flex;flex-direction:column;justify-content:center;padding:100px max(6vw,20px) 40px}
 .menu-open #ov{clip-path:circle(150% at calc(100% - 48px) 44px)}
-#ov a.big{display:block;font:700 clamp(52px,15vw,110px)/.95 var(--disp);letter-spacing:-.05em;overflow:hidden}
+#ov a.big{display:block;font:700 clamp(46px,13vw,100px)/.95 var(--disp);letter-spacing:-.05em;overflow:hidden}
 #ov a.big span{display:inline-block;transform:translateY(110%);transition:transform .8s var(--out)}
 .menu-open #ov a.big span{transform:none}
-#ov a.big:nth-child(2) span{transition-delay:.06s}#ov a.big:nth-child(3) span{transition-delay:.12s}#ov a.big:nth-child(4) span{transition-delay:.18s}
+#ov a.big:nth-child(2) span{transition-delay:.06s}#ov a.big:nth-child(3) span{transition-delay:.12s}#ov a.big:nth-child(4) span{transition-delay:.18s}#ov a.big:nth-child(5) span{transition-delay:.24s}
 #ov a.big:hover{color:var(--r)}
 #ov .ovf{margin-top:auto;display:flex;gap:20px;flex-wrap:wrap;color:var(--g)}
 @media(max-width:860px){.links{display:none}.burger{display:block}nav.menu-open{color:var(--w)!important}}
@@ -104,7 +104,7 @@ nav.top.hide{transform:translateY(-110%)}
 <nav class="top" id="nav" aria-label="Main">
   <a href="#top" class="wm" data-mag aria-label="AM — back to top">AM<i>.</i></a>
   <div class="links">
-    <a class="l" href="#work">Work</a><a class="l" href="#expertise">Expertise</a><a class="l" href="#about">About</a><a class="l" href="#contact">Contact</a>
+    <a class="l" href="#work">Work</a><a class="l" href="#expertise">Expertise</a><a class="l" href="#about">About</a><a class="l" href="#clients">Clients</a><a class="l" href="#contact">Contact</a>
     <a class="cta" href="#contact" data-mag>Let's talk <span aria-hidden="true">↗</span></a>
   </div>
   <button class="burger" id="burger" aria-label="Open menu" aria-expanded="false" aria-controls="ov"><i></i><i></i></button>
@@ -114,6 +114,7 @@ nav.top.hide{transform:translateY(-110%)}
     <a class="big" href="#work"><span>Work</span></a>
     <a class="big" href="#expertise"><span>Expertise</span></a>
     <a class="big" href="#about"><span>About</span></a>
+    <a class="big" href="#clients"><span>Clients</span></a>
     <a class="big" href="#contact"><span>Contact<i class="red" style="font-style:normal">.</i></span></a>
   </div>
   <div class="ovf mono"><span>Independent Graphic Designer</span><a href="#contact" class="red">Let's talk ↗</a></div>
@@ -147,30 +148,31 @@ nav.top.hide{transform:translateY(-110%)}
 .scrollcue i{width:1px;height:46px;background:rgba(0,0,0,.12);position:relative;overflow:hidden}
 .scrollcue i::after{content:"";position:absolute;left:0;top:-50%;width:1px;height:50%;background:var(--r);animation:cue 1.8s var(--ease) infinite}
 @keyframes cue{to{top:100%}}
-.hmid{position:relative;z-index:2;display:grid;grid-template-columns:minmax(0,1fr) min(26vw,380px);gap:3vw;align-items:end}
-.hph{position:relative;margin:0;aspect-ratio:4/5;background:#ececec;overflow:hidden;clip-path:inset(100% 0 0 0);transition:clip-path 1.4s var(--ease) .35s}
+.hmid{position:relative;display:grid;grid-template-columns:minmax(0,1fr) min(26vw,380px);gap:3vw;align-items:end}
+.hph{position:relative;margin:0;aspect-ratio:4/5;background:transparent;overflow:hidden;clip-path:inset(100% 0 0 0);transition:clip-path 1.4s var(--ease) .35s}
 .ready .hph{clip-path:inset(0)}
-.hph img{width:100%;height:100%;object-fit:cover;display:block;transform:scale(1.12);transition:transform 1.8s var(--out) .35s}
+.hph::before{content:"";position:absolute;left:13%;top:4%;width:76%;aspect-ratio:1;border-radius:50%;background:radial-gradient(circle at 35% 30%,#7cc0ff,#0f7ae2 45%,#04284f 100%);animation:bob 7s ease-in-out infinite}
+@keyframes bob{50%{transform:translateY(-10px)}}
+.hph img{position:relative;mix-blend-mode:multiply;width:100%;height:100%;object-fit:cover;object-position:50% 30%;display:block;transform:scale(1.12);transition:transform 1.8s var(--out) .35s}
 .ready .hph img{transform:none}
 .hph::after{content:"";position:absolute;left:0;bottom:14%;width:6px;height:30%;background:var(--r)}
-.hph .phe{position:absolute;inset:0;display:grid;place-items:center;align-content:center;gap:12px;color:#8a8a8a;text-align:center}
+.hph .phe{position:absolute;inset:0;z-index:1;background:#ececec;display:grid;place-items:center;align-content:center;gap:12px;color:#8a8a8a;text-align:center}
 .hph .phe svg{width:46%}
 .hph figcaption{position:absolute;right:10px;bottom:10px;background:#fff;color:var(--w);padding:6px 10px}
 .spin{animation:spin 18s linear infinite}@keyframes spin{to{transform:rotate(360deg)}}
-@media(max-width:860px){.hero .bgart .sh:not([data-d="30"]){display:none}.hmid{grid-template-columns:minmax(0,1fr);margin-top:36px}.hph{width:min(78%,340px);margin-top:22px}.hero .bgart .sh[data-d="30"]{top:auto!important;bottom:36%;right:4%!important;width:38vw!important}.hbot{grid-template-columns:minmax(0,1fr)}.hname .ln:nth-child(2){padding-left:0}.htop .hide-m{display:none}}
+@media(max-width:860px){.hero .bgart .sh:not([data-d="30"]){display:none}.hmid{grid-template-columns:minmax(0,1fr);margin-top:36px}.hph{width:min(78%,340px);margin-top:22px}.hbot{grid-template-columns:minmax(0,1fr)}.hname .ln:nth-child(2){padding-left:0}.htop .hide-m{display:none}}
 </style>
 <section class="hero dark wrap" id="hero" data-bg="dark">
   <div class="bgart" aria-hidden="true" id="hart">
     <div class="hline" style="left:0;right:0;top:34%;height:1px"></div>
     <div class="hline" style="top:0;bottom:0;left:62%;width:1px"></div>
-    <div class="sh" data-d="30" style="right:23%;top:13%;width:min(17vw,240px);aspect-ratio:1;border-radius:50%;background:radial-gradient(circle at 35% 30%,#ff5a3c,#FF2020 45%,#5a0000 100%);opacity:.9;filter:saturate(1.1)"></div>
     <div class="sh" data-d="-18" style="right:24%;top:52%;width:min(14vw,180px);aspect-ratio:3/4;border:1px solid rgba(245,245,245,.35)"></div>
     <div class="sh" data-d="45" style="left:52%;top:23%;width:14px;height:14px;background:var(--w)"></div>
     <div class="sh spin" data-d="12" style="left:46%;bottom:5%;width:120px;height:120px">
-      <svg viewBox="0 0 120 120"><defs><path id="cp" d="M60,60 m-46,0 a46,46 0 1,1 92,0 a46,46 0 1,1 -92,0"/></defs><text fill="#999" style="font:500 9.5px var(--mono);letter-spacing:3px"><textPath href="#cp">INDEPENDENT CREATIVE · 2026 · </textPath></text><circle cx="60" cy="60" r="4" fill="#FF2020"/></svg>
+      <svg viewBox="0 0 120 120"><defs><path id="cp" d="M60,60 m-46,0 a46,46 0 1,1 92,0 a46,46 0 1,1 -92,0"/></defs><text fill="#999" style="font:500 9.5px var(--mono);letter-spacing:3px"><textPath href="#cp">INDEPENDENT CREATIVE · 2026 · </textPath></text><circle cx="60" cy="60" r="4" fill="#0f7ae2"/></svg>
     </div>
   </div>
-  <div class="htop mono"><span>Portfolio / Selected works</span><span class="hide-m">Independent creative</span><span>(26)</span></div>
+  <div class="htop mono"><span>Portfolio / Selected works</span><span class="hide-m">Qatar · Egypt · Saudi Arabia · UAE · Kuwait</span><span>(26)</span></div>
   <div>
     <div class="hmid">
     <h1 class="hname" id="hname" aria-label="Abdallah Mohamed."><span class="ln"><span>ABDALLAH</span></span><span class="ln"><span>MOHAMED<span class="red">.</span></span></span></h1>
@@ -257,7 +259,7 @@ nav.top.hide{transform:translateY(-110%)}
     <p>A selection of visual identities, campaigns, digital experiences, and creative experiments.</p>
   </div>
   <div class="filters" id="filters" role="group" aria-label="Filter projects"></div>
-  <p class="sample mono">Sample projects shown — swap in your own artwork in the PROJECTS list.</p>
+  <p class="sample mono">Project visuals and write-ups are placeholders — add images in work/&lt;project&gt;/ and edit the text in PROJECTS.</p>
   <div class="grid" id="grid"></div>
 </section>
 
@@ -331,6 +333,30 @@ nav.top.hide{transform:translateY(-110%)}
   </div>
 </section>
 
+<!-- ============ CLIENTS ============ -->
+<style>
+.clients{padding-block:clamp(90px,12vw,170px)}
+.chead{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,.75fr);gap:30px;align-items:end;margin-bottom:clamp(40px,6vw,80px)}
+.chead h2{margin:0;font:700 clamp(56px,10vw,170px)/.84 var(--disp);letter-spacing:-.06em}
+.chead h2 .out{-webkit-text-stroke:1.5px var(--w);color:transparent}
+.ctry{display:flex;flex-wrap:wrap;gap:4px 0;margin:0;padding:0;list-style:none;font:700 clamp(22px,2.6vw,40px)/1.15 var(--disp);letter-spacing:-.03em}
+.ctry li:not(:last-child)::after{content:"/";color:var(--r);margin:0 .4em;font-weight:400}
+.logos{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));margin:0;padding:0;border-top:1px solid #dcdcdc;border-left:1px solid #dcdcdc}
+.logos li{position:relative;list-style:none;border-right:1px solid #dcdcdc;border-bottom:1px solid #dcdcdc;aspect-ratio:3/2;display:grid;padding:clamp(18px,2.8vw,44px);transition:background .4s,opacity .8s var(--out),transform .8s var(--out)}
+.logos li:hover{background:#fff}
+.logos img{position:absolute;left:15%;top:20%;width:70%;height:60%;object-fit:contain;filter:brightness(0);opacity:.72;transition:filter .3s,opacity .3s,transform .5s var(--out)}
+.logos li:hover img{filter:brightness(0) invert(36%) sepia(90%) saturate(2400%) hue-rotate(196deg) brightness(92%);opacity:1;transform:scale(1.06)}
+@media(max-width:760px){.chead{grid-template-columns:minmax(0,1fr)}.logos{grid-template-columns:repeat(3,minmax(0,1fr))}}
+</style>
+<section class="clients light wrap" id="clients" data-bg="light">
+  <p class="mono" style="color:var(--g);margin:0 0 18px">(05) Clients</p>
+  <div class="chead">
+    <h2><span class="out">SELECTED</span><br>CLIENTS<span class="red">.</span></h2>
+    <div><p class="mono" style="color:var(--g);margin:0 0 14px">Brands I've designed for, across</p><ul class="ctry"><li>Qatar</li><li>Egypt</li><li>Saudi Arabia</li><li>UAE</li><li>Kuwait</li></ul></div>
+  </div>
+  <ul class="logos" id="logos" aria-label="Client logos"></ul>
+</section>
+
 <!-- ============ TOOLS MARQUEE ============ -->
 <style>
 .tools{padding-block:clamp(50px,7vw,90px);border-block:1px solid #e2e2e2;overflow:hidden}
@@ -342,8 +368,8 @@ nav.top.hide{transform:translateY(-110%)}
 .mq span i{font-style:normal;color:var(--r);padding-right:.6em}
 @keyframes mq{to{transform:translateX(-50%)}}
 </style>
-<section class="tools light" data-bg="light" aria-label="Creative tools and software">
-  <div class="lb mono wrap"><span>(05) Toolkit</span><span id="toolnote">Edit the TOOLS list to match your stack</span></div>
+<section class="tools dark" data-bg="dark" aria-label="Creative tools and software">
+  <div class="lb mono wrap"><span>(06) Toolkit</span><span id="toolnote">Edit the TOOLS list to match your stack</span></div>
   <div class="mq" id="mq"></div>
 </section>
 
@@ -389,7 +415,7 @@ form.cf{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:26px 24px
 @media(max-width:860px){.cgrid{grid-template-columns:minmax(0,1fr)}form.cf{grid-template-columns:minmax(0,1fr)}}
 </style>
 <section class="contact dark wrap" id="contact" data-bg="dark">
-  <p class="mono" style="color:var(--g);margin:0 0 26px">(06) Contact</p>
+  <p class="mono" style="color:var(--g);margin:0 0 26px">(07) Contact</p>
   <h2 class="h1 rv">HAVE SOMETHING<br><span class="out">IN MIND?</span></h2>
   <p class="h2 rv">LET'S MAKE<br>IT HAPPEN.</p>
   <div class="cgrid">
@@ -440,7 +466,7 @@ footer .fn{font:700 clamp(46px,12.4vw,220px)/.8 var(--disp);letter-spacing:-.07e
 <style>
 #pv{position:fixed;inset:0;z-index:150;background:var(--k);color:var(--w);overflow-y:auto;overscroll-behavior:contain;visibility:hidden;clip-path:inset(50% 50% 50% 50%)}
 #pv.open{visibility:visible}
-#pv .bar{position:sticky;top:0;z-index:5;display:flex;justify-content:space-between;align-items:center;gap:12px;padding:18px max(4vw,18px);background:linear-gradient(var(--k) 60%,transparent)}
+#pv .bar{position:sticky;top:0;z-index:5;display:flex;justify-content:space-between;align-items:center;gap:12px;padding:16px max(4vw,18px);background:rgba(255,255,255,.94);border-bottom:1px solid #ececec}
 #pv .bar .nv{display:flex;gap:8px}
 #pv .bar button{min-height:46px;padding:0 18px;border-radius:40px;border:1px solid #d6d6d6;font:500 11px var(--mono);letter-spacing:.1em;text-transform:uppercase;transition:all .3s}
 #pv .bar button:hover{background:var(--w);color:var(--k)}
@@ -453,7 +479,13 @@ footer .fn{font:700 clamp(46px,12.4vw,220px)/.8 var(--disp);letter-spacing:-.07e
 .pvmeta{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px;margin-top:40px;border-top:1px solid #e2e2e2;padding-top:20px}
 .pvmeta dt{color:var(--g);margin-bottom:6px}.pvmeta dd{margin:0}
 .pvtxt{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(20px,3vw,50px);padding:clamp(40px,6vw,90px) max(4vw,18px)}
-.pvtxt h3{margin:0 0 12px;color:var(--r)}
+.pvtxt h3,.proc h3{margin:0 0 12px;color:var(--r)}
+.pvtxt .wide{grid-column:span 2}.pvtxt .lead{font:500 clamp(22px,2.4vw,34px)/1.25 var(--disp);letter-spacing:-.02em;color:var(--w);max-width:30ch}
+.proc{padding:0 max(4vw,18px) clamp(40px,6vw,90px)}
+.proc ol{list-style:none;margin:18px 0 0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(20px,3vw,44px)}
+.proc li{border-top:1px solid var(--w);padding-top:18px}
+.proc li span{color:var(--r)}.proc li b{display:block;margin:10px 0 8px;font:700 clamp(22px,2vw,30px)/1.1 var(--disp);letter-spacing:-.03em}
+.proc li p{margin:0;color:#6e6e6e}
 .pvtxt p,.pvtxt li{margin:0;color:#6e6e6e}
 .pvtxt ul{margin:0;padding:0;list-style:none}.pvtxt li{border-bottom:1px solid #e2e2e2;padding:8px 0}
 .pvg{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:clamp(12px,1.6vw,22px);padding:0 max(4vw,18px) clamp(40px,6vw,90px)}
@@ -466,7 +498,7 @@ footer .fn{font:700 clamp(46px,12.4vw,220px)/.8 var(--disp);letter-spacing:-.07e
 .pvnext span{display:block}
 .pvnext b{font:700 clamp(40px,8vw,130px)/.9 var(--disp);letter-spacing:-.06em;transition:color .3s}
 .pvnext:hover b{color:var(--r)}
-@media(max-width:760px){.pvmeta{grid-template-columns:repeat(2,minmax(0,1fr))}.pvtxt{grid-template-columns:minmax(0,1fr)}.pvg>div{grid-column:span 12!important}#pv .bar .pnlab{display:none}}
+@media(max-width:760px){.pvmeta{grid-template-columns:repeat(2,minmax(0,1fr))}.pvtxt{grid-template-columns:minmax(0,1fr)}.pvtxt .wide{grid-column:auto}.proc ol{grid-template-columns:minmax(0,1fr)}.pvg>div{grid-column:span 12!important}#pv .bar .pnlab{display:none}}
 </style>
 <div id="pv" role="dialog" aria-modal="true" aria-labelledby="pvTitle" aria-hidden="true">
   <div class="bar"><span class="mono" id="pvIdx"></span><div class="nv"><button id="pvPrev" aria-label="Previous project">← <span class="pnlab">Prev</span></button><button id="pvNext" aria-label="Next project"><span class="pnlab">Next</span> →</button><button class="close" id="pvClose">Close ✕</button></div></div>
@@ -490,34 +522,62 @@ const ABOUT=[ // fill with verified info only
   ["Experience","Add roles, studios and years"],
   ["Education","Add degree or qualifications"],
   ["Creative skills","Art direction · Social media design · Visual identity · Print & prepress · Layout & typography"],
-  ["Selected clients","Add brands you have worked with"]
+  ["Worked across","Qatar · Egypt · Saudi Arabia · UAE · Kuwait"],
+  ["Selected clients","Marriott · The Westin Doha · Waldorf Astoria · talabat · ahlibank · and more"]
 ];
 const TOOLS=["Adobe Photoshop","Adobe Illustrator","Adobe InDesign","Adobe After Effects","Adobe Lightroom","Figma"];
 
 /* ================= PROJECTS (sample — replace art with real images) ================= */
 const CATS=[["all","All projects"],["social","Social Media"],["branding","Branding"],["printing","Printing"]];
 const CATN={social:"Social Media",branding:"Branding",printing:"Printing"};
+// t: name · k: category · s: grid span (1-12) · mt: vertical offset · r: placeholder ratio · pal: placeholder colours
+// con: one-line concept · think: [title, text] x3 — HOW YOU THOUGHT ABOUT IT · del: deliverables
+// Images: put work/<slug>/cover.jpg and work/<slug>/1.jpg … 12.jpg next to index.html (slug = name in lower-case-with-dashes)
 const P=[
- {t:"Ramadan Nights",c:"Nour Café",k:"social",y:2025,s:5,r:[4,5],pal:["#1b1340","#f4b942","#e8553e","#fff4d6"],
-  con:"A month-long content system built around lantern light — warm gradients, glowing type and a nightly countdown.",obj:["Lift engagement through the holy month","One look across feed, stories and reels","Templates the café team can update daily"],del:["30 feed posts","Story & reel covers","Highlight icons","Menu carousel"]},
- {t:"Volta Energy",c:"Volta",k:"branding",y:2025,s:7,mt:"120px",r:[16,10],pal:["#0d0d0d","#c8ff00","#f5f5f5","#2b2b2b"],
-  con:"An identity for a clean-power startup: the V becomes a lightning path that runs across every touchpoint.",obj:["Feel technical yet human","Own a single electric colour","Scale from app icon to billboard"],del:["Logo system","Colour & type","Stationery","Brand guidelines"]},
- {t:"Run The City",c:"Kito Sneakers",k:"printing",st:"advertising",y:2024,s:12,r:[21,9],vid:1,pal:["#ff4d00","#101010","#f5f5f5","#ffd23f"],
-  con:"Large-format print for a sneaker launch: billboards, street posters and flyers that turn city landmarks into finish lines.",obj:["Launch the KR-1 runner","Read from across the street","One system from A5 flyer to 48-sheet billboard"],del:["Billboards","A2 posters","A5 flyers","Print-ready files"]},
- {t:"Sahra Wild Honey",c:"Sahra Apiaries",k:"printing",st:"packaging",y:2025,s:4,r:[4,5],pal:["#f2a20c","#3b2a14","#fbe9c2","#8a5a12"],
-  con:"Hexagon-cut labels and desert-dune illustrations tell where each harvest comes from.",obj:["Premium shelf presence","Origin story at a glance","Three flavour variants"],del:["Jar labels","Gift box","Tamper seal","Print specs"]},
- {t:"Noir Studio",c:"Noir Photography",k:"branding",y:2024,s:8,mt:"-80px",r:[16,11],pal:["#f5f5f5","#080808","#FF2020","#cfcfcf"],
-  con:"A monochrome identity for a photo studio, built on the aperture and a single red dot.",obj:["Minimal and timeless","Let the photography lead","Flexible monogram"],del:["Monogram","Business cards","Social kit","Brand guidelines"]},
- {t:"Mint Pay Launch",c:"Mint Pay",k:"social",y:2024,s:4,r:[4,5],pal:["#00c48c","#06291f","#f5f5f5","#b6f5df"],
-  con:"Explainer carousels that make a new wallet app feel simple — one idea per slide, friendly illustration.",obj:["Explain features fast","Drive app downloads","A playful fintech voice"],del:["Carousels","Story ads","Launch posts"]},
- {t:"Atlas Coffee",c:"Atlas Roasters",k:"printing",st:"packaging",y:2024,s:8,mt:"60px",r:[16,10],pal:["#1d3557","#e63946","#f1faee","#a8dadc"],
-  con:"Map-inspired coffee bags and labels — each origin becomes a route line and colour on the shelf.",obj:["Separate single origins clearly","Collectible feel","Recyclable materials"],del:["Bag labels","Shipping box","Menu cards"]},
- {t:"Stronger Every Day",c:"Pulse Fitness",k:"printing",st:"advertising",y:2025,s:6,mt:"90px",r:[4,5],pal:["#111","#e9ff70","#ff70a6","#f5f5f5"],
-  con:"Bold, type-driven posters and in-gym signage for a January membership push.",obj:["Grow sign-ups in January","Stand out on the street","Energy without cliché"],del:["Posters","Roll-up banners","Gym signage"]},
- {t:"Summer Drop",c:"Kito Sneakers",k:"social",y:2025,s:6,r:[1,1],pal:["#ffd23f","#101010","#ff4d00","#fff8e1"],
-  con:"A sun-bleached social campaign for a limited summer colourway, planned as one connected grid.",obj:["Sell out the drop","A grid that reads as one story","Fast reel-friendly visuals"],del:["Grid launch","Stories","Reel covers"]},
- {t:"Bloom Florist",c:"Bloom",k:"branding",y:2026,s:6,r:[4,3],pal:["#fde2e4","#7a1f3d","#ff6b8b","#fff5f6"],
-  con:"A soft, hand-tied identity for a neighbourhood florist — the B grows like a stem.",obj:["Warm and approachable","Work on wrapping paper and signage","Easy for staff to apply"],del:["Logo","Wrapping paper","Cards & stickers","Shopfront sign"]}
+ {t:"Bazooka Fried Chicken",k:"social",s:7,r:[16,10],pal:["#c8102e","#ffcc00","#1a1a1a","#fff3d6"],
+  con:"Social content built to make people hungry in the first second — crunch, heat and loud, confident type.",
+  think:[["Research","Fried chicken is sold on the feed in a split second, so I studied what stops the scroll in the category: tight product close-ups, bold offers and one clear message per post."],["The idea","Treat the name as the attitude. Bazooka means impact, so the layouts use explosive compositions, dynamic angles and punchy headlines that feel like a blast."],["Execution","A template system for offers, new items and seasonal moments, so the brand can post often while the feed still looks like one campaign."]],
+  del:["Feed posts","Stories","Offer & menu posts","Reel covers"]},
+ {t:"4T1 Developments",k:"branding",s:5,mt:"120px",r:[4,5],pal:["#0b1f3a","#c8a96a","#f5f1e8","#1f3b63"],
+  con:"An identity for a property developer that needs to feel solid, trustworthy and premium from the first look.",
+  think:[["Research","Looked at how developers in the region present themselves — most share the same skylines and gold. The goal was premium, but recognisable on its own."],["The idea","Use the name itself as the core of the mark, with a structured, architectural feel that suggests planning, precision and long-term value."],["Execution","A full system — logo, colours, typography and applications — that works on hoardings, brochures, sales centres and social media alike."]],
+  del:["Logo & monogram","Colour & typography","Stationery","Brand applications"]},
+ {t:"Pearl",k:"social",s:5,r:[4,5],pal:["#0b3d91","#e6f0ff","#ffffff","#7fb2ff"],
+  con:"A social presence that keeps Pearl instantly recognisable in every post — clean, consistent and on-brand.",
+  think:[["Research","Started from the existing brand — logo, colours and tone of voice — to define what must stay fixed in every single post."],["The idea","Let the product and the brand colour lead, with simple layouts so each message reads instantly on a small screen."],["Execution","A flexible set of post and story templates that keeps campaigns consistent month after month."]],
+  del:["Feed posts","Stories","Campaign visuals"]},
+ {t:"Aljazeera Perfume",k:"social",s:7,mt:"-60px",r:[16,10],pal:["#0e0e0e","#c9a45c","#f4ead5","#5c4521"],
+  con:"Luxury fragrance content where the bottle and the mood of each scent do the talking.",
+  think:[["Research","A scent can't be seen, so the real challenge was making it visible — through light, colour and texture that match each perfume's character."],["The idea","Pair every bottle with its own mood palette, plus elegant Arabic–English typography that respects the brand's heritage."],["Execution","Bilingual post and story templates with careful product retouching, ready for launches, occasions and offers."]],
+  del:["Product posts","Bilingual stories","Occasion campaigns"]},
+ {t:"Gryld",k:"social",s:12,r:[21,9],vid:1,pal:["#1c1c1c","#ff6a13","#f3e9dc","#8c3b0f"],
+  con:"Fire, smoke and grill marks — a feed that sells the flame-grilled experience before the first bite.",
+  think:[["Research","Grill food lives on texture and heat, so I looked for the moments that make people crave it: char, steam and the sizzle."],["The idea","Build the look on dark, smoky backgrounds with warm fire accents, so every product shot glows like it just left the grill."],["Execution","Menu highlights, combos and offer posts designed as one consistent series, with formats for feed, stories and reels."]],
+  del:["Feed posts","Stories","Menu highlights","Reel covers"]},
+ {t:"Gerges Lawendy Obesity & Thinness",k:"branding",s:4,r:[4,5],pal:["#0f766e","#ffffff","#99f6e4","#134e4a"],
+  con:"A medical brand for an obesity and thinness clinic — caring and professional, never cold or judgemental.",
+  think:[["Research","Patients arrive sensitive about their weight, so the brand had to build trust and comfort before it said anything medical."],["The idea","Balance and transformation became the core idea, expressed through calm colours and a clean, reassuring visual language."],["Execution","Logo, colour system and templates for the clinic, prescriptions and social media, keeping a doctor's credibility with a human tone."]],
+  del:["Logo","Colour & type","Clinic stationery","Social templates"]},
+ {t:"Salmeen",k:"social",s:8,mt:"60px",r:[16,10],pal:["#2d6a4f","#f1faee","#d8f3dc","#081c15"],
+  con:"A consistent social identity that gives Salmeen one clear, confident voice across every platform.",
+  think:[["Research","Reviewed the brand's audience and previous content to understand what works and where the feed lacked consistency."],["The idea","Define a few strong visual rules — colour, layout and type — and repeat them so the brand is recognised before the name is read."],["Execution","A library of post and story templates for regular content, offers and occasions."]],
+  del:["Feed posts","Stories","Occasion posts"]},
+ {t:"Mishakik",k:"social",s:6,r:[1,1],pal:["#7f1d1d","#f59e0b","#fef3c7","#1c1917"],
+  con:"Street-food energy for a grill brand — smoky, warm and full of local character.",
+  think:[["Research","Mishakik is about the street-grill culture and its flavour, so the content needed to feel authentic and local, not corporate."],["The idea","Warm, rich colours, bold Arabic-friendly typography and close-up food shots that bring the grill's energy to the screen."],["Execution","Recurring post formats for menu items, offers and occasions, so the feed stays lively and consistent."]],
+  del:["Feed posts","Stories","Menu & offer posts"]},
+ {t:"Pizzata",k:"branding",s:6,mt:"90px",r:[4,5],pal:["#d62828","#f7e8c8","#2a9d8f","#1d1d1d"],
+  con:"A playful, appetite-first identity for a pizza brand that people remember and want to share.",
+  think:[["Research","The pizza market is crowded with the same red-and-green look, so the brand needed its own personality to stand out."],["The idea","Fun, warmth and sharing: a friendly mark and a lively colour palette that feel as good as the first slice."],["Execution","Logo, packaging-ready graphics, menu and social templates — one system across the box, the shop and the feed."]],
+  del:["Logo","Colour & type","Pizza box & menu","Social templates"]},
+ {t:"Jeanzy",k:"social",s:5,r:[4,5],pal:["#1e3a5f","#f5f5f5","#8fb8de","#0d1b2a"],
+  con:"A fashion feed with denim at its core — styled looks, real texture and a confident, young voice.",
+  think:[["Research","Fashion audiences scroll fast and judge style instantly, so every post needed to look like an editorial, not an ad."],["The idea","Let the fabric lead: denim tones, clean layouts and editorial type that make each look feel styled and desirable."],["Execution","Templates for new arrivals, collections and offers that keep the feed polished and on-brand."]],
+  del:["Feed posts","Stories","Collection launches"]},
+ {t:"InMap",k:"branding",s:7,mt:"-40px",r:[16,10],pal:["#0f7ae2","#ffffff","#22c55e","#0b1b33"],
+  con:"A clear, modern identity built around the idea of finding your way.",
+  think:[["Research","Explored how people think about location and direction, and what makes a brand in this space feel simple and reliable."],["The idea","The pin and the path became the core shapes, combined with a clean wordmark so the brand reads instantly at any size."],["Execution","Logo, colour system and applications for digital screens, social media and print."]],
+  del:["Logo","Colour & type","App & social applications"]}
 ];
 P.forEach((p,i)=>p.i=i);
 
@@ -534,7 +594,7 @@ function art(p,variant=0,ratio){
     s+=`<circle cx="${W*.72}" cy="${H*.3}" r="${m*.28}" fill="url(#${id}r)"/>`;
     for(let i=0;i<7;i++)s+=`<rect x="${W*.08+i*W*.12}" y="${H*.62-(i%3)*H*.06}" width="${W*.06}" height="${H*.3+(i%3)*H*.06}" rx="${W*.03}" fill="${i%2?c:b}" opacity="${.6+(i%3)*.15}"/>`;
     s+=`<text x="${W*.07}" y="${H*.2}" fill="${d}" style="${F};font-size:${m*.12}px;letter-spacing:-3px">${esc(p.t.split(" ")[0]).toUpperCase()}</text>`;
-    s+=`<text x="${W*.07}" y="${H*.27}" fill="${b}" style="font:500 ${m*.035}px JetBrains Mono,monospace">${v?"STORY 0"+v:"@"+esc(p.c.toLowerCase().replace(/\W/g,""))}</text>`;
+    s+=`<text x="${W*.07}" y="${H*.27}" fill="${b}" style="font:500 ${m*.035}px JetBrains Mono,monospace">${v?"STORY 0"+v:"@"+esc((p.c||p.t).toLowerCase().replace(/\W/g,""))}</text>`;
   }else if(k==="branding"){
     s+=`<rect width="${W}" height="${H}" fill="${a}"/>`;
     const cx=W*(v%2?.3:.5),cy=H*.45,R=m*.22;
@@ -542,12 +602,12 @@ function art(p,variant=0,ratio){
     s+=`<path d="M${cx-R*.55} ${cy-R*.5} L${cx} ${cy+R*.55} L${cx+R*.55} ${cy-R*.5}" fill="none" stroke="${b}" stroke-width="${m*.05}" stroke-linejoin="bevel"/>`;
     s+=`<circle cx="${cx+R*.9}" cy="${cy-R*.9}" r="${m*.03}" fill="${c==="#f5f5f5"?b:c}"/>`;
     [b,c,d].forEach((col,i)=>s+=`<rect x="${W*.06+i*W*.1}" y="${H*.86}" width="${W*.08}" height="${H*.07}" fill="${col}" stroke="${b}" stroke-opacity=".2"/>`);
-    s+=`<text x="${W*.94}" y="${H*.93}" text-anchor="end" fill="${b}" style="${F};font-size:${m*.07}px;letter-spacing:-2px">${esc(p.c).toUpperCase()}</text>`;
+    s+=`<text x="${W*.94}" y="${H*.93}" text-anchor="end" fill="${b}" style="${F};font-size:${m*.07}px;letter-spacing:-2px">${esc(p.c||p.t).toUpperCase()}</text>`;
   }else if(k==="advertising"){
     s+=`<rect width="${W}" height="${H}" fill="${a}"/><rect y="${H*.68}" width="${W}" height="${H*.32}" fill="${b}"/>`;
     s+=`<g class="mv" style="transform-origin:${W*.66}px ${H*.5}px"><path d="M${W*.42} ${H*.62} Q${W*.5} ${H*.3} ${W*.72} ${H*.36} L${W*.9} ${H*.5} Q${W*.92} ${H*.66} ${W*.8} ${H*.66} Z" fill="${c}"/><path d="M${W*.42} ${H*.62} L${W*.82} ${H*.66}" stroke="${d}" stroke-width="${m*.04}"/><circle cx="${W*.66}" cy="${H*.44}" r="${m*.025}" fill="${b}"/></g>`;
     s+=`<text x="${W*.05}" y="${H*.3}" fill="${b}" style="${F};font-size:${m*.2}px;letter-spacing:-6px">${esc(p.t.split(" ").slice(0,2).join(" ")).toUpperCase()}</text>`;
-    s+=`<text x="${W*.05}" y="${H*.86}" fill="${c}" style="font:500 ${m*.045}px JetBrains Mono,monospace">${esc(p.c).toUpperCase()} — ${v?"OUT OF HOME":"KEY VISUAL"}</text>`;
+    s+=`<text x="${W*.05}" y="${H*.86}" fill="${c}" style="font:500 ${m*.045}px JetBrains Mono,monospace">${esc(p.c||p.t).toUpperCase()} — ${v?"OUT OF HOME":"KEY VISUAL"}</text>`;
   }else if(k==="packaging"){
     s+=`<rect width="${W}" height="${H}" fill="${c}"/><ellipse cx="${W*.5}" cy="${H*.88}" rx="${m*.3}" ry="${m*.04}" fill="${b}" opacity=".25"/>`;
     const jw=m*.42,jh=m*.62,x=W*.5-jw/2,y=H*.86-jh;
@@ -660,6 +720,13 @@ if(fine&&!reduce){
 const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add("in");io.unobserve(e.target)}}),{threshold:.12,rootMargin:"0px 0px -6% 0px"});
 $$(".rv").forEach(el=>io.observe(el));
 
+/* ================= REAL IMAGES (work/<slug>/cover.jpg, 1.jpg …) ================= */
+const IMG={};
+const slug=p=>p.t.toLowerCase().replace(/&/g,"and").replace(/[^a-z0-9]+/g,"-").replace(/^-|-$/g,"");
+const cover=p=>`work/${slug(p)}/cover.jpg`;
+function probe(src){if(src in IMG)return Promise.resolve(IMG[src]);return new Promise(r=>{const i=new Image();i.onload=()=>{IMG[src]=src;r(src)};i.onerror=()=>{IMG[src]=null;r(null)};i.src=src})}
+const imgTag=(src,alt,x="")=>`<img src="${esc(src)}" alt="${esc(alt)}" loading="lazy" style="width:100%;height:auto;display:block;${x}">`;
+
 /* ================= WORKS grid + filter ================= */
 let cat="all";
 $("#filters").innerHTML=CATS.map(([k,n])=>`<button type="button" data-k="${k}" aria-pressed="${k==="all"}">${n}<sup>${k==="all"?P.length:P.filter(p=>p.k===k).length}</sup></button>`).join("");
@@ -670,10 +737,11 @@ function renderGrid(){
     const sp=cat==="all"?p.s:[7,5,5,7,12][j%5], mt=cat==="all"?(p.mt||0):0;
     return `<article class="card${p.vid?" vid":""}" style="--s:${sp};--mt:${mt}">
       <div class="frame"><div class="tilt">${p.ai?'<span class="badge mono">AI-assisted</span>':""}<div class="art">${art(p)}</div></div><div class="more">${esc(p.con)}</div></div>
-      <div class="info"><div><span class="num mono">(${String(p.i+1).padStart(2,"0")})</span><h3><span>${esc(p.t)}</span></h3><div class="sub mono">${esc(p.c)} · ${CATN[p.k]} · ${p.y}</div></div><span class="arw" aria-hidden="true">↗</span></div>
+      <div class="info"><div><span class="num mono">(${String(p.i+1).padStart(2,"0")})</span><h3><span>${esc(p.t)}</span></h3><div class="sub mono">${CATN[p.k]}${p.y?" · "+p.y:""}</div></div><span class="arw" aria-hidden="true">↗</span></div>
       <a class="hit" href="#" data-open="${p.i}" data-cursor="${p.vid?"PLAY":"VIEW PROJECT"}" aria-label="Open project ${esc(p.t)}"></a>
-    </article>`}).join(""):`<p class="empty">No projects in this category yet.</p>`;
+    </article>`}).join(""):`<p class="empty">Printing projects are being added — coming soon.</p>`;
   $$("#grid .card").forEach(c=>{io.observe(c);if(fine&&!reduce)tilt(c)});
+  list.forEach(p=>probe(cover(p)).then(src=>{if(!src)return;const a=document.querySelector(`#grid [data-open="${p.i}"]`);if(a)a.closest(".card").querySelector(".art").innerHTML=imgTag(src,p.t)}));
 }
 function tilt(c){const t=c.querySelector(".tilt");
   c.addEventListener("pointermove",e=>{const r=c.getBoundingClientRect();const x=(e.clientX-r.left)/r.width-.5,y=(e.clientY-r.top)/r.height-.5;t.style.transform=`perspective(1000px) rotateY(${x*5}deg) rotateX(${-y*5}deg)`});
@@ -699,11 +767,15 @@ function fillPV(i){
   $("#pvIdx").textContent=`(${String(i+1).padStart(2,"0")} / ${String(P.length).padStart(2,"0")}) ${CATN[p.k]}`;
   $("#pvBody").innerHTML=`<div class="pvhero">${art(p,0,[16,9])}</div>
    <div class="pvt"><span class="mono red">${CATN[p.k]}${p.ai?" · AI-assisted · Self-initiated":""}</span><h2 id="pvTitle">${esc(p.t)}<span class="red">.</span></h2>
-   <dl class="pvmeta mono"><div><dt>Client</dt><dd>${esc(p.c)}</dd></div><div><dt>Category</dt><dd>${CATN[p.k]}</dd></div><div><dt>Year</dt><dd>${p.y}</dd></div><div><dt>Role</dt><dd>Design & art direction</dd></div></dl></div>
-   <div class="pvtxt"><div><h3 class="mono">Creative concept</h3><p>${esc(p.con)}</p></div><div><h3 class="mono">Design objectives</h3><ul>${p.obj.map(o=>`<li>${esc(o)}</li>`).join("")}</ul></div><div><h3 class="mono">Deliverables</h3><ul>${p.del.map(o=>`<li>${esc(o)}</li>`).join("")}</ul></div></div>
+   <dl class="pvmeta mono"><div><dt>Client</dt><dd>${esc(p.c||p.t)}</dd></div><div><dt>Category</dt><dd>${CATN[p.k]}</dd></div><div><dt>Scope</dt><dd>${esc(p.del.slice(0,2).join(" · "))}</dd></div><div><dt>Role</dt><dd>Design & art direction</dd></div></dl></div>
+   <div class="pvtxt"><div class="wide"><h3 class="mono">Creative concept</h3><p class="lead">${esc(p.con)}</p></div><div><h3 class="mono">Deliverables</h3><ul>${p.del.map(o=>`<li>${esc(o)}</li>`).join("")}</ul></div></div>
+   <div class="proc"><h3 class="mono">How I approached it</h3><ol>${(p.think||[]).map(([a,b],j)=>`<li><span class="mono">0${j+1}</span><b>${esc(a)}</b><p>${esc(b)}</p></li>`).join("")}</ol></div>
    <div class="pvg">${gallery(p)}</div>
    <a href="#" class="pvnext" data-goto="${n.i}" data-cursor="NEXT"><span class="mono">Next project</span><b>${esc(n.t)} →</b></a>`;
   pv.scrollTop=0;
+  const me=i;
+  probe(cover(p)).then(src=>{if(src&&cur_i===me)$("#pvBody .pvhero").innerHTML=imgTag(src,p.t,"max-height:92vh;object-fit:contain")});
+  Promise.all(Array.from({length:12},(_,j)=>probe(`work/${slug(p)}/${j+1}.jpg`))).then(r=>{const ok=r.filter(Boolean);if(!ok.length||cur_i!==me)return;const sp=[12,6,6,4,4,4,8,4];$("#pvBody .pvg").innerHTML=ok.map((s,j)=>`<div style="grid-column:span ${sp[j%sp.length]}">${imgTag(s,p.t+" — image "+(j+1))}</div>`).join("")});
 }
 function rectClip(el){const r=el.getBoundingClientRect();return `inset(${r.top}px ${innerWidth-r.right}px ${innerHeight-r.bottom}px ${r.left}px)`}
 function openPV(i,fromEl){
@@ -734,14 +806,16 @@ addEventListener("keydown",e=>{
 
 /* ================= EXPERTISE ================= */
 const SV=[
- ["Social Media Design","Creating visually distinctive digital content that strengthens brand identity and captures attention across social platforms.",0],
- ["Branding & Visual Identity","Developing memorable visual systems that communicate a brand's personality, values, and positioning.",1],
- ["Printing","Designing print that holds up in the hand and on the street — posters, flyers, brochures, labels and large-format outdoor, delivered press-ready.",2]
+ ["Social Media Design","Creating visually distinctive digital content that strengthens brand identity and captures attention across social platforms.","social"],
+ ["Branding & Visual Identity","Developing memorable visual systems that communicate a brand's personality, values, and positioning.","branding"],
+ ["Printing","Designing print that holds up in the hand and on the street — posters, flyers, brochures, labels and large-format outdoor, delivered press-ready.","printing"]
 ];
-$("#svcs").innerHTML=SV.map(([t,d],i)=>`<div class="svc${i===0?" open":""}" data-p="${SV[i][2]}"><button type="button" aria-expanded="${i===0}" aria-controls="sd${i}"><span class="n">0${i+1} —</span><span class="t">${esc(t)}</span><span class="pl" aria-hidden="true">+</span></button><div class="d" id="sd${i}"><div><p>${esc(d)}</p></div></div></div>`).join("");
+$("#svcs").innerHTML=SV.map(([t,d],i)=>`<div class="svc${i===0?" open":""}" data-k="${SV[i][2]}"><button type="button" aria-expanded="${i===0}" aria-controls="sd${i}"><span class="n">0${i+1} —</span><span class="t">${esc(t)}</span><span class="pl" aria-hidden="true">+</span></button><div class="d" id="sd${i}"><div><p>${esc(d)}</p></div></div></div>`).join("");
 $("#svcs").addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;const s=b.parentElement,o=!s.classList.contains("open");s.classList.toggle("open",o);b.setAttribute("aria-expanded",o)});
+const PRINT={t:"Print",k:"printing",st:"advertising",pal:["#0f7ae2","#101010","#f5f5f5","#ffd23f"],r:[4,5]};
+function prevArt(k){const q=P.find(x=>x.k===k)||PRINT;const c=q.i!=null&&IMG[cover(q)];return c?`<img src="${esc(c)}" alt="" style="width:100%;height:100%;object-fit:cover">`:art(q,2,[4,5])}
 if(fine){const pr=$("#prev");let px=0,py=0,tx=0,ty=0,on=false;
- $$(".svc").forEach(s=>{s.addEventListener("pointerenter",()=>{pr.innerHTML=art(P[+s.dataset.p],2,[4,5]);pr.classList.add("on");on=true});s.addEventListener("pointerleave",()=>{pr.classList.remove("on");on=false})});
+ $$(".svc").forEach(s=>{s.addEventListener("pointerenter",()=>{pr.innerHTML=prevArt(s.dataset.k);pr.classList.add("on");on=true});s.addEventListener("pointerleave",()=>{pr.classList.remove("on");on=false})});
  addEventListener("pointermove",e=>{tx=e.clientX+40;ty=e.clientY-180},{passive:true});
  (function lp(){px+=(tx-px)*.12;py+=(ty-py)*.12;if(on||pr.classList.contains("on"))pr.style.left=Math.min(px,innerWidth-300)+"px",pr.style.top=Math.max(10,py)+"px";requestAnimationFrame(lp)})();}
 
@@ -749,6 +823,11 @@ if(fine){const pr=$("#prev");let px=0,py=0,tx=0,ty=0,on=false;
 $("#portrait").innerHTML=`<svg viewBox="0 0 400 500" role="img" aria-label="Portrait placeholder"><rect width="400" height="500" fill="#ececec"/><circle cx="200" cy="190" r="78" fill="#d6d6d6"/><path d="M60 500 Q70 320 200 300 Q330 320 340 500Z" fill="#d6d6d6"/><line x1="0" y1="430" x2="400" y2="430" stroke="#d6d6d6"/></svg><span class="cap mono">Portrait — replace with B&amp;W photo</span>`;
 if(CONFIG.photo){const ph=new Image();ph.onload=()=>{const hi=$("#heroImg");hi.src=ph.src;hi.hidden=false;$("#phEmpty").hidden=true;$("#portrait").innerHTML=`<img src="${esc(ph.src)}" alt="Abdallah Mohamed" style="width:100%;height:100%;object-fit:cover">`};ph.src=CONFIG.photo}
 $("#facts").innerHTML=ABOUT.map(([k,v])=>`<div><dt class="mono">${esc(k)}</dt><dd class="${/^Add /.test(v)?"todo":""}">${esc(v)}</dd></div>`).join("");
+
+/* ================= CLIENTS ================= */
+const CLIENTS=["Marriott International","The Westin Doha","Millennium Hotel Doha","Waldorf Astoria","Council of Ministers Secretariat General","talabat","Black Soft Drink","Marvel Belgian Chocolate","","Bazooka","Faces","Mikaray","","Diva Lounge Spa","SiderAl","ahlibank","VAI Developments","Al Jazeera Perfumes","Retaj Real Estate","Gulf Legal Consultants","","Crome London","MegaTan","SkyTeam Aviation","Pearl"];
+$("#logos").innerHTML=CLIENTS.map((n,i)=>`<li class="rv" style="transition-delay:${(i%5)*60}ms"${n?` title="${esc(n)}"`:""}><img src="clients/${String(i+1).padStart(2,"0")}.png" alt="${esc(n||"Client logo")}" loading="lazy"></li>`).join("");
+$$("#logos .rv").forEach(el=>io.observe(el));
 
 /* ================= TOOLS ================= */
 const tl=TOOLS.map(t=>`<span>${esc(t)}</span><span><i>✳</i></span>`).join("");
@@ -764,7 +843,7 @@ $("#fsoc").innerHTML=links.map(([n,u])=>`<a href="${esc(u)}" target="_blank" rel
 $$("[data-cv]").forEach(a=>{if(CONFIG.cv)a.href=CONFIG.cv;else a.addEventListener("click",e=>{e.preventDefault();toast("CV coming soon — add the file path in CONFIG.cv")})});
 async function copy(text,btn,label){try{await navigator.clipboard.writeText(text);btn.textContent="Copied ✓";btn.classList.add("ok")}catch{btn.textContent="Select & copy";}setTimeout(()=>{btn.textContent=label;btn.classList.remove("ok")},1800)}
 $("#copyMail").onclick=e=>copy(CONFIG.email,e.currentTarget,"Copy email");
-function toast(msg){const t=document.createElement("div");t.className="mono";t.textContent=msg;Object.assign(t.style,{position:"fixed",left:"50%",bottom:"24px",transform:"translateX(-50%)",background:"#FF2020",color:"#fff",padding:"14px 20px",borderRadius:"40px",zIndex:400});document.body.appendChild(t);setTimeout(()=>t.remove(),2600)}
+function toast(msg){const t=document.createElement("div");t.className="mono";t.textContent=msg;Object.assign(t.style,{position:"fixed",left:"50%",bottom:"24px",transform:"translateX(-50%)",background:"#0f7ae2",color:"#fff",padding:"14px 20px",borderRadius:"40px",zIndex:400});document.body.appendChild(t);setTimeout(()=>t.remove(),2600)}
 
 const form=$("#cf"),stat=$("#fstat");
 const rules={name:v=>v.trim().length>=2||"Please enter your name.",email:v=>/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(v.trim())||"Please enter a valid email.",type:v=>!!v||"Choose a project type.",message:v=>v.trim().length>=10||"A few more words, please (10+ characters)."};
