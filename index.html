@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Abdallah Mohamed — Senior Graphic Designer</title>
-<meta name="claude:search" content="A single-page creative portfolio for an independent graphic designer, built like a living graphic-design poster on textured paper with gray type and blue accents. An illustrated character of the designer sits in the middle of the first screen, follows the cursor with its eyes, blinks and winks when clicked, surrounded by draggable stickers. Visitors filter work by social media, branding and printing, open project stories that explain the thinking behind each design, browse a wall of client logos and send a project enquiry. Oversized Swiss-style typography, a cinematic preloader, custom cursor and scroll-driven motion.">
+<meta name="claude:search" content="A single-page creative portfolio for an independent graphic designer, built like a living graphic-design poster on textured paper with gray type and blue accents. An illustrated character of the designer sits in the middle of a clean white first screen, in front of his stacked name,, follows the cursor with its eyes, blinks and winks when clicked, surrounded by draggable stickers. Visitors filter work by social media, branding and printing, open project stories that explain the thinking behind each design, browse a wall of client logos and send a project enquiry. Oversized Swiss-style typography, a cinematic preloader, custom cursor and scroll-driven motion.">
 <meta name="description" content="Abdallah Mohamed (Touch) — Senior Graphic Designer with 8 years of experience in brand identity, art direction, social media, campaigns and AI visuals.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -15,9 +15,18 @@
    PICTURE: the name itself as a monumental type sculpture, then the work at full colour
    COLOUR+TYPE: white #FFF + soft #F3F3F3 grounds, gray ink #444, accent blue #0f7ae2 · Space Grotesk / Inter / JetBrains Mono
    LAYOUT: alternating black/white bands, asymmetric 12-col grid, full-bleed moments */
-:root{/* --k = paper background, --w = gray text */--k:#F4F2EC;--paper:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='300' height='300'%3E%3Cfilter id='f'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9 .05' numOctaves='2' seed='3'/%3E%3CfeColorMatrix values='0 0 0 0 .35 0 0 0 0 .3 0 0 0 0 .22 0 0 0 -1.6 1.05'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23f)' opacity='.16'/%3E%3C/svg%3E"),url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='220'%3E%3Cfilter id='g'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.75' numOctaves='3' seed='8'/%3E%3CfeColorMatrix values='0 0 0 0 .3 0 0 0 0 .26 0 0 0 0 .2 0 0 0 -2.2 1.25'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23g)' opacity='.2'/%3E%3C/svg%3E"),url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='900' height='900'%3E%3Cfilter id='m'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.004' numOctaves='3' seed='2'/%3E%3CfeColorMatrix values='0 0 0 0 .55 0 0 0 0 .48 0 0 0 0 .35 0 0 0 .18 -.04'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23m)'/%3E%3C/svg%3E");--w:#444444;--r:#0f7ae2;--c:#F3F3F3;--g:#8a8a8a;--disp:"Aloevera","Space Grotesk",system-ui,sans-serif;--body:"Aloevera","Inter",system-ui,sans-serif;--hand:"Freehand","Caveat",cursive;--mono:"JetBrains Mono",ui-monospace,monospace;--ease:cubic-bezier(.77,0,.18,1);--out:cubic-bezier(.16,1,.3,1)}
-/* Aloevera: drop the font file into /fonts with one of these names */
-@font-face{font-family:"Aloevera";src:url(fonts/Aloevera.woff2) format("woff2"),url(fonts/Aloevera.woff) format("woff"),url(fonts/Aloevera.otf) format("opentype"),url(fonts/Aloevera.ttf) format("truetype");font-weight:100 900;font-display:swap}
+:root{/* --k = background, --w = gray text */--k:#FFFFFF;--paper:none;--w:#444444;--r:#0f7ae2;--c:#F3F3F3;--g:#8a8a8a;--disp:"Aloevera","Aloevera One","Space Grotesk",system-ui,sans-serif;--body:"Aloevera","Aloevera One","Inter",system-ui,sans-serif;--hand:"Freehand","Caveat",cursive;--mono:"Aloevera","Aloevera One","JetBrains Mono",ui-monospace,monospace;--ease:cubic-bezier(.77,0,.18,1);--out:cubic-bezier(.16,1,.3,1)}
+/* Aloevera, all weights: put the files in /fonts with these names (woff2, otf or ttf) */
+@font-face{font-family:"Aloevera";src:url(fonts/Aloevera-Thin.woff2) format("woff2"),url(fonts/Aloevera-Thin.otf) format("opentype"),url(fonts/Aloevera-Thin.ttf) format("truetype");font-weight:100;font-display:swap}
+@font-face{font-family:"Aloevera";src:url(fonts/Aloevera-ExtraLight.woff2) format("woff2"),url(fonts/Aloevera-ExtraLight.otf) format("opentype"),url(fonts/Aloevera-ExtraLight.ttf) format("truetype");font-weight:200;font-display:swap}
+@font-face{font-family:"Aloevera";src:url(fonts/Aloevera-Light.woff2) format("woff2"),url(fonts/Aloevera-Light.otf) format("opentype"),url(fonts/Aloevera-Light.ttf) format("truetype");font-weight:300;font-display:swap}
+@font-face{font-family:"Aloevera";src:url(fonts/Aloevera-Regular.woff2) format("woff2"),url(fonts/Aloevera-Regular.otf) format("opentype"),url(fonts/Aloevera-Regular.ttf) format("truetype");font-weight:400;font-display:swap}
+@font-face{font-family:"Aloevera";src:url(fonts/Aloevera-Medium.woff2) format("woff2"),url(fonts/Aloevera-Medium.otf) format("opentype"),url(fonts/Aloevera-Medium.ttf) format("truetype");font-weight:500;font-display:swap}
+@font-face{font-family:"Aloevera";src:url(fonts/Aloevera-SemiBold.woff2) format("woff2"),url(fonts/Aloevera-SemiBold.otf) format("opentype"),url(fonts/Aloevera-SemiBold.ttf) format("truetype");font-weight:600;font-display:swap}
+@font-face{font-family:"Aloevera";src:url(fonts/Aloevera-Bold.woff2) format("woff2"),url(fonts/Aloevera-Bold.otf) format("opentype"),url(fonts/Aloevera-Bold.ttf) format("truetype");font-weight:700;font-display:swap}
+@font-face{font-family:"Aloevera";src:url(fonts/Aloevera-ExtraBold.woff2) format("woff2"),url(fonts/Aloevera-ExtraBold.otf) format("opentype"),url(fonts/Aloevera-ExtraBold.ttf) format("truetype");font-weight:800;font-display:swap}
+@font-face{font-family:"Aloevera";src:url(fonts/Aloevera-Black.woff2) format("woff2"),url(fonts/Aloevera-Black.otf) format("opentype"),url(fonts/Aloevera-Black.ttf) format("truetype");font-weight:900;font-display:swap}
+@font-face{font-family:"Aloevera One";src:url(fonts/Aloevera.woff2) format("woff2"),url(fonts/Aloevera.otf) format("opentype"),url(fonts/Aloevera.ttf) format("truetype");font-weight:100 900;font-display:swap}
 *{box-sizing:border-box;min-width:0}
 html{scroll-behavior:smooth;scroll-padding-top:0}
 body{margin:0;background-color:var(--k);background-image:var(--paper);color:var(--w);font:16px/1.6 var(--body);overflow-x:clip;-webkit-font-smoothing:antialiased}
@@ -27,7 +36,7 @@ img,svg{display:block;max-width:100%}
 .mono{font:500 11px/1.4 var(--mono);letter-spacing:.08em;text-transform:uppercase}
 .wrap{padding-inline:max(4vw,18px)}
 .red{color:var(--r)}
-.dark{background:transparent;color:var(--w)}.light{background:rgba(90,75,45,.045);color:var(--w)}[hidden]{display:none!important}
+.dark{background:#fff;color:var(--w)}.light{background:#fff;color:var(--w)}[hidden]{display:none!important}
 :focus-visible{outline:2px solid var(--r);outline-offset:3px}
 .grain{position:fixed;inset:-50%;pointer-events:none;z-index:90;opacity:.03;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");}
 @keyframes grain{0%{transform:translate(0,0)}25%{transform:translate(-3%,2%)}50%{transform:translate(2%,-3%)}75%{transform:translate(-2%,-1%)}100%{transform:translate(1%,3%)}}
@@ -36,7 +45,6 @@ img,svg{display:block;max-width:100%}
 </style>
 </head>
 <body class="lock">
-<div class="grain" aria-hidden="true"></div>
 
 <!-- ============ PRELOADER ============ -->
 <style>
@@ -132,27 +140,25 @@ nav.top.hide{transform:translateY(-110%)}
  linear-gradient(12deg,transparent 63.6%,rgba(255,255,255,.6) 63.8%,rgba(60,50,30,.05) 64.1%,transparent 64.8%),
  radial-gradient(ellipse at 20% 10%,rgba(255,255,255,.55),transparent 55%),radial-gradient(ellipse at 85% 95%,rgba(90,70,40,.07),transparent 60%)}
 .hmeta{position:absolute;top:96px;left:max(4vw,18px);right:max(4vw,18px);display:flex;justify-content:space-between;color:var(--g);z-index:6}
-.bigname{position:absolute;left:0;right:0;margin:0;text-align:center;font:700 clamp(64px,15.5vw,290px)/.8 var(--disp);letter-spacing:-.065em;white-space:nowrap;pointer-events:none;will-change:transform}
+.bigname{--fs:clamp(64px,15.5vw,290px);position:absolute;left:0;right:0;margin:0;text-align:center;font:700 var(--fs)/.8 var(--disp);letter-spacing:-.065em;white-space:nowrap;pointer-events:none;will-change:transform}
 .bigname span{display:inline-block;transform:translateY(110%);transition:transform 1.3s var(--out)}
 .ready .bigname span{transform:none}
 .bn1{top:19%;z-index:1;overflow:hidden;padding-bottom:.04em}
-.bn2{bottom:13%;z-index:2;overflow:hidden;padding-bottom:.04em;color:var(--k);-webkit-text-stroke:2px var(--w);transition-delay:.1s}
+.bn2{top:calc(19% + var(--fs)*.84);z-index:1;overflow:hidden;padding-bottom:.04em}
 .bn2 span{transition-delay:.12s}
-.bn2 .red{color:var(--r);-webkit-text-stroke:0}
-.orb{position:absolute;z-index:1;left:50%;top:23%;width:min(34vw,430px);aspect-ratio:1;margin-left:calc(min(34vw,430px)/-2);border-radius:50%;background:var(--r) radial-gradient(rgba(255,255,255,.22) 1.2px,transparent 1.6px) 0 0/9px 9px}
-.char{position:absolute;z-index:3;left:50%;bottom:0;width:min(36vw,480px,52svh);aspect-ratio:1024/1446;transform:translateX(-50%);perspective:900px;cursor:pointer;-webkit-tap-highlight-color:transparent}
+
+.orb{position:absolute;z-index:0;left:50%;top:20%;width:min(34vw,430px);aspect-ratio:1;margin-left:calc(min(34vw,430px)/-2);border-radius:50%;background:var(--r) radial-gradient(rgba(255,255,255,.22) 1.2px,transparent 1.6px) 0 0/9px 9px}
+.char{position:absolute;z-index:3;left:50%;bottom:0;width:min(36vw,470px,52svh);aspect-ratio:1024/1536;transform:translateX(-50%);perspective:900px;cursor:pointer;-webkit-tap-highlight-color:transparent}
 .char>.ch-head,.char>svg{position:absolute;inset:0;width:100%;height:100%}
 .char svg{overflow:visible}
-.ch-body{transform-origin:50% 100%;animation:breathe 4.2s ease-in-out infinite}
+.ch-body{z-index:2;transform-origin:50% 100%;animation:breathe 4.2s ease-in-out infinite}
 @keyframes breathe{50%{transform:scaleY(1.012) scaleX(1.004)}}
-.ch-head{transform-origin:50% 50%;will-change:transform;transform-style:preserve-3d}
-.lid{transform:translateY(-64px);transition:transform .085s ease-in}
+.ch-head{z-index:1;transform-origin:50% 64.5%;will-change:transform;transform-style:preserve-3d}
+.lid{transform:translateY(-62px);transition:transform .085s ease-in}
 .blink .lid{transform:translateY(0)}
-.sleepy .lid{transform:translateY(-30px)}
-.winkL .lidR{transform:translateY(0)}
-.brow{transform-box:fill-box;transform-origin:center;transition:transform .35s var(--out)}
-.mouth{transition:d .3s var(--out)}
-.bubble{position:absolute;left:74%;top:6%;z-index:5;background:#fff;color:var(--w);font:400 clamp(20px,2vw,28px)/1 var(--hand);padding:12px 18px;border:2px solid var(--w);border-radius:22px 22px 22px 4px;transform:scale(0) rotate(-6deg);transform-origin:0 100%;transition:transform .45s cubic-bezier(.34,1.56,.64,1);white-space:nowrap;pointer-events:none}
+.winkR #eR .lid{transform:translateY(0)}
+.brow{transition:transform .35s var(--out)}
+.bubble{position:absolute;left:72%;top:10%;z-index:5;background:#fff;color:var(--w);font:400 clamp(20px,2vw,28px)/1 var(--hand);padding:12px 18px;border:2px solid var(--w);border-radius:22px 22px 22px 4px;transform:scale(0) rotate(-6deg);transform-origin:0 100%;transition:transform .45s cubic-bezier(.34,1.56,.64,1);white-space:nowrap;pointer-events:none}
 .bubble.on{transform:scale(1) rotate(-6deg)}
 /* stickers */
 .stk{position:absolute;z-index:5;transform:translate(calc(var(--px,0px) + var(--dx,0px)),calc(var(--py,0px) + var(--dy,0px))) rotate(var(--rot,0deg));transition:filter .3s,scale .3s var(--out);touch-action:none;user-select:none}
@@ -160,7 +166,7 @@ nav.top.hide{transform:translateY(-110%)}
 .stk.drag{scale:1.08;filter:drop-shadow(0 18px 20px rgba(40,30,10,.22));transition:none}
 .pop{opacity:0;scale:.6}.ready .pop{opacity:1;scale:1;transition:opacity .5s,scale .7s cubic-bezier(.34,1.56,.64,1),filter .3s;transition-delay:calc(1.1s + var(--i,0)*.12s)}
 .ready .pop:hover{scale:1.05}
-.label{--rot:-6deg;left:6%;top:44%;background:#fff;padding:14px 18px 12px;border-radius:6px;box-shadow:0 2px 0 rgba(0,0,0,.06),0 8px 18px rgba(40,30,10,.10);max-width:240px}
+.label{--rot:-6deg;left:5%;top:auto;bottom:24%;background:#fff;padding:14px 18px 12px;border-radius:6px;box-shadow:0 2px 0 rgba(0,0,0,.06),0 8px 18px rgba(40,30,10,.10);max-width:240px}
 .label b{display:block;font:700 clamp(20px,1.9vw,28px)/1 var(--disp);letter-spacing:-.03em;margin-top:6px}
 .label .dot{display:inline-block;width:8px;height:8px;border-radius:50%;background:var(--r);margin-right:6px;animation:pulse 1.8s infinite}
 @keyframes pulse{50%{opacity:.25}}
@@ -168,14 +174,14 @@ nav.top.hide{transform:translateY(-110%)}
 .seal{--rot:8deg;right:11%;top:19%;width:118px;height:118px}
 .seal svg{width:100%;height:100%;animation:spin 16s linear infinite}
 .seal b{position:absolute;inset:0;display:grid;place-items:center;font:700 34px/1 var(--disp);color:#fff;letter-spacing:-.04em}
-.hand{--rot:-8deg;right:7%;top:47%;color:var(--r);font:400 clamp(40px,4.6vw,72px)/1 var(--hand)}
+.hand{--rot:-8deg;right:7%;top:auto;bottom:26%;color:var(--r);font:400 clamp(40px,4.6vw,72px)/1 var(--hand)}
 .hand small{display:block;font:500 11px/1 var(--mono);letter-spacing:.1em;text-transform:uppercase;color:var(--g);margin:0 0 4px 6px;transform:rotate(8deg)}
 .hand svg{position:absolute;right:92%;top:40%;width:clamp(70px,8vw,130px);height:auto}
 .tape{--rot:-4deg;left:3%;bottom:35%;padding:9px 22px;background:rgba(15,122,226,.92);color:#fff;font:500 11px/1 var(--mono);letter-spacing:.14em;text-transform:uppercase;clip-path:polygon(0 6%,3% 0,6% 12%,9% 2%,12% 10%,100% 0,97% 12%,100% 30%,97% 52%,100% 72%,97% 92%,100% 100%,0 100%,3% 84%,0 64%,3% 44%,0 24%)}
 .doodle{position:absolute;z-index:5;pointer-events:none;color:var(--w)}
 .hintro{position:absolute;z-index:6;left:max(4vw,18px);bottom:26px;max-width:300px;color:var(--g);font-size:15px}
 .hintro p{margin:0 0 14px;color:var(--w)}
-.hacts{position:absolute;z-index:6;right:max(4vw,18px);bottom:26px;display:flex;gap:10px;flex-wrap:wrap;justify-content:flex-end}
+.hacts{position:absolute;z-index:6;right:calc(max(4vw,18px) + 74px);bottom:26px;display:flex;gap:10px;flex-wrap:wrap;justify-content:flex-end}
 .btn{display:inline-flex;align-items:center;gap:10px;min-height:52px;padding:0 26px;border-radius:60px;font:500 12px/1 var(--mono);letter-spacing:.1em;text-transform:uppercase;border:1.5px solid currentColor;transition:background .35s,color .35s,border-color .35s}
 .btn.solid{background:var(--r);border-color:var(--r);color:#fff}
 .btn.solid:hover{background:var(--w);color:var(--k);border-color:var(--w)}
@@ -190,100 +196,55 @@ nav.top.hide{transform:translateY(-110%)}
 @media(max-width:1100px){.hintro{display:none}.seal{right:12%}}
 @media(max-width:760px){
  .hmeta .hide-m,.doodle,.seal{display:none}
- .bigname{font-size:18vw}
- .bn1{top:16%}.bn2{bottom:auto;top:calc(16% + 17vw)}
- .orb{top:auto;bottom:calc(min(92vw,50svh)*1.412*.5);width:62vw;margin-left:-31vw}
- .char{width:min(92vw,50svh)}
- .label{--rot:-5deg;left:4%;top:calc(16% + 38vw);padding:9px 12px;max-width:160px}.label b{font-size:16px}.label .mono{font-size:9px}
- .hand{--rot:-8deg;right:5%;top:calc(16% + 37vw);font-size:46px}.hand svg{display:none}
+ .bigname{--fs:18vw}
+ .bn1{top:16%}.bn2{top:calc(16% + 18vw*.84)}
+ .orb{top:auto;bottom:calc(min(86vw,46svh)*1.5*.42);width:62vw;margin-left:-31vw}
+ .char{width:min(86vw,46svh)}
+ .label{--rot:-5deg;left:4%;bottom:auto;top:calc(16% + 36vw);padding:9px 12px;max-width:160px}.label b{font-size:16px}.label .mono{font-size:9px}
+ .hand{--rot:-8deg;right:5%;bottom:auto;top:calc(16% + 35vw);font-size:46px}.hand svg{display:none}
  .tape{left:-2%;bottom:96px;font-size:10px}
- .hacts{left:18px;right:18px;bottom:18px;justify-content:stretch}.hacts .btn{flex:1;justify-content:center;padding:0 12px;min-height:48px}
+ .hacts{left:18px;right:88px;bottom:18px;justify-content:stretch}.hacts .btn{flex:1;justify-content:center;padding:0 12px;min-height:48px}
 }
 </style>
 <section class="hero dark" id="hero" data-bg="dark" aria-label="Introduction">
-  <div class="crease" aria-hidden="true"></div>
-  <div class="hmeta mono" aria-hidden="true"><span>Portfolio — 2026</span><span class="hide-m">Qatar · Egypt · Saudi Arabia · UAE · Kuwait</span><span>(26)</span></div>
+    <div class="hmeta mono" aria-hidden="true"><span>Portfolio — 2026</span><span class="hide-m">Qatar · Egypt · Saudi Arabia · UAE · Kuwait</span><span>(26)</span></div>
 
-  <h1 class="bigname bn1" id="bn1"><span>ABDALLAH</span></h1>
   <div class="orb" id="orb" aria-hidden="true"></div>
+  <h1 class="bigname bn1" id="bn1" aria-label="Abdallah Mohamed"><span>ABDALLAH</span></h1>
+  <p class="bigname bn2" id="bn2" aria-hidden="true"><span>MOHAMED<span class="red">.</span></span></p>
 
   <!-- character: body + head as separate layers -->
   <div class="char" id="char" role="img" aria-label="Illustrated character of Abdallah Mohamed. Click to say hi." data-cursor="SAY HI">
-    <svg class="ch-body" id="chBody" viewBox="0 90 1024 1446" aria-hidden="true">
-      <defs>
-        <pattern id="dots" width="12" height="12" patternUnits="userSpaceOnUse"><circle cx="3" cy="3" r="1.6" fill="#fff" opacity=".07"/></pattern>
-        <path id="shirt" d="M-4 1540 L8 1262 C26 1140 118 1076 330 1002 Q520 1092 712 1002 C904 1066 998 1138 1016 1262 L1028 1540 Z"/>
-      </defs>
-      <ellipse cx="512" cy="1530" rx="520" ry="22" fill="#2a2418" opacity=".12"/>
-      <path d="M398 740 L390 978 Q520 1040 668 978 L656 740 Z" fill="#f2a776" stroke="#111" stroke-width="7" stroke-linejoin="round"/>
-      <path d="M396 790 C440 842 488 862 530 862 C580 862 622 832 654 790 L657 860 C620 900 572 912 526 912 C478 912 430 892 394 860 Z" fill="#d98a5c" opacity=".85"/>
-      <use href="#shirt" fill="#151515" stroke="#111" stroke-width="7" stroke-linejoin="round"/>
-      <use href="#shirt" fill="url(#dots)"/>
-      <path d="M386 972 Q520 1034 670 972 L700 1000 Q520 1090 340 1000 Z" fill="#0b0b0b" stroke="#111" stroke-width="6" stroke-linejoin="round"/>
-      <path d="M262 1150 Q292 1310 272 1540 M766 1150 Q736 1310 756 1540" fill="none" stroke="#2f2f2f" stroke-width="5" stroke-linecap="round"/>
+    <svg class="ch-body" id="chBody" viewBox="0 0 1024 1536" aria-hidden="true">
+      <ellipse cx="512" cy="1528" rx="500" ry="18" fill="#000" opacity=".06"/>
+      <image href="char/body.webp" x="0" y="900" width="1024" height="636"/>
     </svg>
     <div class="ch-head" id="chHead">
-      <svg viewBox="0 90 1024 1446" aria-hidden="true">
-        <defs>
-          <clipPath id="eyeL"><path d="M374 495 C392 466 452 460 480 490 C458 518 400 524 374 495 Z"/></clipPath>
-          <clipPath id="eyeR"><path d="M546 490 C574 460 634 466 656 495 C630 524 572 518 546 490 Z"/></clipPath>
-          <pattern id="stub" width="9" height="9" patternUnits="userSpaceOnUse"><path d="M2 1 L3 6 M6 3 L7 8" stroke="#1a0f0a" stroke-width="1.6" stroke-linecap="round" opacity=".75"/></pattern>
-          <path id="beard" d="M335 560 C337 660 352 735 397 785 C428 820 470 840 515 840 C560 840 600 825 640 780 C690 722 705 650 707 560 C700 640 672 700 622 714 C602 740 578 760 560 772 C544 790 530 798 515 798 C500 798 486 790 470 772 C452 760 428 740 408 714 C364 700 340 642 335 560 Z"/>
-          <path id="hair" d="M330 442 C305 402 285 362 290 316 C280 280 295 246 325 230 C320 194 350 164 385 162 C395 130 435 112 470 120 C495 98 545 94 575 110 C610 98 655 110 672 140 C706 140 740 166 745 200 C776 216 790 250 780 286 C800 312 795 352 772 372 C770 402 745 432 712 452 C712 420 708 396 700 370 C692 344 654 320 604 316 C560 312 470 318 428 322 C384 326 352 342 340 364 C336 390 333 414 330 442 Z"/>
-        </defs>
-        <!-- ears -->
-        <path d="M340 530 C302 506 274 528 282 578 C289 628 306 668 344 674 Z" fill="#f2a776" stroke="#111" stroke-width="7" stroke-linejoin="round"/>
-        <path d="M326 560 C306 556 300 580 310 610 C316 628 326 636 334 636" fill="none" stroke="#c9774c" stroke-width="5" stroke-linecap="round"/>
-        <path d="M704 534 C744 508 790 524 782 576 C775 630 750 670 702 674 Z" fill="#f2a776" stroke="#111" stroke-width="7" stroke-linejoin="round"/>
-        <path d="M720 562 C740 556 746 580 736 610 C730 628 720 636 712 636" fill="none" stroke="#c9774c" stroke-width="5" stroke-linecap="round"/>
-        <path d="M296 330 C288 390 306 446 338 478 L346 562 L360 560 L356 380 Z M778 336 C786 394 752 450 712 474 L704 566 L690 562 L698 380 Z" fill="#2a1a12" stroke="#111" stroke-width="5" stroke-linejoin="round"/>
-        <!-- face -->
-        <path d="M336 340 C338 304 380 288 422 290 L608 292 C664 296 702 324 706 384 L708 560 C705 652 690 722 640 780 C600 826 560 842 515 842 C470 842 426 822 396 786 C350 734 336 660 334 560 Z" fill="#f4aa79" stroke="#111" stroke-width="7" stroke-linejoin="round"/>
-        <path d="M640 330 C690 370 700 450 696 560 C692 650 672 716 630 768 C660 700 672 630 672 540 C672 450 664 380 640 330 Z" fill="#e2905f" opacity=".45"/>
-        <!-- beard -->
-        <use href="#beard" fill="#3e2518" opacity=".72"/>
-        <use href="#beard" fill="url(#stub)"/>
-        <path d="M405 650 C440 624 480 619 515 632 C550 619 590 624 626 650 C600 652 580 646 560 648 C540 648 526 652 515 656 C504 652 490 648 470 648 C450 646 430 652 405 650 Z" fill="#26150d"/>
-        <path d="M494 702 L515 738 L536 702 Q515 712 494 702 Z" fill="#26150d"/>
-        <!-- mouth -->
-        <path d="M440 663 C470 655 495 652 515 658 C535 652 560 655 588 663 C560 672 535 676 515 674 C495 676 470 672 440 663 Z" fill="#c57565"/>
-        <path class="mouth" id="mouth" d="M444 665 C470 690 495 699 515 699 C535 699 560 690 584 665 C560 673 535 677 515 676 C495 677 470 673 444 665 Z" fill="#d98a7a"/>
-        <path d="M444 665 C470 671 495 675 515 674 C535 675 560 671 584 665" fill="none" stroke="#7a3d32" stroke-width="3.5" stroke-linecap="round"/>
-        <!-- nose -->
-        <path d="M488 474 C478 528 466 566 462 590 C462 602 474 608 488 602 C496 598 504 600 512 606" fill="none" stroke="#111" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
-        <path d="M488 474 C478 528 466 566 462 590 C470 580 480 534 494 484 Z" fill="#d98a5c" opacity=".7"/>
-        <path d="M548 596 C556 606 568 606 576 598" fill="none" stroke="#111" stroke-width="5" stroke-linecap="round"/>
-        <!-- eyes -->
-        <g id="eL" transform="translate(427 492) scale(1.14) translate(-427 -492)">
-          <path d="M374 495 C392 466 452 460 480 490 C458 518 400 524 374 495 Z" fill="#fdfcf8"/>
-          <g clip-path="url(#eyeL)">
-            <g id="pL"><circle cx="430" cy="492" r="23" fill="#1d130e"/><circle cx="430" cy="492" r="14" fill="#000"/><circle cx="437" cy="485" r="6" fill="#fff"/></g>
-            <g class="lid"><rect x="360" y="420" width="134" height="96" fill="#f4aa79"/><path d="M372 512 Q427 500 482 508" stroke="#111" stroke-width="6" fill="none" stroke-linecap="round"/></g>
+      <svg viewBox="0 0 1024 1536" aria-hidden="true">
+        <image href="char/head.webp" x="0" y="0" width="1024" height="1080"/>
+        <g id="eL">
+          <clipPath id="clipL"><polygon points="474,493 471,485 466,479 454,472 447,470 440,475 438,474 433,474 432,473 419,473 418,474 412,474 399,478 385,486 377,495 381,503 388,510 397,515 399,515 405,518 414,519 415,520 437,520 438,519 443,519 454,515 457,515 467,509 471,503 472,496"/></clipPath>
+          <polygon class="ebox" points="474,493 471,485 466,479 454,472 447,470 440,475 438,474 433,474 432,473 419,473 418,474 412,474 399,478 385,486 377,495 381,503 388,510 397,515 399,515 405,518 414,519 415,520 437,520 438,519 443,519 454,515 457,515 467,509 471,503 472,496" fill="none"/>
+          <g clip-path="url(#clipL)">
+            <g id="pL" transform="translate(28.4 -4.0)"><circle cx="427.6" cy="496.0" r="21.5" fill="#121212"/><circle cx="429.6" cy="491.0" r="3.6" fill="#8a8a8a"/></g>
+            <g class="lid"><rect x="369" y="410" width="113" height="106" fill="#f0a06d"/><path d="M377 516 Q427.6 508 474 516" stroke="#151515" stroke-width="7" fill="none" stroke-linecap="round"/></g>
           </g>
-          <path d="M374 495 C400 524 458 518 480 490" fill="none" stroke="#111" stroke-width="4" stroke-linecap="round"/>
-          <path d="M370 496 C390 464 452 456 484 490" fill="none" stroke="#111" stroke-width="8" stroke-linecap="round"/>
         </g>
-        <g id="eR" transform="translate(601 492) scale(1.14) translate(-601 -492)">
-          <path d="M546 490 C574 460 634 466 656 495 C630 524 572 518 546 490 Z" fill="#fdfcf8"/>
-          <g clip-path="url(#eyeR)">
-            <g id="pR"><circle cx="602" cy="492" r="23" fill="#1d130e"/><circle cx="602" cy="492" r="14" fill="#000"/><circle cx="609" cy="485" r="6" fill="#fff"/></g>
-            <g class="lid lidR"><rect x="534" y="420" width="134" height="96" fill="#f4aa79"/><path d="M546 508 Q601 500 656 512" stroke="#111" stroke-width="6" fill="none" stroke-linecap="round"/></g>
+        <g id="eR">
+          <clipPath id="clipR"><polygon points="650,494 648,489 641,480 628,473 626,473 623,471 619,471 614,476 598,474 597,475 588,475 587,476 577,478 560,487 551,495 551,497 555,505 561,511 568,515 588,521 608,522 609,521 615,521 616,520 624,519 643,511 646,506 647,499 650,496"/></clipPath>
+          <polygon class="ebox" points="650,494 648,489 641,480 628,473 626,473 623,471 619,471 614,476 598,474 597,475 588,475 587,476 577,478 560,487 551,495 551,497 555,505 561,511 568,515 588,521 608,522 609,521 615,521 616,520 624,519 643,511 646,506 647,499 650,496" fill="none"/>
+          <g clip-path="url(#clipR)">
+            <g id="pR" transform="translate(30.6 -7.3)"><circle cx="602.4" cy="497.3" r="21.5" fill="#121212"/><circle cx="604.4" cy="492.3" r="3.6" fill="#8a8a8a"/></g>
+            <g class="lid"><rect x="543" y="411" width="115" height="107" fill="#f0a06d"/><path d="M551 518 Q602.4 510 650 518" stroke="#151515" stroke-width="7" fill="none" stroke-linecap="round"/></g>
           </g>
-          <path d="M546 490 C572 518 630 524 656 495" fill="none" stroke="#111" stroke-width="4" stroke-linecap="round"/>
-          <path d="M542 490 C574 456 636 464 660 496" fill="none" stroke="#111" stroke-width="8" stroke-linecap="round"/>
         </g>
-        <path class="brow" id="bL" d="M352 436 C380 410 432 404 472 418 L469 430 C432 420 392 424 359 446 Z" fill="#1a110c"/>
-        <path class="brow" id="bR" d="M548 418 C590 402 642 408 674 434 L667 444 C632 422 590 420 551 430 Z" fill="#1a110c"/>
-        <!-- hair -->
-        <use href="#hair" fill="#1e140f" stroke="#111" stroke-width="7" stroke-linejoin="round"/>
-        <path d="M340 252 Q382 214 432 226 M410 190 Q470 150 530 170 M520 150 Q580 130 632 160 M600 212 Q660 190 702 232 M690 272 Q736 260 760 302 M452 246 Q512 214 576 236 M330 322 Q356 290 396 290 M622 262 Q666 250 692 292" fill="none" stroke="#6b4632" stroke-width="10" stroke-linecap="round"/>
-        <path d="M380 230 C400 200 440 200 456 222 M540 200 C570 180 612 190 616 216 M650 302 C690 292 722 322 716 352 M470 270 C500 255 530 262 540 280" fill="none" stroke="#0b0705" stroke-width="6" stroke-linecap="round"/>
+        <g class="brow" id="bL"><image href="char/browL.webp" x="352" y="410" width="133" height="52"/></g>
+        <g class="brow" id="bR"><image href="char/browR.webp" x="536" y="411" width="140" height="54"/></g>
       </svg>
     </div>
     <div class="bubble" id="bubble" aria-live="polite"></div>
   </div>
 
-  <h2 class="bigname bn2" id="bn2" aria-label="Mohamed"><span>MOHAMED<span class="red">.</span></span></h2>
 
   <!-- stickers (draggable) -->
   <div class="stk pop label" style="--i:0" data-depth="18" data-cursor="DRAG"><span class="mono" style="color:var(--g)"><span class="dot"></span>Available for work</span><b>Senior Graphic Designer</b></div>
@@ -293,7 +254,6 @@ nav.top.hide{transform:translateY(-110%)}
   <div class="stk pop hand" style="--i:2" data-depth="26" data-cursor="DRAG"><small>a.k.a.</small>Touch
     <svg viewBox="0 0 130 70" aria-hidden="true"><path d="M126 18 C96 6 52 10 26 44" fill="none" stroke="#0f7ae2" stroke-width="3" stroke-linecap="round"/><path d="M22 28 L24 48 L44 44" fill="none" stroke="#0f7ae2" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg>
   </div>
-  <div class="stk pop tape" style="--i:3" data-depth="12" data-cursor="DRAG">Qatar · Egypt · KSA · UAE · Kuwait</div>
   <svg class="doodle pop" style="--i:4;left:31%;top:30%;width:46px" viewBox="0 0 40 40" aria-hidden="true"><path d="M20 2 L23 17 L38 20 L23 23 L20 38 L17 23 L2 20 L17 17 Z" fill="none" stroke="#0f7ae2" stroke-width="2.5" stroke-linejoin="round"/></svg>
   <svg class="doodle d2 pop" style="--i:5;right:31%;top:17%;width:90px" viewBox="0 0 90 24" aria-hidden="true"><path d="M3 14 Q13 3 23 13 T43 13 T63 13 T86 11" fill="none" stroke="#444" stroke-width="2.5" stroke-linecap="round"/></svg>
   <svg class="doodle d2 pop" style="--i:6;left:24%;bottom:34%;width:26px" viewBox="0 0 26 26" aria-hidden="true"><path d="M13 2 V24 M2 13 H24 M5 5 L21 21 M21 5 L5 21" stroke="#444" stroke-width="2.2" stroke-linecap="round"/></svg>
@@ -437,6 +397,7 @@ nav.top.hide{transform:translateY(-110%)}
     </div>
     <div>
       <p class="mono" style="color:var(--r);margin:0 0 18px">(04) About</p>
+      <p class="mono" style="color:var(--g);margin:-8px 0 18px">Abdallah Mohamed Sobhy — Cairo, Egypt</p>
       <h2 class="rv">THE PERSON<br>BEHIND THE <span style="-webkit-text-stroke:1.5px var(--w);color:transparent">PIXELS</span><span class="red">.</span></h2>
       <div class="bio rv">
         <p>With 8 years of experience as a multidisciplinary designer, I focus on creating work that's bold, intentional, and visually striking. My specialty lies in shaping distinctive visual directions that empower brands to communicate effectively, differentiate themselves, and remain memorable.</p>
@@ -444,8 +405,29 @@ nav.top.hide{transform:translateY(-110%)}
         <p>I'm always looking for opportunities to collaborate, challenge creative boundaries, and turn ideas into distinctive visual experiences.</p>
       </div>
       <dl class="facts rv" id="facts"></dl>
-      <div class="abacts rv"><a class="btn solid" data-mag data-cv href="#"><span class="in">Download CV ↓</span></a><a class="btn ghost" data-mag href="#contact"><span class="in">Work with me</span></a></div>
+      <div class="abacts rv"><a class="btn solid" data-mag data-cv href="#"><span class="in">View full CV ↗</span></a><a class="btn ghost" data-mag href="#contact"><span class="in">Work with me</span></a></div>
     </div>
+  </div>
+  <style>
+  .cv{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:clamp(30px,5vw,90px);margin-top:clamp(70px,9vw,130px);padding-top:40px;border-top:1px solid #e2e2e2}
+  .cv h3{margin:0 0 22px;font:700 clamp(28px,3vw,44px)/1 var(--disp);letter-spacing:-.04em}
+  .jobs{list-style:none;margin:0;padding:0}
+  .jobs li{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:4px 20px;padding:18px 0;border-bottom:1px solid #ececec;transition:padding .4s var(--out)}
+  .jobs li:hover{padding-left:10px}
+  .jobs b{font:700 clamp(18px,1.6vw,22px)/1.2 var(--disp);letter-spacing:-.02em}
+  .jobs li:first-child b{color:var(--r)}
+  .jobs .role{color:#6e6e6e;grid-column:1}
+  .jobs .when{grid-row:1/3;grid-column:2;text-align:right;color:var(--g);white-space:nowrap}
+  .certs{list-style:none;margin:0 0 40px;padding:0}
+  .certs li{padding:12px 0;border-bottom:1px solid #ececec;display:flex;justify-content:space-between;gap:16px}
+  .certs span{color:var(--g);white-space:nowrap}
+  .chips{display:flex;flex-wrap:wrap;gap:8px}
+  .chips span{border:1px solid #d6d6d6;border-radius:40px;padding:8px 14px;font-size:14px}
+  @media(max-width:860px){.cv{grid-template-columns:minmax(0,1fr)}.jobs li{grid-template-columns:minmax(0,1fr)}.jobs .when{grid-row:auto;grid-column:1;text-align:left;white-space:normal}}
+  </style>
+  <div class="cv">
+    <div class="rv"><h3>Experience<span class="red">.</span></h3><ul class="jobs" id="jobs"></ul></div>
+    <div class="rv"><h3>Certifications<span class="red">.</span></h3><ul class="certs" id="certs"></ul><h3>Skills<span class="red">.</span></h3><div class="chips" id="skills"></div></div>
   </div>
 </section>
 
@@ -578,11 +560,26 @@ footer .fn{font:700 clamp(46px,12.4vw,220px)/.8 var(--disp);letter-spacing:-.07e
   </div>
 </footer>
 
+<!-- ============ WHATSAPP (always visible) ============ -->
+<style>
+.wa{position:fixed;right:20px;bottom:20px;z-index:160;display:flex;align-items:center;gap:0;height:60px;min-width:60px;padding:0 17px;border-radius:40px;background:#25D366;color:#fff;box-shadow:0 10px 24px rgba(37,211,102,.35),0 2px 6px rgba(0,0,0,.12);transition:gap .4s var(--out),padding .4s var(--out),transform .3s}
+.wa svg{width:26px;height:26px;flex:none}
+.wa span{max-width:0;overflow:hidden;white-space:nowrap;font:600 14px/1 var(--body);transition:max-width .5s var(--out)}
+.wa:hover,.wa:focus-visible{gap:10px;padding-right:22px}.wa:hover span,.wa:focus-visible span{max-width:220px}
+.wa::before{content:"";position:absolute;inset:0;border-radius:inherit;background:#25D366;z-index:-1;animation:waring 2.4s ease-out infinite}
+@keyframes waring{0%{opacity:.5;transform:scale(1)}100%{opacity:0;transform:scale(1.45)}}
+@media(max-width:600px){.wa{right:16px;bottom:18px;height:54px;min-width:54px;padding:0 14px}}
+</style>
+<a class="wa" href="https://wa.me/201028773687" target="_blank" rel="noopener" aria-label="Chat on WhatsApp: +20 102 877 3687" data-cursor="CHAT">
+  <svg viewBox="0 0 32 32" aria-hidden="true"><path fill="#fff" d="M16 3C8.8 3 3 8.7 3 15.8c0 2.5.7 4.9 2 6.9L3.1 29l6.5-1.8a13 13 0 0 0 6.4 1.6c7.2 0 13-5.7 13-12.8S23.2 3 16 3zm0 23.4c-2 0-4-.6-5.7-1.6l-.4-.2-3.9 1 1-3.7-.3-.4a10.4 10.4 0 0 1-1.6-5.6C5.1 10 10 5.3 16 5.3S26.9 10 26.9 15.9 22 26.4 16 26.4z"/><path fill="#fff" d="M21.9 18.5c-.3-.2-1.9-.9-2.2-1s-.5-.2-.7.2-.8 1-1 1.2-.4.2-.7.1a8.6 8.6 0 0 1-4.3-3.7c-.3-.5.3-.5.9-1.6.1-.2 0-.4 0-.5l-1-2.4c-.3-.6-.5-.5-.7-.5h-.6c-.2 0-.6.1-.9.4s-1.2 1.1-1.2 2.7 1.2 3.2 1.4 3.4 2.4 3.6 5.7 5c2.1.9 2.9 1 4 .8.6-.1 1.9-.8 2.2-1.5s.3-1.4.2-1.5-.3-.2-.6-.3z"/></svg>
+  <span>Chat on WhatsApp</span>
+</a>
+
 <!-- ============ PROJECT OVERLAY ============ -->
 <style>
 #pv{position:fixed;inset:0;z-index:150;background-color:var(--k);background-image:var(--paper);color:var(--w);overflow-y:auto;overscroll-behavior:contain;visibility:hidden;clip-path:inset(50% 50% 50% 50%)}
 #pv.open{visibility:visible}
-#pv .bar{position:sticky;top:0;z-index:5;display:flex;justify-content:space-between;align-items:center;gap:12px;padding:16px max(4vw,18px);background:rgba(244,242,236,.95);border-bottom:1px solid rgba(0,0,0,.07)}
+#pv .bar{position:sticky;top:0;z-index:5;display:flex;justify-content:space-between;align-items:center;gap:12px;padding:16px max(4vw,18px);background:rgba(255,255,255,.95);border-bottom:1px solid rgba(0,0,0,.07)}
 #pv .bar .nv{display:flex;gap:8px}
 #pv .bar button{min-height:46px;padding:0 18px;border-radius:40px;border:1px solid #d6d6d6;font:500 11px var(--mono);letter-spacing:.1em;text-transform:uppercase;transition:all .3s}
 #pv .bar button:hover{background:var(--w);color:var(--k)}
@@ -626,17 +623,19 @@ footer .fn{font:700 clamp(46px,12.4vw,220px)/.8 var(--disp);letter-spacing:-.07e
 /* ================= CONFIG — replace with real details ================= */
 const CONFIG={
   email:"hello@abdallahmohamed.com",
-  whatsapp:"",                       // e.g. "+20 100 000 0000"
-  behance:"https://www.behance.net/",
+  whatsapp:"+20 102 877 3687",
+  behance:"https://www.behance.net/Abdallah_mohamed",
   instagram:"https://www.instagram.com/",
   linkedin:"https://www.linkedin.com/",
   photo:"abdallah.jpg",              // put your photo next to index.html with this name
-  cv:"",                             // e.g. "abdallah-mohamed-cv.pdf"
+  cv:"https://www.behance.net/Abdallah_mohamed/resume",
   formEndpoint:""                    // e.g. a Formspree / Getform URL once hosted
 };
 const ABOUT=[ // fill with verified info only
-  ["Experience","8 years as a multidisciplinary designer"],
-  ["Education","Add degree or qualifications"],
+  ["Now","Senior Graphic Designer at Creative Circle, Qatar (since May 2024)"],
+  ["Based in","Cairo, Egypt"],
+  ["Experience","8+ years as a multidisciplinary designer"],
+  ["Languages","English (Advanced)"],
   ["What I do","Brand identity · Art direction · Social media · Campaigns & key visuals · AI visuals · Design systems"],
   ["Worked across","Qatar · Egypt · Saudi Arabia · UAE · Kuwait"],
   ["Selected clients","Marriott · The Westin Doha · Waldorf Astoria · talabat · ahlibank · and more"]
@@ -829,44 +828,39 @@ $$("#ov a").forEach(a=>a.addEventListener("click",()=>setMenu(false)));
 
 /* ================= HERO: character + stickers ================= */
 {
-const hero=$("#hero"),ch=$("#char"),head=$("#chHead"),pL=$("#pL"),pR=$("#pR"),eL=$("#eL"),eR=$("#eR"),bL=$("#bL"),bR=$("#bR"),mouth=$("#mouth"),bub=$("#bubble");
-const MOUTH={n:"M444 665 C470 690 495 699 515 699 C535 699 560 690 584 665 C560 673 535 677 515 676 C495 677 470 673 444 665 Z",s:"M436 660 C466 708 494 718 515 718 C536 718 564 708 594 658 C560 673 535 677 515 676 C495 677 470 673 436 660 Z",o:"M478 666 C488 712 502 722 515 722 C528 722 542 712 552 666 C540 673 528 677 515 676 C502 677 490 673 478 666 Z"};
-let tx=0,ty=0,inside=false,hx=0,hy=0,ex=0,ey=0,last=performance.now(),speed=0,curious=0;
-const setMouth=k=>mouth.setAttribute("d",MOUTH[k]);
-hero.addEventListener("pointermove",e=>{const r=ch.getBoundingClientRect();const cx=r.left+r.width/2,cy=r.top+r.height*.42;
+const hero=$("#hero"),ch=$("#char"),head=$("#chHead"),bub=$("#bubble");
+const EYES=[["L",[427.6,496.0],[28.4,-4]],["R",[602.4,497.3],[30.6,-7.3]]].map(([k,c,rest])=>({box:$(`#e${k} .ebox`),p:$(`#p${k}`),c,rest,x:rest[0],y:rest[1]}));
+const bL=$("#bL"),bR=$("#bR");
+let tx=0,ty=0,inside=false,hx=0,hy=0,speed=0,curious=0,winking=false;
+hero.addEventListener("pointermove",e=>{const r=ch.getBoundingClientRect();const cx=r.left+r.width/2,cy=r.top+r.height*.32;
   const nx=(e.clientX-cx)/(innerWidth/2),ny=(e.clientY-cy)/(innerHeight/2);speed=Math.min(1,Math.hypot(nx-tx,ny-ty)*6);tx=Math.max(-1,Math.min(1,nx));ty=Math.max(-1,Math.min(1,ny));inside=true;mx=e.clientX;my=e.clientY},{passive:true});
 hero.addEventListener("pointerleave",()=>{inside=false});
-ch.addEventListener("pointerenter",()=>{if(!winking)setMouth("s")});
-ch.addEventListener("pointerleave",()=>{if(!winking)setMouth("n")});
-/* eyes: pupils aim from each eye's centre toward the cursor */
-function aim(eye,pupil,cur){const r=eye.getBoundingClientRect();const cx=r.left+r.width/2,cy=r.top+r.height/2;
-  let dx,dy;if(inside){dx=mx-cx;dy=my-cy}else{dx=Math.sin(performance.now()/1900)*120;dy=Math.cos(performance.now()/2600)*40}
-  const a=Math.atan2(dy,dx),d=Math.min(1,Math.hypot(dx,dy)/(r.width*4));const tx2=Math.cos(a)*24*d,ty2=Math.sin(a)*9*d;
-  cur.x+=(tx2-cur.x)*.2;cur.y+=(ty2-cur.y)*.2;pupil.setAttribute("transform",`translate(${cur.x.toFixed(2)} ${cur.y.toFixed(2)})`)}
-const cL={x:0,y:0},cR={x:0,y:0};
+/* pupils: aim from each eye's own centre; at rest they keep the drawing's sideways glance */
+function aim(E,t){let gx,gy;
+  if(inside){const r=E.box.getBoundingClientRect();const dx=mx-(r.left+r.width/2),dy=my-(r.top+r.height/2);const a=Math.atan2(dy,dx),d=Math.min(1,Math.hypot(dx,dy)/(r.width*3));gx=Math.cos(a)*29*d;gy=Math.sin(a)*8*d}
+  else{gx=E.rest[0]+Math.sin(t/3100)*2;gy=E.rest[1]}
+  E.x+=(gx-E.x)*.18;E.y+=(gy-E.y)*.18;E.p.setAttribute("transform",`translate(${E.x.toFixed(2)} ${E.y.toFixed(2)})`)}
 function frame(t){
-  const gx=inside?tx:Math.sin(t/2400)*.25,gy=inside?ty:Math.sin(t/3100)*.15;
-  hx+=(gx-hx)*.06;hy+=(gy-hy)*.06; // head lags behind the eyes
-  const breathe=Math.sin(t/670)*2.2,tilt=curious*5;
-  head.style.transform=`translate(${hx*8}px,${hy*5+breathe}px) rotateY(${hx*9}deg) rotateX(${-hy*7}deg) rotateZ(${hx*1.5+tilt}deg)`;
-  aim(eL,pL,cL);aim(eR,pR,cR);
-  speed*=.92;const lift=-speed*12-(curious?10:0);
-  bL.style.transform=`translateY(${lift-(curious?8:0)}px)`;bR.style.transform=`translateY(${lift}px) rotate(${curious*-4}deg)`;
+  const gx=inside?tx:Math.sin(t/2600)*.12,gy=inside?ty:Math.sin(t/3300)*.08;
+  hx+=(gx-hx)*.06;hy+=(gy-hy)*.06; // head trails the eyes
+  const breathe=Math.sin(t/700)*2,tilt=curious*4;
+  head.style.transform=`translate(${hx*7}px,${hy*4+breathe}px) rotateY(${hx*8}deg) rotateX(${-hy*6}deg) rotateZ(${hx*1.2+tilt}deg)`;
+  EYES.forEach(E=>aim(E,t));
+  speed*=.92;const lift=-speed*10-curious*9;
+  bL.style.transform=`translateY(${lift}px)`;bR.style.transform=`translateY(${lift+curious*4}px)`;
   requestAnimationFrame(frame)}
-/* blinking, curiosity */
 function blink(){if(!winking){head.classList.add("blink");setTimeout(()=>head.classList.remove("blink"),130);if(Math.random()<.22)setTimeout(()=>{head.classList.add("blink");setTimeout(()=>head.classList.remove("blink"),120)},260)}setTimeout(blink,2200+Math.random()*4200)}
-function wonder(){curious=1;setMouth("o");setTimeout(()=>{curious=0;if(!winking)setMouth("n")},1500);setTimeout(wonder,9000+Math.random()*9000)}
-/* click: wink + hello */
-let winking=false;const HI=["Hi! I'm Touch.","Let's make something bold.","Scroll down — the good stuff's there.","Got a project in mind?"];let hi=0;
-ch.addEventListener("click",()=>{winking=true;head.classList.add("winkL");setMouth("s");bub.textContent=HI[hi++%HI.length];bub.classList.add("on");
-  setTimeout(()=>{head.classList.remove("winkL");winking=false},420);clearTimeout(ch._t);ch._t=setTimeout(()=>{bub.classList.remove("on");setMouth("n")},2400)});
+function wonder(){curious=1;setTimeout(()=>{curious=0},1400);setTimeout(wonder,9000+Math.random()*9000)}
+const HI=["Hi! I'm Touch.","Let's make something bold.","Scroll down — the good stuff's there.","Got a project in mind?"];let hi=0;
+ch.addEventListener("click",()=>{winking=true;head.classList.add("winkR");bub.textContent=HI[hi++%HI.length];bub.classList.add("on");
+  setTimeout(()=>{head.classList.remove("winkR");winking=false},420);clearTimeout(ch._t);ch._t=setTimeout(()=>bub.classList.remove("on"),2400)});
 if(!reduce){requestAnimationFrame(frame);setTimeout(blink,1800);setTimeout(wonder,7000)}
-else{hero.addEventListener("pointermove",()=>{aim(eL,pL,cL);aim(eR,pR,cR)})}
+else hero.addEventListener("pointermove",()=>EYES.forEach(E=>aim(E,0)));
 
 /* stickers: parallax + drag */
 const stk=$$("#hero .stk");
 if(fine&&!reduce)hero.addEventListener("pointermove",e=>{const x=e.clientX/innerWidth-.5,y=e.clientY/innerHeight-.5;stk.forEach(s=>{const d=+s.dataset.depth;s.style.setProperty("--px",`${x*d}px`);s.style.setProperty("--py",`${y*d}px`)});
-  $("#orb").style.translate=`${x*-14}px ${y*-10}px`;$("#bn1").style.translate=`${x*-10}px 0`},{passive:true});
+  $("#orb").style.translate=`${x*-14}px ${y*-10}px`},{passive:true});
 stk.forEach(s=>{let sx,sy,ox=0,oy=0,on=false;
   s.addEventListener("pointerdown",e=>{on=true;s.classList.add("drag");s.setPointerCapture(e.pointerId);sx=e.clientX-ox;sy=e.clientY-oy;s.style.zIndex=7});
   s.addEventListener("pointermove",e=>{if(!on)return;ox=e.clientX-sx;oy=e.clientY-sy;s.style.setProperty("--dx",ox+"px");s.style.setProperty("--dy",oy+"px")});
@@ -991,6 +985,12 @@ if(fine){const pr=$("#prev");let px=0,py=0,tx=0,ty=0,on=false;
 /* ================= ABOUT ================= */
 $("#portrait").innerHTML=`<svg viewBox="0 0 400 500" role="img" aria-label="Portrait placeholder"><rect width="400" height="500" fill="#ececec"/><circle cx="200" cy="190" r="78" fill="#d6d6d6"/><path d="M60 500 Q70 320 200 300 Q330 320 340 500Z" fill="#d6d6d6"/><line x1="0" y1="430" x2="400" y2="430" stroke="#d6d6d6"/></svg><span class="cap mono">Portrait — replace with B&amp;W photo</span>`;
 if(CONFIG.photo){const ph=new Image();ph.onload=()=>{$("#portrait").innerHTML=`<img src="${esc(ph.src)}" alt="Abdallah Mohamed" style="width:100%;height:100%;object-fit:cover">`};ph.src=CONFIG.photo}
+const JOBS=[["Creative Circle","Senior Graphic Designer","May 2024 – Present","Qatar"],["RTH Marketing Agency","Senior Graphic Designer · Part-time","Mar 2024 – May 2024","Doha, Qatar"],["Tamm Real Estate","Senior Graphic Designer · Part-time","Sep 2023 – Mar 2024","Saudi Arabia"],["Dataline Technology Services","Senior Graphic Designer","Mar 2023 – Feb 2024","Qatar"],["BE Group","Senior Graphic Designer","Mar 2022 – Feb 2023","Egypt"],["Op-Studio Advertising Agency","Senior Graphic Designer","Jan 2020 – Mar 2022","Egypt"],["Op-Studio Advertising Agency","Junior Graphic Designer","Feb 2019 – Jan 2020","Cairo, Egypt"],["Smartcirt Kuwait Advertising Agency","Junior Graphic Designer","Oct 2017 – Feb 2019","Egypt"],["Freelance","Graphic Designer & Photographer","Aug 2014 – Oct 2017","Cairo, Egypt"]];
+const CERTS=[["Art Direction — Creato Academy","2023"],["Art Direction — CAS (Cairo Ad School)","2022"],["Adobe Illustrator — Career College Egypt","2016"],["Adobe Photoshop — Career College Egypt","2016"],["Adobe InDesign — Career College Egypt","2016"]];
+const SKILLS=["Creative & conceptual","Digital design","Print design","Attention to detail","Leadership","Project management","Management","Communication","Interpersonal skills"];
+$("#jobs").innerHTML=JOBS.map(([c,r,w,l])=>`<li><b>${esc(c)}</b><span class="when mono">${esc(w)}<br>${esc(l)}</span><span class="role">${esc(r)}</span></li>`).join("");
+$("#certs").innerHTML=CERTS.map(([c,y])=>`<li>${esc(c)}<span class="mono">${y}</span></li>`).join("");
+$("#skills").innerHTML=SKILLS.map(s=>`<span>${esc(s)}</span>`).join("");
 $("#facts").innerHTML=ABOUT.map(([k,v])=>`<div><dt class="mono">${esc(k)}</dt><dd class="${/^Add /.test(v)?"todo":""}">${esc(v)}</dd></div>`).join("");
 
 /* ================= CLIENTS ================= */
@@ -1007,9 +1007,9 @@ const mailto=`mailto:${CONFIG.email}`;
 $("#mailA").textContent=CONFIG.email;$("#mailA").href=mailto;$("#bigMail").href=mailto;
 const links=[["Behance",CONFIG.behance],["Instagram",CONFIG.instagram],["LinkedIn",CONFIG.linkedin]];
 if(CONFIG.whatsapp)links.unshift(["WhatsApp","https://wa.me/"+CONFIG.whatsapp.replace(/\D/g,"")]);
-$("#soc").innerHTML=links.map(([n,u])=>`<li><a href="${esc(u)}" target="_blank" rel="noopener">${n}<span>↗</span></a></li>`).join("")+`<li><a href="${esc(CONFIG.cv||"#")}" data-cv ${CONFIG.cv?"download":""}>Download CV<span>↓</span></a></li>`;
+$("#soc").innerHTML=links.map(([n,u])=>`<li><a href="${esc(u)}" target="_blank" rel="noopener">${n}<span>↗</span></a></li>`).join("")+`<li><a href="${esc(CONFIG.cv||"#")}" data-cv target="_blank" rel="noopener">View CV<span>↗</span></a></li>`;
 $("#fsoc").innerHTML=links.map(([n,u])=>`<a href="${esc(u)}" target="_blank" rel="noopener">${n}</a>`).join("");
-$$("[data-cv]").forEach(a=>{if(CONFIG.cv)a.href=CONFIG.cv;else a.addEventListener("click",e=>{e.preventDefault();toast("CV coming soon — add the file path in CONFIG.cv")})});
+$$("[data-cv]").forEach(a=>{if(CONFIG.cv){a.href=CONFIG.cv;a.target="_blank";a.rel="noopener"}else a.addEventListener("click",e=>{e.preventDefault();toast("CV coming soon — add the file path in CONFIG.cv")})});
 async function copy(text,btn,label){try{await navigator.clipboard.writeText(text);btn.textContent="Copied ✓";btn.classList.add("ok")}catch{btn.textContent="Select & copy";}setTimeout(()=>{btn.textContent=label;btn.classList.remove("ok")},1800)}
 $("#copyMail").onclick=e=>copy(CONFIG.email,e.currentTarget,"Copy email");
 function toast(msg){const t=document.createElement("div");t.className="mono";t.textContent=msg;Object.assign(t.style,{position:"fixed",left:"50%",bottom:"24px",transform:"translateX(-50%)",background:"#0f7ae2",color:"#fff",padding:"14px 20px",borderRadius:"40px",zIndex:400});document.body.appendChild(t);setTimeout(()=>t.remove(),2600)}
