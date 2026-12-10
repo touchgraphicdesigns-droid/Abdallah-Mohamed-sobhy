@@ -140,19 +140,19 @@ nav.top.hide{transform:translateY(-110%)}
 .bn2 span{transition-delay:.12s}
 .bn2 .red{color:var(--r);-webkit-text-stroke:0}
 .orb{position:absolute;z-index:1;left:50%;top:23%;width:min(34vw,430px);aspect-ratio:1;margin-left:calc(min(34vw,430px)/-2);border-radius:50%;background:var(--r) radial-gradient(rgba(255,255,255,.22) 1.2px,transparent 1.6px) 0 0/9px 9px}
-.char{position:absolute;z-index:3;left:50%;bottom:0;width:min(44vw,540px,74svh);aspect-ratio:600/720;transform:translateX(-50%);perspective:900px;cursor:pointer;-webkit-tap-highlight-color:transparent}
+.char{position:absolute;z-index:3;left:50%;bottom:0;width:min(36vw,480px,52svh);aspect-ratio:1024/1446;transform:translateX(-50%);perspective:900px;cursor:pointer;-webkit-tap-highlight-color:transparent}
 .char>.ch-head,.char>svg{position:absolute;inset:0;width:100%;height:100%}
 .char svg{overflow:visible}
 .ch-body{transform-origin:50% 100%;animation:breathe 4.2s ease-in-out infinite}
 @keyframes breathe{50%{transform:scaleY(1.012) scaleX(1.004)}}
-.ch-head{transform-origin:50% 63%;will-change:transform;transform-style:preserve-3d}
-.lid{transform:translateY(-36px);transition:transform .085s ease-in}
+.ch-head{transform-origin:50% 50%;will-change:transform;transform-style:preserve-3d}
+.lid{transform:translateY(-64px);transition:transform .085s ease-in}
 .blink .lid{transform:translateY(0)}
-.sleepy .lid{transform:translateY(-16px)}
-.winkL .lidL{transform:translateY(0)}
+.sleepy .lid{transform:translateY(-30px)}
+.winkL .lidR{transform:translateY(0)}
 .brow{transform-box:fill-box;transform-origin:center;transition:transform .35s var(--out)}
 .mouth{transition:d .3s var(--out)}
-.bubble{position:absolute;left:68%;top:4%;z-index:5;background:#fff;color:var(--w);font:400 clamp(20px,2vw,28px)/1 var(--hand);padding:12px 18px;border:2px solid var(--w);border-radius:22px 22px 22px 4px;transform:scale(0) rotate(-6deg);transform-origin:0 100%;transition:transform .45s cubic-bezier(.34,1.56,.64,1);white-space:nowrap;pointer-events:none}
+.bubble{position:absolute;left:74%;top:6%;z-index:5;background:#fff;color:var(--w);font:400 clamp(20px,2vw,28px)/1 var(--hand);padding:12px 18px;border:2px solid var(--w);border-radius:22px 22px 22px 4px;transform:scale(0) rotate(-6deg);transform-origin:0 100%;transition:transform .45s cubic-bezier(.34,1.56,.64,1);white-space:nowrap;pointer-events:none}
 .bubble.on{transform:scale(1) rotate(-6deg)}
 /* stickers */
 .stk{position:absolute;z-index:5;transform:translate(calc(var(--px,0px) + var(--dx,0px)),calc(var(--py,0px) + var(--dy,0px))) rotate(var(--rot,0deg));transition:filter .3s,scale .3s var(--out);touch-action:none;user-select:none}
@@ -192,8 +192,8 @@ nav.top.hide{transform:translateY(-110%)}
  .hmeta .hide-m,.doodle,.seal{display:none}
  .bigname{font-size:18vw}
  .bn1{top:16%}.bn2{bottom:auto;top:calc(16% + 17vw)}
- .orb{top:auto;bottom:calc(min(100vw,64svh)*1.2*.38);width:62vw;margin-left:-31vw}
- .char{width:min(100vw,64svh)}
+ .orb{top:auto;bottom:calc(min(92vw,50svh)*1.412*.5);width:62vw;margin-left:-31vw}
+ .char{width:min(92vw,50svh)}
  .label{--rot:-5deg;left:4%;top:calc(16% + 38vw);padding:9px 12px;max-width:160px}.label b{font-size:16px}.label .mono{font-size:9px}
  .hand{--rot:-8deg;right:5%;top:calc(16% + 37vw);font-size:46px}.hand svg{display:none}
  .tape{left:-2%;bottom:96px;font-size:10px}
@@ -209,67 +209,75 @@ nav.top.hide{transform:translateY(-110%)}
 
   <!-- character: body + head as separate layers -->
   <div class="char" id="char" role="img" aria-label="Illustrated character of Abdallah Mohamed. Click to say hi." data-cursor="SAY HI">
-    <svg class="ch-body" id="chBody" viewBox="0 0 600 720" aria-hidden="true">
+    <svg class="ch-body" id="chBody" viewBox="0 90 1024 1446" aria-hidden="true">
       <defs>
-        <pattern id="dots" width="7" height="7" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.1" fill="#fff" opacity=".16"/></pattern>
-        <path id="shirt" d="M40 724 C46 640 92 586 172 561 C206 550 232 539 250 529 Q300 563 350 529 C368 539 394 550 428 561 C508 586 554 640 560 724 Z"/>
+        <pattern id="dots" width="12" height="12" patternUnits="userSpaceOnUse"><circle cx="3" cy="3" r="1.6" fill="#fff" opacity=".07"/></pattern>
+        <path id="shirt" d="M-4 1540 L8 1262 C26 1140 118 1076 330 1002 Q520 1092 712 1002 C904 1066 998 1138 1016 1262 L1028 1540 Z"/>
       </defs>
-      <ellipse cx="300" cy="716" rx="240" ry="14" fill="#2a2418" opacity=".14"/>
-      <path d="M262 420 C263 465 258 503 250 530 Q300 562 350 530 C342 503 337 465 338 420 Z" fill="#d49a73" stroke="#2a2a2a" stroke-width="4" stroke-linejoin="round"/>
-      <path d="M262 452 Q300 488 338 452 L339 472 Q300 506 261 472 Z" fill="#b5795a" opacity=".55"/>
-      <use href="#shirt" fill="#1d1d1f" stroke="#2a2a2a" stroke-width="4"/>
+      <ellipse cx="512" cy="1530" rx="520" ry="22" fill="#2a2418" opacity=".12"/>
+      <path d="M398 740 L390 978 Q520 1040 668 978 L656 740 Z" fill="#f2a776" stroke="#111" stroke-width="7" stroke-linejoin="round"/>
+      <path d="M396 790 C440 842 488 862 530 862 C580 862 622 832 654 790 L657 860 C620 900 572 912 526 912 C478 912 430 892 394 860 Z" fill="#d98a5c" opacity=".85"/>
+      <use href="#shirt" fill="#151515" stroke="#111" stroke-width="7" stroke-linejoin="round"/>
       <use href="#shirt" fill="url(#dots)"/>
-      <path d="M250 529 Q300 563 350 529" fill="none" stroke="#3b3b3e" stroke-width="11" stroke-linecap="round"/>
-      <path d="M172 604 Q190 654 182 720 M428 604 Q410 654 418 720 M262 600 Q270 640 262 690" fill="none" stroke="#3a3a3c" stroke-width="3" stroke-linecap="round"/>
+      <path d="M386 972 Q520 1034 670 972 L700 1000 Q520 1090 340 1000 Z" fill="#0b0b0b" stroke="#111" stroke-width="6" stroke-linejoin="round"/>
+      <path d="M262 1150 Q292 1310 272 1540 M766 1150 Q736 1310 756 1540" fill="none" stroke="#2f2f2f" stroke-width="5" stroke-linecap="round"/>
     </svg>
     <div class="ch-head" id="chHead">
-      <svg viewBox="0 0 600 720" aria-hidden="true">
+      <svg viewBox="0 90 1024 1446" aria-hidden="true">
         <defs>
-          <clipPath id="eyeL"><ellipse cx="255" cy="292" rx="27" ry="17"/></clipPath>
-          <clipPath id="eyeR"><ellipse cx="345" cy="292" rx="27" ry="17"/></clipPath>
-          <pattern id="stub" width="6" height="6" patternUnits="userSpaceOnUse"><circle cx="1.5" cy="1.5" r="1" fill="#000" opacity=".35"/><circle cx="4.5" cy="4.5" r=".8" fill="#fff" opacity=".08"/></pattern>
-          <pattern id="hairt" width="10" height="10" patternUnits="userSpaceOnUse" patternTransform="rotate(-30)"><path d="M0 5 H10" stroke="#fff" stroke-width="1" opacity=".07"/></pattern>
-          <path id="beard" d="M184 300 C186 405 236 472 300 476 C364 472 414 405 416 300 C410 352 388 392 362 398 C344 402 326 392 300 392 C274 392 256 402 238 398 C212 392 190 352 184 300 Z"/>
-          <path id="hairTop" d="M188 266 C176 232 172 198 188 172 C184 140 212 114 242 116 C252 90 284 82 306 96 C324 76 362 78 376 102 C404 96 432 120 426 150 C444 176 438 224 416 266 C410 238 400 222 388 214 C378 232 354 238 334 226 C316 240 284 238 268 224 C250 234 222 232 212 214 C200 226 192 242 188 266 Z"/>
+          <clipPath id="eyeL"><path d="M374 495 C392 466 452 460 480 490 C458 518 400 524 374 495 Z"/></clipPath>
+          <clipPath id="eyeR"><path d="M546 490 C574 460 634 466 656 495 C630 524 572 518 546 490 Z"/></clipPath>
+          <pattern id="stub" width="9" height="9" patternUnits="userSpaceOnUse"><path d="M2 1 L3 6 M6 3 L7 8" stroke="#1a0f0a" stroke-width="1.6" stroke-linecap="round" opacity=".75"/></pattern>
+          <path id="beard" d="M335 560 C337 660 352 735 397 785 C428 820 470 840 515 840 C560 840 600 825 640 780 C690 722 705 650 707 560 C700 640 672 700 622 714 C602 740 578 760 560 772 C544 790 530 798 515 798 C500 798 486 790 470 772 C452 760 428 740 408 714 C364 700 340 642 335 560 Z"/>
+          <path id="hair" d="M330 442 C305 402 285 362 290 316 C280 280 295 246 325 230 C320 194 350 164 385 162 C395 130 435 112 470 120 C495 98 545 94 575 110 C610 98 655 110 672 140 C706 140 740 166 745 200 C776 216 790 250 780 286 C800 312 795 352 772 372 C770 402 745 432 712 452 C712 420 708 396 700 370 C692 344 654 320 604 316 C560 312 470 318 428 322 C384 326 352 342 340 364 C336 390 333 414 330 442 Z"/>
         </defs>
-        <ellipse cx="186" cy="318" rx="20" ry="32" fill="#e0a57d" stroke="#2a2a2a" stroke-width="4"/>
-        <ellipse cx="414" cy="318" rx="20" ry="32" fill="#e0a57d" stroke="#2a2a2a" stroke-width="4"/>
-        <path d="M190 306 Q182 318 192 332 M410 306 Q418 318 408 332" fill="none" stroke="#b5795a" stroke-width="3" stroke-linecap="round"/>
-        <path d="M300 150 C388 150 418 225 416 310 C414 400 372 462 300 468 C228 462 186 400 184 310 C182 225 212 150 300 150 Z" fill="#e8b089" stroke="#2a2a2a" stroke-width="4"/>
-        <path d="M352 166 C396 196 414 250 410 320 C406 380 382 430 340 456 C376 412 390 360 388 300 C386 240 374 196 352 166 Z" fill="#c98a64" opacity=".35"/>
-        <ellipse cx="236" cy="352" rx="22" ry="10" fill="#e07a62" opacity=".2"/>
-        <ellipse cx="364" cy="352" rx="22" ry="10" fill="#e07a62" opacity=".2"/>
-        <use href="#beard" fill="#2a2422"/>
+        <!-- ears -->
+        <path d="M340 530 C302 506 274 528 282 578 C289 628 306 668 344 674 Z" fill="#f2a776" stroke="#111" stroke-width="7" stroke-linejoin="round"/>
+        <path d="M326 560 C306 556 300 580 310 610 C316 628 326 636 334 636" fill="none" stroke="#c9774c" stroke-width="5" stroke-linecap="round"/>
+        <path d="M704 534 C744 508 790 524 782 576 C775 630 750 670 702 674 Z" fill="#f2a776" stroke="#111" stroke-width="7" stroke-linejoin="round"/>
+        <path d="M720 562 C740 556 746 580 736 610 C730 628 720 636 712 636" fill="none" stroke="#c9774c" stroke-width="5" stroke-linecap="round"/>
+        <path d="M296 330 C288 390 306 446 338 478 L346 562 L360 560 L356 380 Z M778 336 C786 394 752 450 712 474 L704 566 L690 562 L698 380 Z" fill="#2a1a12" stroke="#111" stroke-width="5" stroke-linejoin="round"/>
+        <!-- face -->
+        <path d="M336 340 C338 304 380 288 422 290 L608 292 C664 296 702 324 706 384 L708 560 C705 652 690 722 640 780 C600 826 560 842 515 842 C470 842 426 822 396 786 C350 734 336 660 334 560 Z" fill="#f4aa79" stroke="#111" stroke-width="7" stroke-linejoin="round"/>
+        <path d="M640 330 C690 370 700 450 696 560 C692 650 672 716 630 768 C660 700 672 630 672 540 C672 450 664 380 640 330 Z" fill="#e2905f" opacity=".45"/>
+        <!-- beard -->
+        <use href="#beard" fill="#3e2518" opacity=".72"/>
         <use href="#beard" fill="url(#stub)"/>
-        <path d="M262 384 C274 372 290 372 300 379 C310 372 326 372 338 384 C326 391 312 390 300 387 C288 390 274 391 262 384 Z" fill="#211c1a"/>
-        <path class="mouth" id="mouth" d="M282 405 Q300 413 318 405" fill="none" stroke="#8a4a3c" stroke-width="5" stroke-linecap="round"/>
-        <path d="M298 298 C292 324 284 344 290 354 C296 362 310 362 316 355" fill="none" stroke="#9b6447" stroke-width="4" stroke-linecap="round"/>
+        <path d="M405 650 C440 624 480 619 515 632 C550 619 590 624 626 650 C600 652 580 646 560 648 C540 648 526 652 515 656 C504 652 490 648 470 648 C450 646 430 652 405 650 Z" fill="#26150d"/>
+        <path d="M494 702 L515 738 L536 702 Q515 712 494 702 Z" fill="#26150d"/>
+        <!-- mouth -->
+        <path d="M440 663 C470 655 495 652 515 658 C535 652 560 655 588 663 C560 672 535 676 515 674 C495 676 470 672 440 663 Z" fill="#c57565"/>
+        <path class="mouth" id="mouth" d="M444 665 C470 690 495 699 515 699 C535 699 560 690 584 665 C560 673 535 677 515 676 C495 677 470 673 444 665 Z" fill="#d98a7a"/>
+        <path d="M444 665 C470 671 495 675 515 674 C535 675 560 671 584 665" fill="none" stroke="#7a3d32" stroke-width="3.5" stroke-linecap="round"/>
+        <!-- nose -->
+        <path d="M488 474 C478 528 466 566 462 590 C462 602 474 608 488 602 C496 598 504 600 512 606" fill="none" stroke="#111" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M488 474 C478 528 466 566 462 590 C470 580 480 534 494 484 Z" fill="#d98a5c" opacity=".7"/>
+        <path d="M548 596 C556 606 568 606 576 598" fill="none" stroke="#111" stroke-width="5" stroke-linecap="round"/>
         <!-- eyes -->
-        <g id="eL">
-          <ellipse cx="255" cy="292" rx="27" ry="17" fill="#fbfaf5"/>
+        <g id="eL" transform="translate(427 492) scale(1.14) translate(-427 -492)">
+          <path d="M374 495 C392 466 452 460 480 490 C458 518 400 524 374 495 Z" fill="#fdfcf8"/>
           <g clip-path="url(#eyeL)">
-            <g id="pL"><circle cx="255" cy="292" r="11" fill="#1e1a17"/><circle cx="255" cy="292" r="6" fill="#000"/><circle cx="259" cy="288" r="3.4" fill="#fff"/></g>
-            <g class="lid lidL"><rect x="222" y="250" width="66" height="56" fill="#e8b089"/><path d="M226 306 Q255 300 284 306" stroke="#1b1b1b" stroke-width="4" fill="none" stroke-linecap="round"/></g>
+            <g id="pL"><circle cx="430" cy="492" r="23" fill="#1d130e"/><circle cx="430" cy="492" r="14" fill="#000"/><circle cx="437" cy="485" r="6" fill="#fff"/></g>
+            <g class="lid"><rect x="360" y="420" width="134" height="96" fill="#f4aa79"/><path d="M372 512 Q427 500 482 508" stroke="#111" stroke-width="6" fill="none" stroke-linecap="round"/></g>
           </g>
-          <ellipse cx="255" cy="292" rx="27" ry="17" fill="none" stroke="#2a2a2a" stroke-width="3.5"/>
-          <path d="M227 290 Q255 266 283 289" fill="none" stroke="#1b1b1b" stroke-width="5.5" stroke-linecap="round"/>
+          <path d="M374 495 C400 524 458 518 480 490" fill="none" stroke="#111" stroke-width="4" stroke-linecap="round"/>
+          <path d="M370 496 C390 464 452 456 484 490" fill="none" stroke="#111" stroke-width="8" stroke-linecap="round"/>
         </g>
-        <g id="eR">
-          <ellipse cx="345" cy="292" rx="27" ry="17" fill="#fbfaf5"/>
+        <g id="eR" transform="translate(601 492) scale(1.14) translate(-601 -492)">
+          <path d="M546 490 C574 460 634 466 656 495 C630 524 572 518 546 490 Z" fill="#fdfcf8"/>
           <g clip-path="url(#eyeR)">
-            <g id="pR"><circle cx="345" cy="292" r="11" fill="#1e1a17"/><circle cx="345" cy="292" r="6" fill="#000"/><circle cx="349" cy="288" r="3.4" fill="#fff"/></g>
-            <g class="lid lidR"><rect x="312" y="250" width="66" height="56" fill="#e8b089"/><path d="M316 306 Q345 300 374 306" stroke="#1b1b1b" stroke-width="4" fill="none" stroke-linecap="round"/></g>
+            <g id="pR"><circle cx="602" cy="492" r="23" fill="#1d130e"/><circle cx="602" cy="492" r="14" fill="#000"/><circle cx="609" cy="485" r="6" fill="#fff"/></g>
+            <g class="lid lidR"><rect x="534" y="420" width="134" height="96" fill="#f4aa79"/><path d="M546 508 Q601 500 656 512" stroke="#111" stroke-width="6" fill="none" stroke-linecap="round"/></g>
           </g>
-          <ellipse cx="345" cy="292" rx="27" ry="17" fill="none" stroke="#2a2a2a" stroke-width="3.5"/>
-          <path d="M317 289 Q345 266 373 290" fill="none" stroke="#1b1b1b" stroke-width="5.5" stroke-linecap="round"/>
+          <path d="M546 490 C572 518 630 524 656 495" fill="none" stroke="#111" stroke-width="4" stroke-linecap="round"/>
+          <path d="M542 490 C574 456 636 464 660 496" fill="none" stroke="#111" stroke-width="8" stroke-linecap="round"/>
         </g>
-        <path class="brow" id="bL" d="M224 262 C238 247 263 246 284 255 L281 265 C262 258 242 259 229 270 Z" fill="#1b1b1b"/>
-        <path class="brow" id="bR" d="M376 262 C362 247 337 246 316 255 L319 265 C338 258 358 259 371 270 Z" fill="#1b1b1b"/>
+        <path class="brow" id="bL" d="M352 436 C380 410 432 404 472 418 L469 430 C432 420 392 424 359 446 Z" fill="#1a110c"/>
+        <path class="brow" id="bR" d="M548 418 C590 402 642 408 674 434 L667 444 C632 422 590 420 551 430 Z" fill="#1a110c"/>
         <!-- hair -->
-        <path d="M186 250 C182 280 182 300 185 314 L199 300 C196 284 197 268 204 250 Z M414 250 C418 280 418 300 415 314 L401 300 C404 284 403 268 396 250 Z" fill="#3a3836"/>
-        <use href="#hairTop" fill="#1b1b1b" stroke="#2a2a2a" stroke-width="4" stroke-linejoin="round"/>
-        <use href="#hairTop" fill="url(#hairt)"/>
-        <path d="M214 152 Q252 122 302 128 M252 116 Q300 100 352 114 M336 142 Q376 134 404 164 M204 192 Q240 168 280 178 M300 160 Q340 150 372 178" fill="none" stroke="#4a4a4d" stroke-width="3" stroke-linecap="round"/>
+        <use href="#hair" fill="#1e140f" stroke="#111" stroke-width="7" stroke-linejoin="round"/>
+        <path d="M340 252 Q382 214 432 226 M410 190 Q470 150 530 170 M520 150 Q580 130 632 160 M600 212 Q660 190 702 232 M690 272 Q736 260 760 302 M452 246 Q512 214 576 236 M330 322 Q356 290 396 290 M622 262 Q666 250 692 292" fill="none" stroke="#6b4632" stroke-width="10" stroke-linecap="round"/>
+        <path d="M380 230 C400 200 440 200 456 222 M540 200 C570 180 612 190 616 216 M650 302 C690 292 722 322 716 352 M470 270 C500 255 530 262 540 280" fill="none" stroke="#0b0705" stroke-width="6" stroke-linecap="round"/>
       </svg>
     </div>
     <div class="bubble" id="bubble" aria-live="polite"></div>
@@ -813,7 +821,7 @@ $$("#ov a").forEach(a=>a.addEventListener("click",()=>setMenu(false)));
 /* ================= HERO: character + stickers ================= */
 {
 const hero=$("#hero"),ch=$("#char"),head=$("#chHead"),pL=$("#pL"),pR=$("#pR"),eL=$("#eL"),eR=$("#eR"),bL=$("#bL"),bR=$("#bR"),mouth=$("#mouth"),bub=$("#bubble");
-const MOUTH={n:"M282 405 Q300 413 318 405",s:"M274 400 Q300 428 326 400",o:"M291 404 Q300 396 309 404 Q300 416 291 404"};
+const MOUTH={n:"M444 665 C470 690 495 699 515 699 C535 699 560 690 584 665 C560 673 535 677 515 676 C495 677 470 673 444 665 Z",s:"M436 660 C466 708 494 718 515 718 C536 718 564 708 594 658 C560 673 535 677 515 676 C495 677 470 673 436 660 Z",o:"M478 666 C488 712 502 722 515 722 C528 722 542 712 552 666 C540 673 528 677 515 676 C502 677 490 673 478 666 Z"};
 let tx=0,ty=0,inside=false,hx=0,hy=0,ex=0,ey=0,last=performance.now(),speed=0,curious=0;
 const setMouth=k=>mouth.setAttribute("d",MOUTH[k]);
 hero.addEventListener("pointermove",e=>{const r=ch.getBoundingClientRect();const cx=r.left+r.width/2,cy=r.top+r.height*.42;
@@ -824,7 +832,7 @@ ch.addEventListener("pointerleave",()=>{if(!winking)setMouth("n")});
 /* eyes: pupils aim from each eye's centre toward the cursor */
 function aim(eye,pupil,cur){const r=eye.getBoundingClientRect();const cx=r.left+r.width/2,cy=r.top+r.height/2;
   let dx,dy;if(inside){dx=mx-cx;dy=my-cy}else{dx=Math.sin(performance.now()/1900)*120;dy=Math.cos(performance.now()/2600)*40}
-  const a=Math.atan2(dy,dx),d=Math.min(1,Math.hypot(dx,dy)/(r.width*4));const tx2=Math.cos(a)*15*d,ty2=Math.sin(a)*7*d;
+  const a=Math.atan2(dy,dx),d=Math.min(1,Math.hypot(dx,dy)/(r.width*4));const tx2=Math.cos(a)*24*d,ty2=Math.sin(a)*9*d;
   cur.x+=(tx2-cur.x)*.2;cur.y+=(ty2-cur.y)*.2;pupil.setAttribute("transform",`translate(${cur.x.toFixed(2)} ${cur.y.toFixed(2)})`)}
 const cL={x:0,y:0},cR={x:0,y:0};
 function frame(t){
@@ -833,8 +841,8 @@ function frame(t){
   const breathe=Math.sin(t/670)*2.2,tilt=curious*5;
   head.style.transform=`translate(${hx*8}px,${hy*5+breathe}px) rotateY(${hx*9}deg) rotateX(${-hy*7}deg) rotateZ(${hx*1.5+tilt}deg)`;
   aim(eL,pL,cL);aim(eR,pR,cR);
-  speed*=.92;const lift=-speed*7-(curious?6:0);
-  bL.style.transform=`translateY(${lift-(curious?4:0)}px)`;bR.style.transform=`translateY(${lift}px) rotate(${curious*-4}deg)`;
+  speed*=.92;const lift=-speed*12-(curious?10:0);
+  bL.style.transform=`translateY(${lift-(curious?8:0)}px)`;bR.style.transform=`translateY(${lift}px) rotate(${curious*-4}deg)`;
   requestAnimationFrame(frame)}
 /* blinking, curiosity */
 function blink(){if(!winking){head.classList.add("blink");setTimeout(()=>head.classList.remove("blink"),130);if(Math.random()<.22)setTimeout(()=>{head.classList.add("blink");setTimeout(()=>head.classList.remove("blink"),120)},260)}setTimeout(blink,2200+Math.random()*4200)}
