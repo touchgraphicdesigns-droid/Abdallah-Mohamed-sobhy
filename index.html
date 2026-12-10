@@ -4,8 +4,8 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Abdallah Mohamed — Graphic Designer</title>
-<meta name="claude:search" content="A single-page creative portfolio for an independent graphic designer, built like a black-and-white digital exhibition with red accents. Visitors filter selected works, open full-screen project stories, browse an AI art playground, read about the designer and send a project enquiry. Oversized Swiss-style typography, a cinematic preloader, custom cursor and scroll-driven motion.">
-<meta name="description" content="Abdallah Mohamed — Independent Graphic Designer & Visual Creative. Social media, branding, advertising, packaging and AI visuals.">
+<meta name="claude:search" content="A single-page creative portfolio for an independent graphic designer, built like a white gallery with gray type and red accents. Visitors see the designer's photo and name, filter work by social media, branding and printing, open full-screen project stories, read about the designer and send a project enquiry. Oversized Swiss-style typography, a cinematic preloader, custom cursor and scroll-driven motion.">
+<meta name="description" content="Abdallah Mohamed — Independent Graphic Designer & Visual Creative. Social media, branding and printing.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
@@ -13,9 +13,9 @@
 /* VOICE: confident, editorial, gallery-quiet so the artwork speaks
    IDEA: a printed exhibition catalogue that moves — black rooms, white walls, red signal
    PICTURE: the name itself as a monumental type sculpture, then the work at full colour
-   COLOUR+TYPE: #080808 / #F5F5F5 / #FF2020 · Space Grotesk display, Inter body, JetBrains Mono labels
+   COLOUR+TYPE: white #FFF + soft #F3F3F3 grounds, gray ink #444, signal red #FF2020 · Space Grotesk / Inter / JetBrains Mono
    LAYOUT: alternating black/white bands, asymmetric 12-col grid, full-bleed moments */
-:root{--k:#080808;--w:#F5F5F5;--r:#FF2020;--c:#181818;--g:#999;--disp:"Space Grotesk",system-ui,sans-serif;--body:"Inter",system-ui,sans-serif;--mono:"JetBrains Mono",ui-monospace,monospace;--ease:cubic-bezier(.77,0,.18,1);--out:cubic-bezier(.16,1,.3,1)}
+:root{/* --k = background, --w = gray text */--k:#FFFFFF;--w:#444444;--r:#FF2020;--c:#F3F3F3;--g:#8a8a8a;--disp:"Space Grotesk",system-ui,sans-serif;--body:"Inter",system-ui,sans-serif;--mono:"JetBrains Mono",ui-monospace,monospace;--ease:cubic-bezier(.77,0,.18,1);--out:cubic-bezier(.16,1,.3,1)}
 *{box-sizing:border-box;min-width:0}
 html{scroll-behavior:smooth;scroll-padding-top:0}
 body{margin:0;background:var(--k);color:var(--w);font:16px/1.6 var(--body);overflow-x:clip;-webkit-font-smoothing:antialiased}
@@ -25,9 +25,9 @@ img,svg{display:block;max-width:100%}
 .mono{font:500 11px/1.4 var(--mono);letter-spacing:.08em;text-transform:uppercase}
 .wrap{padding-inline:max(4vw,18px)}
 .red{color:var(--r)}
-.dark{background:var(--k);color:var(--w)}.light{background:var(--w);color:var(--k)}
+.dark{background:var(--k);color:var(--w)}.light{background:var(--c);color:var(--w)}[hidden]{display:none!important}
 :focus-visible{outline:2px solid var(--r);outline-offset:3px}
-.grain{position:fixed;inset:-50%;pointer-events:none;z-index:90;opacity:.07;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");animation:grain 1.2s steps(6) infinite}
+.grain{position:fixed;inset:-50%;pointer-events:none;z-index:90;opacity:.045;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");animation:grain 1.2s steps(6) infinite}
 @keyframes grain{0%{transform:translate(0,0)}25%{transform:translate(-3%,2%)}50%{transform:translate(2%,-3%)}75%{transform:translate(-2%,-1%)}100%{transform:translate(1%,3%)}}
 .rv{opacity:0;transform:translateY(40px);transition:opacity 1s var(--out),transform 1s var(--out)}.rv.in{opacity:1;transform:none}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}.rv{opacity:1;transform:none}}
@@ -70,14 +70,13 @@ img,svg{display:block;max-width:100%}
 <!-- ============ CURSOR + NAV ============ -->
 <style>
 .cur{position:fixed;left:0;top:0;width:12px;height:12px;margin:-6px 0 0 -6px;border-radius:50%;background:var(--r);pointer-events:none;z-index:300;display:grid;place-items:center;transition:width .35s var(--out),height .35s var(--out),margin .35s var(--out),background .3s;mix-blend-mode:normal}
-.cur span{font:500 10px/1.1 var(--mono);letter-spacing:.1em;color:var(--w);opacity:0;transition:opacity .2s;text-align:center}
+.cur span{font:500 10px/1.1 var(--mono);letter-spacing:.1em;color:#fff;opacity:0;transition:opacity .2s;text-align:center}
 .cur.big{width:96px;height:96px;margin:-48px 0 0 -48px}.cur.big span{opacity:1}
 .cur.btn{width:56px;height:56px;margin:-28px 0 0 -28px;background:rgba(255,32,32,.25);border:1px solid var(--r)}
 .has-cur,.has-cur a,.has-cur button{cursor:none}
 @media (hover:none),(pointer:coarse){.cur{display:none}}
 #prog{position:fixed;top:0;left:0;height:2px;width:100%;background:var(--r);transform-origin:0 50%;transform:scaleX(0);z-index:120}
 nav.top{position:fixed;top:0;left:0;right:0;z-index:110;display:flex;align-items:center;justify-content:space-between;padding:22px max(4vw,18px);color:var(--w);transition:color .4s,transform .5s var(--out)}
-nav.top.onlight{color:var(--k)}
 nav.top.hide{transform:translateY(-110%)}
 .wm{font:700 22px/1 var(--disp);letter-spacing:-.04em}.wm i{font-style:normal;color:var(--r)}
 .links{display:flex;gap:clamp(18px,3vw,44px);align-items:center}
@@ -85,8 +84,7 @@ nav.top.hide{transform:translateY(-110%)}
 .links a.l::after{content:"";position:absolute;left:0;bottom:0;height:1px;width:100%;background:var(--r);transform:scaleX(0);transform-origin:right;transition:transform .5s var(--out)}
 .links a.l:hover::after,.links a.l.act::after{transform:scaleX(1);transform-origin:left}
 .cta{display:inline-flex;align-items:center;gap:8px;padding:12px 20px;border-radius:40px;font:500 12px/1 var(--mono);letter-spacing:.1em;text-transform:uppercase;background:var(--w);color:var(--k);transition:background .3s,color .3s}
-nav.top.onlight .cta{background:var(--k);color:var(--w)}
-.cta:hover,nav.top.onlight .cta:hover{background:var(--r);color:var(--w)}
+.cta:hover{background:var(--r);color:#fff}
 .burger{display:none;width:48px;height:48px;border-radius:50%;border:1px solid currentColor;position:relative}
 .burger i{position:absolute;left:14px;right:14px;height:1.5px;background:currentColor;transition:transform .5s var(--out),top .5s var(--out)}
 .burger i:nth-child(1){top:19px}.burger i:nth-child(2){top:27px}
@@ -127,37 +125,45 @@ nav.top.onlight .cta{background:var(--k);color:var(--w)}
 .hero{position:relative;min-height:100svh;display:flex;flex-direction:column;justify-content:space-between;padding-top:110px;padding-bottom:28px;overflow:hidden}
 .hero .bgart{position:absolute;inset:0;pointer-events:none}
 .hero .bgart .sh{position:absolute;will-change:transform}
-.hline{position:absolute;background:rgba(245,245,245,.12)}
+.hline{position:absolute;background:rgba(0,0,0,.08)}
 .htop{display:flex;justify-content:space-between;gap:20px;color:var(--g);position:relative;z-index:2}
-.hname{position:relative;z-index:2;font:700 clamp(60px,15vw,270px)/.84 var(--disp);letter-spacing:-.065em;margin:0;will-change:transform}
+.hname{position:relative;z-index:2;font:700 clamp(54px,11vw,210px)/.84 var(--disp);letter-spacing:-.065em;margin:0;will-change:transform}
 .hname .ln{display:block;overflow:hidden;padding-bottom:.04em}
 .hname .ln>span{display:inline-block;transform:translateY(108%);transition:transform 1.3s var(--out)}
 .hname .ln:nth-child(2)>span{transition-delay:.12s}
 .ready .hname .ln>span{transform:none}
-.hname .ln:nth-child(2){padding-left:8vw}
+.hname .ln:nth-child(2){padding-left:4vw}
 .hname .out{-webkit-text-stroke:1.5px var(--w);color:transparent}
 .hbot{position:relative;z-index:2;display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr) auto;gap:28px;align-items:end;margin-top:28px}
 .hbot h2{margin:0;font:500 clamp(18px,1.8vw,24px)/1.25 var(--disp);letter-spacing:-.01em}
-.hbot p{margin:0;color:#c9c9c9;max-width:38ch}
+.hbot p{margin:0;color:#6e6e6e;max-width:38ch}
 .acts{display:flex;gap:12px;flex-wrap:wrap}
 .btn{display:inline-flex;align-items:center;gap:10px;min-height:52px;padding:0 26px;border-radius:60px;font:500 12px/1 var(--mono);letter-spacing:.1em;text-transform:uppercase;border:1px solid currentColor;transition:background .35s,color .35s,border-color .35s}
-.btn.solid{background:var(--r);border-color:var(--r);color:var(--w)}
+.btn.solid{background:var(--r);border-color:var(--r);color:#fff}
 .btn.solid:hover{background:var(--w);color:var(--k);border-color:var(--w)}
 .btn.ghost:hover{background:var(--w);color:var(--k)}
-.light .btn.ghost:hover{background:var(--k);color:var(--w)}
 .btn .in{display:inline-flex;gap:10px;align-items:center;pointer-events:none}
 .scrollcue{display:flex;align-items:center;gap:12px;color:var(--g)}
-.scrollcue i{width:1px;height:46px;background:rgba(245,245,245,.2);position:relative;overflow:hidden}
+.scrollcue i{width:1px;height:46px;background:rgba(0,0,0,.12);position:relative;overflow:hidden}
 .scrollcue i::after{content:"";position:absolute;left:0;top:-50%;width:1px;height:50%;background:var(--r);animation:cue 1.8s var(--ease) infinite}
 @keyframes cue{to{top:100%}}
+.hmid{position:relative;z-index:2;display:grid;grid-template-columns:minmax(0,1fr) min(26vw,380px);gap:3vw;align-items:end}
+.hph{position:relative;margin:0;aspect-ratio:4/5;background:#ececec;overflow:hidden;clip-path:inset(100% 0 0 0);transition:clip-path 1.4s var(--ease) .35s}
+.ready .hph{clip-path:inset(0)}
+.hph img{width:100%;height:100%;object-fit:cover;display:block;transform:scale(1.12);transition:transform 1.8s var(--out) .35s}
+.ready .hph img{transform:none}
+.hph::after{content:"";position:absolute;left:0;bottom:14%;width:6px;height:30%;background:var(--r)}
+.hph .phe{position:absolute;inset:0;display:grid;place-items:center;align-content:center;gap:12px;color:#8a8a8a;text-align:center}
+.hph .phe svg{width:46%}
+.hph figcaption{position:absolute;right:10px;bottom:10px;background:#fff;color:var(--w);padding:6px 10px}
 .spin{animation:spin 18s linear infinite}@keyframes spin{to{transform:rotate(360deg)}}
-@media(max-width:860px){.hero .bgart .sh:not([data-d="30"]){display:none}.hbot{grid-template-columns:minmax(0,1fr)}.hname .ln:nth-child(2){padding-left:0}.htop .hide-m{display:none}}
+@media(max-width:860px){.hero .bgart .sh:not([data-d="30"]){display:none}.hmid{grid-template-columns:minmax(0,1fr);margin-top:36px}.hph{width:min(78%,340px);margin-top:22px}.hero .bgart .sh[data-d="30"]{top:auto!important;bottom:36%;right:4%!important;width:38vw!important}.hbot{grid-template-columns:minmax(0,1fr)}.hname .ln:nth-child(2){padding-left:0}.htop .hide-m{display:none}}
 </style>
 <section class="hero dark wrap" id="hero" data-bg="dark">
   <div class="bgart" aria-hidden="true" id="hart">
     <div class="hline" style="left:0;right:0;top:34%;height:1px"></div>
     <div class="hline" style="top:0;bottom:0;left:62%;width:1px"></div>
-    <div class="sh" data-d="30" style="right:8%;top:16%;width:min(26vw,360px);aspect-ratio:1;border-radius:50%;background:radial-gradient(circle at 35% 30%,#ff5a3c,#FF2020 45%,#5a0000 100%);opacity:.9;filter:saturate(1.1)"></div>
+    <div class="sh" data-d="30" style="right:23%;top:13%;width:min(17vw,240px);aspect-ratio:1;border-radius:50%;background:radial-gradient(circle at 35% 30%,#ff5a3c,#FF2020 45%,#5a0000 100%);opacity:.9;filter:saturate(1.1)"></div>
     <div class="sh" data-d="-18" style="right:24%;top:52%;width:min(14vw,180px);aspect-ratio:3/4;border:1px solid rgba(245,245,245,.35)"></div>
     <div class="sh" data-d="45" style="left:52%;top:23%;width:14px;height:14px;background:var(--w)"></div>
     <div class="sh spin" data-d="12" style="left:46%;bottom:5%;width:120px;height:120px">
@@ -166,7 +172,10 @@ nav.top.onlight .cta{background:var(--k);color:var(--w)}
   </div>
   <div class="htop mono"><span>Portfolio / Selected works</span><span class="hide-m">Independent creative</span><span>(26)</span></div>
   <div>
+    <div class="hmid">
     <h1 class="hname" id="hname" aria-label="Abdallah Mohamed."><span class="ln"><span>ABDALLAH</span></span><span class="ln"><span>MOHAMED<span class="red">.</span></span></span></h1>
+    <figure class="hph"><img id="heroImg" alt="Abdallah Mohamed" hidden><div class="phe" id="phEmpty"><svg viewBox="0 0 100 110" aria-hidden="true"><circle cx="50" cy="34" r="22" fill="#d6d6d6"/><path d="M8 110 Q12 66 50 62 Q88 66 92 110Z" fill="#d6d6d6"/></svg><span class="mono">Your photo here<br>abdallah.jpg</span></div><figcaption class="mono">AM. — Graphic designer</figcaption></figure>
+    </div>
     <div class="hbot">
       <h2>Independent Graphic Designer<br>&amp; Visual Creative</h2>
       <p>Creating visuals that don't just look good — they make people look twice.</p>
@@ -207,17 +216,17 @@ nav.top.onlight .cta{background:var(--k);color:var(--w)}
 .whead h2{margin:0;font:700 clamp(64px,13vw,210px)/.82 var(--disp);letter-spacing:-.065em}
 .whead h2 .out{-webkit-text-stroke:1.5px var(--w);color:transparent}
 .whead p{margin:0;max-width:30ch;color:var(--g)}
-.filters{display:flex;gap:8px;flex-wrap:wrap;padding-block:18px;border-block:1px solid #262626;margin-bottom:46px}
-.filters button{min-height:44px;padding:0 18px;border-radius:40px;border:1px solid #333;font:500 11px/1 var(--mono);letter-spacing:.1em;text-transform:uppercase;color:#bbb;transition:all .3s}
+.filters{display:flex;gap:8px;flex-wrap:wrap;padding-block:18px;border-block:1px solid #e2e2e2;margin-bottom:46px}
+.filters button{min-height:44px;padding:0 18px;border-radius:40px;border:1px solid #d6d6d6;font:500 11px/1 var(--mono);letter-spacing:.1em;text-transform:uppercase;color:#777;transition:all .3s}
 .filters button sup{color:var(--g);margin-left:4px}
 .filters button:hover{border-color:var(--w);color:var(--w)}
-.filters button[aria-pressed=true]{background:var(--r);border-color:var(--r);color:var(--w)}
-.filters button[aria-pressed=true] sup{color:var(--w)}
+.filters button[aria-pressed=true]{background:var(--r);border-color:var(--r);color:#fff}
+.filters button[aria-pressed=true] sup{color:#fff}
 .sample{color:#6b6b6b;margin:-28px 0 34px}
 .grid{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:clamp(18px,2.4vw,36px) clamp(14px,2vw,28px);transition:opacity .4s}
 .grid.fading{opacity:0}
 .card{position:relative;grid-column:span var(--s,6);margin-top:var(--mt,0)}
-.card .frame{position:relative;overflow:hidden;background:#141414;clip-path:inset(100% 0 0 0);transition:clip-path 1.2s var(--ease);transform-style:preserve-3d}
+.card .frame{position:relative;overflow:hidden;background:#ececec;clip-path:inset(100% 0 0 0);transition:clip-path 1.2s var(--ease);transform-style:preserve-3d}
 .card.in .frame{clip-path:inset(0 0 0 0)}
 .card .tilt{transition:transform .6s var(--out)}
 .card .art{transition:transform 1.1s var(--out);transform:scale(1.08)}
@@ -230,9 +239,9 @@ nav.top.onlight .cta{background:var(--k);color:var(--w)}
 .card h3 span{display:inline-block;transform:translateY(105%);transition:transform 1s var(--out) .25s}
 .card.in h3 span{transform:none}
 .card .sub{color:var(--g);margin-top:6px}
-.card .arw{width:44px;height:44px;flex:none;border-radius:50%;border:1px solid #333;display:grid;place-items:center;transition:all .4s var(--out)}
-.card:hover .arw{background:var(--r);border-color:var(--r);transform:rotate(-45deg)}
-.card .more{position:absolute;left:0;right:0;bottom:0;padding:18px;background:linear-gradient(transparent,rgba(8,8,8,.85));transform:translateY(100%);transition:transform .6s var(--out);pointer-events:none;font-size:14px}
+.card .arw{width:44px;height:44px;flex:none;border-radius:50%;border:1px solid #d6d6d6;display:grid;place-items:center;transition:all .4s var(--out)}
+.card:hover .arw{background:var(--r);border-color:var(--r);color:#fff;transform:rotate(-45deg)}
+.card .more{position:absolute;left:0;right:0;bottom:0;padding:18px;background:linear-gradient(transparent,rgba(8,8,8,.85));transform:translateY(100%);transition:transform .6s var(--out);pointer-events:none;font-size:14px;color:#fff}
 .card:hover .more{transform:none}
 .card a.hit{position:absolute;inset:0;z-index:3}
 .badge{position:absolute;top:14px;left:14px;z-index:2;background:var(--k);color:var(--w);padding:6px 10px;border-radius:30px}
@@ -252,41 +261,6 @@ nav.top.onlight .cta{background:var(--k);color:var(--w)}
   <div class="grid" id="grid"></div>
 </section>
 
-<!-- ============ AI PLAYGROUND ============ -->
-<style>
-.ai{position:relative;padding-block:clamp(90px,12vw,170px);background:var(--c);overflow:hidden}
-.ai::before{content:"";position:absolute;width:70vw;aspect-ratio:1;right:-25vw;top:-30vw;border-radius:50%;border:1px solid rgba(255,32,32,.35)}
-.ai::after{content:"";position:absolute;width:40vw;aspect-ratio:1;right:-10vw;top:-15vw;border-radius:50%;border:1px solid rgba(255,32,32,.2)}
-.aihead{position:relative;z-index:2;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,.6fr);gap:30px;align-items:end;margin-bottom:56px}
-.aihead h2{margin:0;font:700 clamp(56px,11vw,180px)/.84 var(--disp);letter-spacing:-.06em}
-.aihead h2 em{font-style:normal;-webkit-text-stroke:1.5px var(--r);color:transparent}
-.aihead p{margin:0;color:#bdbdbd;max-width:36ch}
-.rail{position:relative;z-index:2;display:flex;gap:22px;overflow-x:auto;scroll-snap-type:x mandatory;padding:10px max(4vw,18px) 30px;scrollbar-width:none;cursor:grab}
-.rail::-webkit-scrollbar{display:none}
-.rail.drag{cursor:grabbing;scroll-snap-type:none}
-.rail .it{flex:none;scroll-snap-align:center;width:clamp(240px,30vw,420px);position:relative;transition:transform .8s var(--out)}
-.rail .it:nth-child(even){margin-top:70px;width:clamp(220px,24vw,340px)}
-.rail .it:nth-child(3n){width:clamp(260px,36vw,520px)}
-.rail .it .pic{overflow:hidden;border-radius:2px;box-shadow:0 30px 60px rgba(0,0,0,.45)}
-.rail .it .pic svg{width:100%;height:auto;transition:transform 1.2s var(--out)}
-.rail .it:hover .pic svg{transform:scale(1.06) rotate(-1deg)}
-.rail .it p{margin:12px 0 0;display:flex;justify-content:space-between;color:var(--g)}
-.railnav{position:relative;z-index:2;display:flex;gap:10px;justify-content:space-between;align-items:center;margin-top:16px}
-.railnav .b{display:flex;gap:10px}
-.railnav button{width:52px;height:52px;border-radius:50%;border:1px solid #444;transition:all .3s}
-.railnav button:hover{background:var(--r);border-color:var(--r)}
-.aitag{display:inline-block;border:1px solid var(--r);color:var(--r);border-radius:30px;padding:5px 10px}
-@media(max-width:760px){.aihead{grid-template-columns:minmax(0,1fr)}.rail .it:nth-child(even){margin-top:30px}}
-</style>
-<section class="ai" id="ai" data-bg="dark">
-  <div class="aihead wrap">
-    <div><p class="mono" style="color:var(--r);margin-bottom:18px">(03) AI Playground</p><h2>BEYOND<br><em>IMAGINATION</em><span class="red">.</span></h2></div>
-    <div><p>Exploring the space between human creativity, artificial intelligence, and visual experimentation.</p><p class="mono" style="margin-top:18px;color:#777">AI is one more tool in the process — the ideas, direction and finishing stay human.</p></div>
-  </div>
-  <div class="rail" id="rail" tabindex="0" aria-label="AI artwork gallery, scroll sideways"></div>
-  <div class="railnav wrap"><span class="mono" style="color:#777">Drag or use ← → · AI-assisted, self-initiated</span><div class="b"><button id="rprev" aria-label="Previous artwork">←</button><button id="rnext" aria-label="Next artwork">→</button></div></div>
-</section>
-
 <!-- ============ EXPERTISE ============ -->
 <style>
 .exp{padding-block:clamp(90px,12vw,170px);position:relative}
@@ -301,11 +275,11 @@ nav.top.onlight .cta{background:var(--k);color:var(--w)}
 .svc .t{font:700 clamp(26px,4.6vw,72px)/1 var(--disp);letter-spacing:-.045em;transition:transform .6s var(--out)}
 .svc:hover .t{transform:translateX(18px)}
 .svc .pl{width:48px;height:48px;border-radius:50%;border:1px solid #bbb;display:grid;place-items:center;transition:all .4s var(--out)}
-.svc.open .pl{transform:rotate(45deg);background:var(--k);color:var(--w);border-color:var(--k)}
+.svc.open .pl{transform:rotate(45deg);background:var(--w);color:#fff;border-color:var(--w)}
 .svc .d{display:grid;grid-template-rows:0fr;transition:grid-template-rows .6s var(--out)}
 .svc.open .d{grid-template-rows:1fr}
 .svc .d>div{overflow:hidden;padding-left:110px}
-.svc .d p{margin:0 0 30px;max-width:52ch;font-size:18px;color:#333}
+.svc .d p{margin:0 0 30px;max-width:52ch;font-size:18px;color:#6e6e6e}
 .prev{position:fixed;left:0;top:0;width:280px;aspect-ratio:4/5;pointer-events:none;z-index:50;overflow:hidden;opacity:0;transform:scale(.7) rotate(-6deg);transition:opacity .35s,transform .5s var(--out);box-shadow:0 30px 60px rgba(0,0,0,.3)}
 .prev.on{opacity:1;transform:scale(1) rotate(-3deg)}
 .prev svg{width:100%;height:100%}
@@ -313,7 +287,7 @@ nav.top.onlight .cta{background:var(--k);color:var(--w)}
 @media (hover:none){.prev{display:none}}
 </style>
 <section class="exp light wrap" id="expertise" data-bg="light">
-  <p class="mono" style="color:#777;margin:0 0 18px">(04) Expertise</p>
+  <p class="mono" style="color:#777;margin:0 0 18px">(03) Expertise</p>
   <h2>WHAT I DO<span class="red">.</span></h2>
   <div id="svcs"></div>
 </section>
@@ -323,17 +297,17 @@ nav.top.onlight .cta{background:var(--k);color:var(--w)}
 <style>
 .about{padding-block:clamp(90px,12vw,170px)}
 .ab{display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr);gap:clamp(30px,5vw,90px);align-items:start}
-.portrait{position:relative;aspect-ratio:4/5;background:#151515;overflow:hidden;filter:grayscale(1)}
+.portrait{position:relative;aspect-ratio:4/5;background:#ececec;overflow:hidden;filter:grayscale(1)}
 .portrait svg{width:100%;height:100%}
 .portrait .cap{position:absolute;left:16px;bottom:14px;color:#888}
 .portrait::after{content:"";position:absolute;right:-1px;top:12%;width:6px;height:28%;background:var(--r)}
 .about h2{margin:0 0 34px;font:700 clamp(46px,7.6vw,128px)/.86 var(--disp);letter-spacing:-.06em}
-.about .bio p{margin:0 0 18px;font-size:clamp(16px,1.3vw,19px);color:#cfcfcf;max-width:58ch}
+.about .bio p{margin:0 0 18px;font-size:clamp(16px,1.3vw,19px);color:#6e6e6e;max-width:58ch}
 .about .bio p:first-child{font:500 clamp(20px,2vw,28px)/1.3 var(--disp);color:var(--w);letter-spacing:-.01em}
 .facts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 30px;margin-top:40px}
-.facts div{border-top:1px solid #2a2a2a;padding:18px 0}
+.facts div{border-top:1px solid #e2e2e2;padding:18px 0}
 .facts dt{color:var(--g);margin-bottom:8px}
-.facts dd{margin:0;color:#e5e5e5}
+.facts dd{margin:0;color:var(--w)}
 .todo{color:#777;font-style:italic}
 .abacts{display:flex;gap:12px;flex-wrap:wrap;margin-top:34px}
 @media(max-width:860px){.ab{grid-template-columns:minmax(0,1fr)}.facts{grid-template-columns:minmax(0,1fr)}}
@@ -344,7 +318,7 @@ nav.top.onlight .cta{background:var(--k);color:var(--w)}
       <div class="portrait" id="portrait"></div>
     </div>
     <div>
-      <p class="mono" style="color:var(--r);margin:0 0 18px">(05) About</p>
+      <p class="mono" style="color:var(--r);margin:0 0 18px">(04) About</p>
       <h2 class="rv">THE PERSON<br>BEHIND THE <span style="-webkit-text-stroke:1.5px var(--w);color:transparent">PIXELS</span><span class="red">.</span></h2>
       <div class="bio rv">
         <p>I'm Abdallah Mohamed, a graphic designer driven by curiosity, visual storytelling, and the desire to create meaningful design.</p>
@@ -359,17 +333,17 @@ nav.top.onlight .cta{background:var(--k);color:var(--w)}
 
 <!-- ============ TOOLS MARQUEE ============ -->
 <style>
-.tools{padding-block:clamp(50px,7vw,90px);border-block:1px solid #222;overflow:hidden}
+.tools{padding-block:clamp(50px,7vw,90px);border-block:1px solid #e2e2e2;overflow:hidden}
 .tools .lb{display:flex;justify-content:space-between;color:var(--g);margin-bottom:26px}
 .mq{display:flex;width:max-content;animation:mq 38s linear infinite}
 .tools:hover .mq{animation-play-state:paused}
-.mq span{font:700 clamp(36px,5.6vw,86px)/1 var(--disp);letter-spacing:-.045em;padding-right:.6em;white-space:nowrap;color:#3a3a3a;transition:color .3s}
+.mq span{font:700 clamp(36px,5.6vw,86px)/1 var(--disp);letter-spacing:-.045em;padding-right:.6em;white-space:nowrap;color:#d0d0d0;transition:color .3s}
 .mq span:hover{color:var(--w)}
 .mq span i{font-style:normal;color:var(--r);padding-right:.6em}
 @keyframes mq{to{transform:translateX(-50%)}}
 </style>
-<section class="tools dark" data-bg="dark" aria-label="Creative tools and software">
-  <div class="lb mono wrap"><span>(06) Toolkit</span><span id="toolnote">Edit the TOOLS list to match your stack</span></div>
+<section class="tools light" data-bg="light" aria-label="Creative tools and software">
+  <div class="lb mono wrap"><span>(05) Toolkit</span><span id="toolnote">Edit the TOOLS list to match your stack</span></div>
   <div class="mq" id="mq"></div>
 </section>
 
@@ -380,14 +354,14 @@ nav.top.onlight .cta{background:var(--k);color:var(--w)}
 .contact .h2{margin:8px 0 0;font:700 clamp(52px,10.4vw,176px)/.84 var(--disp);letter-spacing:-.065em;color:var(--r)}
 .contact .h1 .out{-webkit-text-stroke:1.5px var(--w);color:transparent}
 .cgrid{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(30px,6vw,100px);margin-top:clamp(50px,7vw,100px)}
-.cgrid>div:first-child p{color:#c9c9c9;margin:0 0 30px;max-width:36ch;font-size:18px}
+.cgrid>div:first-child p{color:#6e6e6e;margin:0 0 30px;max-width:36ch;font-size:18px}
 .mail{display:flex;align-items:center;gap:14px;flex-wrap:wrap;margin-bottom:30px}
-.mail a{font:500 clamp(20px,2.2vw,32px)/1.1 var(--disp);letter-spacing:-.02em;border-bottom:1px solid #444;padding-bottom:4px;overflow-wrap:anywhere}
+.mail a{font:500 clamp(20px,2.2vw,32px)/1.1 var(--disp);letter-spacing:-.02em;border-bottom:1px solid #cfcfcf;padding-bottom:4px;overflow-wrap:anywhere}
 .mail a:hover{border-color:var(--r)}
-.copyb{min-height:44px;padding:0 16px;border:1px solid #444;border-radius:40px;font:500 11px var(--mono);letter-spacing:.1em;text-transform:uppercase;transition:all .3s}
-.copyb:hover,.copyb.ok{background:var(--r);border-color:var(--r)}
-.soc{list-style:none;margin:0;padding:0;border-top:1px solid #262626}
-.soc li{border-bottom:1px solid #262626}
+.copyb{min-height:44px;padding:0 16px;border:1px solid #cfcfcf;border-radius:40px;font:500 11px var(--mono);letter-spacing:.1em;text-transform:uppercase;transition:all .3s}
+.copyb:hover,.copyb.ok{background:var(--r);border-color:var(--r);color:#fff}
+.soc{list-style:none;margin:0;padding:0;border-top:1px solid #e2e2e2}
+.soc li{border-bottom:1px solid #e2e2e2}
 .soc a{display:flex;justify-content:space-between;align-items:center;padding:16px 0;font:500 18px var(--disp);transition:padding .4s var(--out),color .3s}
 .soc a:hover{padding-left:14px;color:var(--r)}
 .soc a span{color:var(--g);font:500 12px var(--mono)}
@@ -395,27 +369,27 @@ form.cf{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:26px 24px
 .fld{position:relative;display:flex;flex-direction:column;gap:6px}
 .fld.full{grid-column:1/-1}
 .fld label{color:var(--g)}
-.fld input,.fld select,.fld textarea{font:16px/1.4 var(--body);color:var(--w);background:transparent;border:0;border-bottom:1px solid #3a3a3a;padding:12px 0;border-radius:0;outline:none;transition:border-color .3s;width:100%}
+.fld input,.fld select,.fld textarea{font:16px/1.4 var(--body);color:var(--w);background:transparent;border:0;border-bottom:1px solid #cfcfcf;padding:12px 0;border-radius:0;outline:none;transition:border-color .3s;width:100%}
 .fld select{appearance:none;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8'%3E%3Cpath d='M1 1l5 5 5-5' fill='none' stroke='%23999' stroke-width='1.5'/%3E%3C/svg%3E") no-repeat right 4px center}
 .fld select option{background:var(--k)}
 .fld textarea{min-height:130px;resize:vertical}
 .fld input:focus,.fld select:focus,.fld textarea:focus{border-color:var(--w)}
 .fld.err input,.fld.err select,.fld.err textarea{border-color:var(--r)}
 .fld .em{color:var(--r);font-size:13px;min-height:1em}
-.fstat{grid-column:1/-1;padding:18px;border:1px solid #333;display:none}
+.fstat{grid-column:1/-1;padding:18px;border:1px solid #ddd;display:none}
 .fstat.on{display:block}
 .fstat.ok{border-color:var(--r)}
 .fstat .row{display:flex;gap:10px;flex-wrap:wrap;margin-top:12px}
 .send{grid-column:1/-1;display:flex;justify-content:space-between;align-items:center;gap:20px;flex-wrap:wrap}
-.bigcta{display:block;margin-top:clamp(70px,9vw,130px);border-top:1px solid #262626;padding-top:30px}
+.bigcta{display:block;margin-top:clamp(70px,9vw,130px);border-top:1px solid #e2e2e2;padding-top:30px}
 .bigcta a{display:flex;align-items:center;justify-content:space-between;gap:20px;font:700 clamp(40px,9vw,150px)/.9 var(--disp);letter-spacing:-.06em;transition:color .4s}
 .bigcta a:hover{color:var(--r)}
-.bigcta a .ar{display:inline-grid;place-items:center;width:clamp(64px,9vw,150px);aspect-ratio:1;border-radius:50%;background:var(--r);color:var(--w);font-size:.5em;flex:none;transition:transform .6s var(--out)}
+.bigcta a .ar{display:inline-grid;place-items:center;width:clamp(64px,9vw,150px);aspect-ratio:1;border-radius:50%;background:var(--r);color:#fff;font-size:.5em;flex:none;transition:transform .6s var(--out)}
 .bigcta a:hover .ar{transform:rotate(45deg);background:var(--w);color:var(--k)}
 @media(max-width:860px){.cgrid{grid-template-columns:minmax(0,1fr)}form.cf{grid-template-columns:minmax(0,1fr)}}
 </style>
 <section class="contact dark wrap" id="contact" data-bg="dark">
-  <p class="mono" style="color:var(--g);margin:0 0 26px">(07) Contact</p>
+  <p class="mono" style="color:var(--g);margin:0 0 26px">(06) Contact</p>
   <h2 class="h1 rv">HAVE SOMETHING<br><span class="out">IN MIND?</span></h2>
   <p class="h2 rv">LET'S MAKE<br>IT HAPPEN.</p>
   <div class="cgrid">
@@ -429,7 +403,7 @@ form.cf{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:26px 24px
       <div class="fld"><label class="mono" for="fn">Name *</label><input id="fn" name="name" autocomplete="name" required><span class="em" aria-live="polite"></span></div>
       <div class="fld"><label class="mono" for="fe">Email *</label><input id="fe" name="email" type="email" autocomplete="email" required><span class="em" aria-live="polite"></span></div>
       <div class="fld"><label class="mono" for="fc">Company or brand</label><input id="fc" name="company" autocomplete="organization"><span class="em"></span></div>
-      <div class="fld"><label class="mono" for="ft">Project type *</label><select id="ft" name="type" required><option value="">Select…</option><option>Social Media Design</option><option>Branding &amp; Visual Identity</option><option>Advertising Campaign</option><option>Packaging Design</option><option>AI Art &amp; Visuals</option><option>Something else</option></select><span class="em" aria-live="polite"></span></div>
+      <div class="fld"><label class="mono" for="ft">Project type *</label><select id="ft" name="type" required><option value="">Select…</option><option>Social Media Design</option><option>Branding &amp; Visual Identity</option><option>Printing</option><option>Something else</option></select><span class="em" aria-live="polite"></span></div>
       <div class="fld full"><label class="mono" for="fm">Message *</label><textarea id="fm" name="message" required placeholder="Tell me about the idea, timeline and budget."></textarea><span class="em" aria-live="polite"></span></div>
       <div class="send"><span class="mono" style="color:#666">* Required</span><button class="btn solid" type="submit" id="fsub" data-mag><span class="in">Send message ↗</span></button></div>
       <div class="fstat" id="fstat" role="status" aria-live="polite"></div>
@@ -446,7 +420,7 @@ footer .fn{font:700 clamp(46px,12.4vw,220px)/.8 var(--disp);letter-spacing:-.07e
 .fgrid{display:grid;grid-template-columns:minmax(0,1fr) auto auto;gap:30px;align-items:end;margin-top:40px;padding-top:24px;border-top:1px solid #cfcfcf}
 .fgrid .fs{display:flex;gap:18px;flex-wrap:wrap}
 .fgrid .fs a:hover{color:var(--r)}
-.totop{width:64px;height:64px;border-radius:50%;background:var(--k);color:var(--w);display:grid;place-items:center;font-size:22px;transition:background .3s}
+.totop{width:64px;height:64px;border-radius:50%;background:var(--w);color:#fff;display:grid;place-items:center;font-size:22px;transition:background .3s}
 .totop:hover{background:var(--r)}
 .totop span{display:inline-block;transition:transform .5s var(--out)}
 .totop:hover span{transform:translateY(-4px)}
@@ -468,27 +442,27 @@ footer .fn{font:700 clamp(46px,12.4vw,220px)/.8 var(--disp);letter-spacing:-.07e
 #pv.open{visibility:visible}
 #pv .bar{position:sticky;top:0;z-index:5;display:flex;justify-content:space-between;align-items:center;gap:12px;padding:18px max(4vw,18px);background:linear-gradient(var(--k) 60%,transparent)}
 #pv .bar .nv{display:flex;gap:8px}
-#pv .bar button{min-height:46px;padding:0 18px;border-radius:40px;border:1px solid #3a3a3a;font:500 11px var(--mono);letter-spacing:.1em;text-transform:uppercase;transition:all .3s}
+#pv .bar button{min-height:46px;padding:0 18px;border-radius:40px;border:1px solid #d6d6d6;font:500 11px var(--mono);letter-spacing:.1em;text-transform:uppercase;transition:all .3s}
 #pv .bar button:hover{background:var(--w);color:var(--k)}
-#pv .bar .close{background:var(--r);border-color:var(--r)}
+#pv .bar .close{background:var(--r);border-color:var(--r);color:#fff}
 #pv .bar .close:hover{background:var(--w)}
 .pvhero{position:relative}
 .pvhero svg{width:100%;height:auto;max-height:92vh;object-fit:contain;margin:0 auto}
 .pvt{padding:clamp(40px,6vw,90px) max(4vw,18px) 0}
 .pvt h2{margin:10px 0 0;font:700 clamp(48px,9vw,150px)/.86 var(--disp);letter-spacing:-.06em}
-.pvmeta{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px;margin-top:40px;border-top:1px solid #262626;padding-top:20px}
+.pvmeta{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px;margin-top:40px;border-top:1px solid #e2e2e2;padding-top:20px}
 .pvmeta dt{color:var(--g);margin-bottom:6px}.pvmeta dd{margin:0}
 .pvtxt{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(20px,3vw,50px);padding:clamp(40px,6vw,90px) max(4vw,18px)}
 .pvtxt h3{margin:0 0 12px;color:var(--r)}
-.pvtxt p,.pvtxt li{margin:0;color:#cfcfcf}
-.pvtxt ul{margin:0;padding:0;list-style:none}.pvtxt li{border-bottom:1px solid #262626;padding:8px 0}
+.pvtxt p,.pvtxt li{margin:0;color:#6e6e6e}
+.pvtxt ul{margin:0;padding:0;list-style:none}.pvtxt li{border-bottom:1px solid #e2e2e2;padding:8px 0}
 .pvg{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:clamp(12px,1.6vw,22px);padding:0 max(4vw,18px) clamp(40px,6vw,90px)}
-.pvg>div{overflow:hidden;background:#141414}
+.pvg>div{overflow:hidden;background:#eee}
 .pvg svg{width:100%;height:auto}
 .pvg .cap{padding:10px 0;color:var(--g);background:var(--k)}
 .rot{animation:rot 9s linear infinite;transform-style:preserve-3d}
 @keyframes rot{0%{transform:perspective(900px) rotateY(-28deg)}50%{transform:perspective(900px) rotateY(28deg)}100%{transform:perspective(900px) rotateY(-28deg)}}
-.pvnext{display:block;padding:clamp(40px,6vw,90px) max(4vw,18px);border-top:1px solid #262626;background:var(--w);color:var(--k)}
+.pvnext{display:block;padding:clamp(40px,6vw,90px) max(4vw,18px);border-top:1px solid #e2e2e2;background:var(--c);color:var(--w)}
 .pvnext span{display:block}
 .pvnext b{font:700 clamp(40px,8vw,130px)/.9 var(--disp);letter-spacing:-.06em;transition:color .3s}
 .pvnext:hover b{color:var(--r)}
@@ -508,41 +482,42 @@ const CONFIG={
   behance:"https://www.behance.net/",
   instagram:"https://www.instagram.com/",
   linkedin:"https://www.linkedin.com/",
+  photo:"abdallah.jpg",              // put your photo next to index.html with this name
   cv:"",                             // e.g. "abdallah-mohamed-cv.pdf"
   formEndpoint:""                    // e.g. a Formspree / Getform URL once hosted
 };
 const ABOUT=[ // fill with verified info only
   ["Experience","Add roles, studios and years"],
   ["Education","Add degree or qualifications"],
-  ["Creative skills","Art direction · Visual identity · Campaign design · Layout & typography · Packaging · AI image direction"],
+  ["Creative skills","Art direction · Social media design · Visual identity · Print & prepress · Layout & typography"],
   ["Selected clients","Add brands you have worked with"]
 ];
-const TOOLS=["Adobe Photoshop","Adobe Illustrator","Adobe InDesign","Adobe After Effects","Figma","Midjourney","Adobe Firefly","Blender"];
+const TOOLS=["Adobe Photoshop","Adobe Illustrator","Adobe InDesign","Adobe After Effects","Adobe Lightroom","Figma"];
 
 /* ================= PROJECTS (sample — replace art with real images) ================= */
-const CATS=[["all","All projects"],["social","Social Media"],["branding","Branding"],["advertising","Advertising"],["packaging","Packaging"],["ai","AI Visuals"]];
-const CATN={social:"Social Media",branding:"Branding",advertising:"Advertising",packaging:"Packaging",ai:"AI Visuals"};
+const CATS=[["all","All projects"],["social","Social Media"],["branding","Branding"],["printing","Printing"]];
+const CATN={social:"Social Media",branding:"Branding",printing:"Printing"};
 const P=[
  {t:"Ramadan Nights",c:"Nour Café",k:"social",y:2025,s:5,r:[4,5],pal:["#1b1340","#f4b942","#e8553e","#fff4d6"],
   con:"A month-long content system built around lantern light — warm gradients, glowing type and a nightly countdown.",obj:["Lift engagement through the holy month","One look across feed, stories and reels","Templates the café team can update daily"],del:["30 feed posts","Story & reel covers","Highlight icons","Menu carousel"]},
  {t:"Volta Energy",c:"Volta",k:"branding",y:2025,s:7,mt:"120px",r:[16,10],pal:["#0d0d0d","#c8ff00","#f5f5f5","#2b2b2b"],
-  con:"An identity for a clean-power startup: the V becomes a lightning path that animates across every touchpoint.",obj:["Feel technical yet human","Own a single electric colour","Scale from app icon to billboard"],del:["Logo system","Colour & type","Stationery","Brand guidelines"]},
- {t:"Run The City",c:"Kito Sneakers",k:"advertising",y:2024,s:12,r:[21,9],vid:1,pal:["#ff4d00","#101010","#f5f5f5","#ffd23f"],
-  con:"A street-level campaign turning city landmarks into finish lines, built for out-of-home and paid social.",obj:["Launch the KR-1 runner","Speak to urban night runners","Consistent across print and digital"],del:["Key visual","Billboards","Digital ads","Motion teasers"]},
- {t:"Sahra Wild Honey",c:"Sahra Apiaries",k:"packaging",y:2025,s:4,r:[4,5],pal:["#f2a20c","#3b2a14","#fbe9c2","#8a5a12"],
-  con:"Hexagon-cut labels and desert-dune illustrations tell where each harvest comes from.",obj:["Premium shelf presence","Origin story at a glance","Three flavour variants"],del:["Jar labels","Gift box","Tamper seal","Product mockups"]},
- {t:"Dream Archive",c:"Self-initiated",k:"ai",y:2025,s:8,mt:"-80px",r:[16,11],ai:1,pal:["#0b0b2a","#ff2a6d","#05d9e8","#d1f7ff"],
-  con:"A series of surreal interiors imagined with AI, then composited and colour-graded by hand.",obj:["Explore memory as space","Develop a repeatable visual language","Test AI as a sketching tool"],del:["12 artworks","Print series","Process notes"]},
+  con:"An identity for a clean-power startup: the V becomes a lightning path that runs across every touchpoint.",obj:["Feel technical yet human","Own a single electric colour","Scale from app icon to billboard"],del:["Logo system","Colour & type","Stationery","Brand guidelines"]},
+ {t:"Run The City",c:"Kito Sneakers",k:"printing",st:"advertising",y:2024,s:12,r:[21,9],vid:1,pal:["#ff4d00","#101010","#f5f5f5","#ffd23f"],
+  con:"Large-format print for a sneaker launch: billboards, street posters and flyers that turn city landmarks into finish lines.",obj:["Launch the KR-1 runner","Read from across the street","One system from A5 flyer to 48-sheet billboard"],del:["Billboards","A2 posters","A5 flyers","Print-ready files"]},
+ {t:"Sahra Wild Honey",c:"Sahra Apiaries",k:"printing",st:"packaging",y:2025,s:4,r:[4,5],pal:["#f2a20c","#3b2a14","#fbe9c2","#8a5a12"],
+  con:"Hexagon-cut labels and desert-dune illustrations tell where each harvest comes from.",obj:["Premium shelf presence","Origin story at a glance","Three flavour variants"],del:["Jar labels","Gift box","Tamper seal","Print specs"]},
+ {t:"Noir Studio",c:"Noir Photography",k:"branding",y:2024,s:8,mt:"-80px",r:[16,11],pal:["#f5f5f5","#080808","#FF2020","#cfcfcf"],
+  con:"A monochrome identity for a photo studio, built on the aperture and a single red dot.",obj:["Minimal and timeless","Let the photography lead","Flexible monogram"],del:["Monogram","Business cards","Social kit","Brand guidelines"]},
  {t:"Mint Pay Launch",c:"Mint Pay",k:"social",y:2024,s:4,r:[4,5],pal:["#00c48c","#06291f","#f5f5f5","#b6f5df"],
   con:"Explainer carousels that make a new wallet app feel simple — one idea per slide, friendly illustration.",obj:["Explain features fast","Drive app downloads","A playful fintech voice"],del:["Carousels","Story ads","Launch posts"]},
- {t:"Atlas Coffee",c:"Atlas Roasters",k:"packaging",y:2024,s:8,mt:"60px",r:[16,10],pal:["#1d3557","#e63946","#f1faee","#a8dadc"],
-  con:"Map-inspired coffee bags — each origin becomes a route line and colour on the shelf.",obj:["Separate single origins clearly","Collectible feel","Recyclable materials"],del:["Bag system","Labels","Shipping box"]},
- {t:"Noir Studio",c:"Noir Photography",k:"branding",y:2024,s:6,r:[4,3],pal:["#f5f5f5","#080808","#FF2020","#cfcfcf"],
-  con:"A monochrome identity for a photo studio, built on the aperture and a single red dot.",obj:["Minimal and timeless","Let the photography lead","Flexible monogram"],del:["Monogram","Business cards","Social kit","Website direction"]},
- {t:"Stronger Every Day",c:"Pulse Fitness",k:"advertising",y:2025,s:6,mt:"90px",r:[4,5],pal:["#111","#e9ff70","#ff70a6","#f5f5f5"],
-  con:"Bold, sweaty type-driven ads for a gym chain's January membership push.",obj:["Grow sign-ups in January","Stand out in busy feeds","Energy without cliché"],del:["Posters","Paid social","Gym signage"]},
- {t:"Synthetic Botany",c:"Self-initiated",k:"ai",y:2026,s:6,r:[1,1],ai:1,pal:["#0f2a1d","#9ef01a","#ff7b00","#e9f5db"],
-  con:"Imaginary plants designed as product visuals — what if flowers were consumer goods?",obj:["Blend still life and product shots","Push lighting and texture","Concept for a print zine"],del:["9 visuals","Zine layout"]}
+ {t:"Atlas Coffee",c:"Atlas Roasters",k:"printing",st:"packaging",y:2024,s:8,mt:"60px",r:[16,10],pal:["#1d3557","#e63946","#f1faee","#a8dadc"],
+  con:"Map-inspired coffee bags and labels — each origin becomes a route line and colour on the shelf.",obj:["Separate single origins clearly","Collectible feel","Recyclable materials"],del:["Bag labels","Shipping box","Menu cards"]},
+ {t:"Stronger Every Day",c:"Pulse Fitness",k:"printing",st:"advertising",y:2025,s:6,mt:"90px",r:[4,5],pal:["#111","#e9ff70","#ff70a6","#f5f5f5"],
+  con:"Bold, type-driven posters and in-gym signage for a January membership push.",obj:["Grow sign-ups in January","Stand out on the street","Energy without cliché"],del:["Posters","Roll-up banners","Gym signage"]},
+ {t:"Summer Drop",c:"Kito Sneakers",k:"social",y:2025,s:6,r:[1,1],pal:["#ffd23f","#101010","#ff4d00","#fff8e1"],
+  con:"A sun-bleached social campaign for a limited summer colourway, planned as one connected grid.",obj:["Sell out the drop","A grid that reads as one story","Fast reel-friendly visuals"],del:["Grid launch","Stories","Reel covers"]},
+ {t:"Bloom Florist",c:"Bloom",k:"branding",y:2026,s:6,r:[4,3],pal:["#fde2e4","#7a1f3d","#ff6b8b","#fff5f6"],
+  con:"A soft, hand-tied identity for a neighbourhood florist — the B grows like a stem.",obj:["Warm and approachable","Work on wrapping paper and signage","Easy for staff to apply"],del:["Logo","Wrapping paper","Cards & stickers","Shopfront sign"]}
 ];
 P.forEach((p,i)=>p.i=i);
 
@@ -550,7 +525,7 @@ P.forEach((p,i)=>p.i=i);
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 let uid=0;
 function art(p,variant=0,ratio){
-  const [rw,rh]=ratio||p.r, W=800, H=Math.round(W*rh/rw), [a,b,c,d]=p.pal, id="g"+(uid++), k=p.k, v=variant;
+  const [rw,rh]=ratio||p.r, W=800, H=Math.round(W*rh/rw), [a,b,c,d]=p.pal, id="g"+(uid++), k=p.st||p.k, v=variant;
   const F='font-family:Space Grotesk,sans-serif;font-weight:700';
   let s=`<svg viewBox="0 0 ${W} ${H}" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="${esc(p.t)} artwork"><defs><radialGradient id="${id}r" cx="35%" cy="30%"><stop offset="0" stop-color="${d}"/><stop offset=".5" stop-color="${c}"/><stop offset="1" stop-color="${b}"/></radialGradient><linearGradient id="${id}l" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="${a}"/><stop offset="1" stop-color="${b}" stop-opacity=".9"/></linearGradient><filter id="${id}b"><feGaussianBlur stdDeviation="${W/30}"/></filter></defs>`;
   const m=Math.min(W,H);
@@ -715,9 +690,8 @@ function gallery(p){
   switch(p.k){
     case"social":return g(4,[1,1],0,"Feed post · 1:1")+g(4,[4,5],1,"Portrait · 4:5")+g(4,[9,16],2,"Story · 9:16")+g(6,[16,9],3,"Landscape · 16:9")+g(3,[9,16],4,"Reel cover")+g(3,[1,1],5,"Carousel");
     case"branding":return g(12,[21,9],0,"Primary logo")+g(6,[4,3],1,"Monogram & colour system")+g(6,[4,3],2,"Stationery")+g(4,[4,5],3,"Typography")+g(8,[16,10],4,"Brand application");
-    case"advertising":return g(12,[21,9],1,"Billboard mockup")+g(5,[4,5],2,"Digital ad · 4:5")+g(7,[16,10],3,"Campaign key visual");
-    case"packaging":return g(6,[4,5],0,"Front of pack","rot")+g(6,[4,5],1,"Variant")+g(4,[1,1],2,"Label detail")+g(8,[16,10],3,"Range on shelf");
-    default:return g(8,[16,10],1,"AI-assisted · composited")+g(4,[4,5],2,"Study")+g(4,[1,1],3,"Detail")+g(8,[16,9],4,"Final grade");
+    default:if(p.st==="packaging")return g(6,[4,5],0,"Label · front","rot")+g(6,[4,5],1,"Variant")+g(4,[1,1],2,"Print detail")+g(8,[16,10],3,"Range, print-ready");
+      return g(12,[21,9],1,"Billboard · large format")+g(5,[4,5],2,"Poster · A2")+g(7,[16,10],3,"Flyer · A5");
   }
 }
 function fillPV(i){
@@ -758,30 +732,11 @@ addEventListener("keydown",e=>{
   else if(e.key==="Tab"){const f=[...pv.querySelectorAll("button,a[href]")];const a=f[0],z=f[f.length-1];if(e.shiftKey&&document.activeElement===a){e.preventDefault();z.focus()}else if(!e.shiftKey&&document.activeElement===z){e.preventDefault();a.focus()}}
 });
 
-/* ================= AI RAIL ================= */
-const AI=P.filter(p=>p.k==="ai");
-const AIT=["Memory Room","Velvet Static","Orbit Garden","Soft Machine","Neon Fossil","Floating Market","Glass Bloom","Quiet Signal"];
-const rail=$("#rail");
-rail.innerHTML=AIT.map((t,i)=>{const p=AI[i%AI.length];const r=[[4,5],[1,1],[16,11],[3,4]][i%4];return `<figure class="it" style="margin:0"><div class="pic">${art(p,i%4,r)}</div><p class="mono"><span>${esc(t)}</span><span class="aitag">AI</span></p></figure>`}).join("");
-rail.dataset.cursor="DRAG";
-{let down=false,sx=0,sl=0,moved=false;
- rail.addEventListener("pointerdown",e=>{if(e.pointerType!=="mouse")return;down=true;moved=false;sx=e.clientX;sl=rail.scrollLeft;rail.classList.add("drag")});
- addEventListener("pointermove",e=>{if(!down)return;const dx=e.clientX-sx;if(Math.abs(dx)>3)moved=true;rail.scrollLeft=sl-dx});
- addEventListener("pointerup",()=>{if(!down)return;down=false;rail.classList.remove("drag")});
- rail.addEventListener("click",e=>{if(moved)e.preventDefault()},true);}
-const items=()=>$$("#rail .it");
-function railGo(d){const its=items(),c=rail.scrollLeft+rail.clientWidth/2;let i=its.findIndex(it=>it.offsetLeft+it.offsetWidth/2>=c-5);i=Math.max(0,Math.min(its.length-1,i+d));its[i].scrollIntoView({behavior:reduce?"auto":"smooth",inline:"center",block:"nearest"})}
-$("#rprev").onclick=()=>railGo(-1);$("#rnext").onclick=()=>railGo(1);
-rail.addEventListener("keydown",e=>{if(e.key==="ArrowRight"){e.preventDefault();railGo(1)}if(e.key==="ArrowLeft"){e.preventDefault();railGo(-1)}});
-if(!reduce){const par=()=>{const c=innerWidth/2;items().forEach((it,i)=>{const r=it.getBoundingClientRect();const off=(r.left+r.width/2-c)/innerWidth;it.style.transform=`translateY(${off*(i%2?-30:30)}px) rotate(${off*-3}deg)`})};rail.addEventListener("scroll",()=>requestAnimationFrame(par),{passive:true});addEventListener("resize",par);par()}
-
 /* ================= EXPERTISE ================= */
 const SV=[
  ["Social Media Design","Creating visually distinctive digital content that strengthens brand identity and captures attention across social platforms.",0],
  ["Branding & Visual Identity","Developing memorable visual systems that communicate a brand's personality, values, and positioning.",1],
- ["Advertising Campaigns","Turning creative concepts into impactful advertising visuals that communicate clearly and stand out.",2],
- ["Packaging Design","Designing packaging experiences that combine visual appeal, functionality, and brand storytelling.",3],
- ["AI Art & Visual Exploration","Exploring innovative creative possibilities through AI-assisted imagery, conceptual art, and experimental visual production.",4]
+ ["Printing","Designing print that holds up in the hand and on the street — posters, flyers, brochures, labels and large-format outdoor, delivered press-ready.",2]
 ];
 $("#svcs").innerHTML=SV.map(([t,d],i)=>`<div class="svc${i===0?" open":""}" data-p="${SV[i][2]}"><button type="button" aria-expanded="${i===0}" aria-controls="sd${i}"><span class="n">0${i+1} —</span><span class="t">${esc(t)}</span><span class="pl" aria-hidden="true">+</span></button><div class="d" id="sd${i}"><div><p>${esc(d)}</p></div></div></div>`).join("");
 $("#svcs").addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;const s=b.parentElement,o=!s.classList.contains("open");s.classList.toggle("open",o);b.setAttribute("aria-expanded",o)});
@@ -791,7 +746,8 @@ if(fine){const pr=$("#prev");let px=0,py=0,tx=0,ty=0,on=false;
  (function lp(){px+=(tx-px)*.12;py+=(ty-py)*.12;if(on||pr.classList.contains("on"))pr.style.left=Math.min(px,innerWidth-300)+"px",pr.style.top=Math.max(10,py)+"px";requestAnimationFrame(lp)})();}
 
 /* ================= ABOUT ================= */
-$("#portrait").innerHTML=`<svg viewBox="0 0 400 500" role="img" aria-label="Portrait placeholder"><rect width="400" height="500" fill="#1a1a1a"/><circle cx="200" cy="190" r="78" fill="#2e2e2e"/><path d="M60 500 Q70 320 200 300 Q330 320 340 500Z" fill="#2e2e2e"/><line x1="0" y1="430" x2="400" y2="430" stroke="#333"/></svg><span class="cap mono">Portrait — replace with B&amp;W photo</span>`;
+$("#portrait").innerHTML=`<svg viewBox="0 0 400 500" role="img" aria-label="Portrait placeholder"><rect width="400" height="500" fill="#ececec"/><circle cx="200" cy="190" r="78" fill="#d6d6d6"/><path d="M60 500 Q70 320 200 300 Q330 320 340 500Z" fill="#d6d6d6"/><line x1="0" y1="430" x2="400" y2="430" stroke="#d6d6d6"/></svg><span class="cap mono">Portrait — replace with B&amp;W photo</span>`;
+if(CONFIG.photo){const ph=new Image();ph.onload=()=>{const hi=$("#heroImg");hi.src=ph.src;hi.hidden=false;$("#phEmpty").hidden=true;$("#portrait").innerHTML=`<img src="${esc(ph.src)}" alt="Abdallah Mohamed" style="width:100%;height:100%;object-fit:cover">`};ph.src=CONFIG.photo}
 $("#facts").innerHTML=ABOUT.map(([k,v])=>`<div><dt class="mono">${esc(k)}</dt><dd class="${/^Add /.test(v)?"todo":""}">${esc(v)}</dd></div>`).join("");
 
 /* ================= TOOLS ================= */
