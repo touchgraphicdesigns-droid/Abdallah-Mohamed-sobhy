@@ -3,19 +3,21 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Abdallah Mohamed — Graphic Designer</title>
-<meta name="claude:search" content="A single-page creative portfolio for an independent graphic designer, built like a white gallery with gray type and blue accents. Visitors see the designer's photo and name, filter work by social media, branding and printing, open project stories that explain the thinking behind each design, browse a wall of client logos and send a project enquiry. Oversized Swiss-style typography, a cinematic preloader, custom cursor and scroll-driven motion.">
-<meta name="description" content="Abdallah Mohamed — Independent Graphic Designer & Visual Creative. Social media, branding and printing.">
+<title>Abdallah Mohamed — Senior Graphic Designer</title>
+<meta name="claude:search" content="A single-page creative portfolio for an independent graphic designer, built like a white gallery with gray type and blue accents. Visitors see the designer's photo, name and handwritten nickname, filter work by social media, branding and printing, open project stories that explain the thinking behind each design, browse a wall of client logos and send a project enquiry. Oversized Swiss-style typography, a cinematic preloader, custom cursor and scroll-driven motion.">
+<meta name="description" content="Abdallah Mohamed (Touch) — Senior Graphic Designer with 8 years of experience in brand identity, art direction, social media, campaigns and AI visuals.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Freehand&family=Caveat:wght@600&display=swap" rel="stylesheet">
 <style>
 /* VOICE: confident, editorial, gallery-quiet so the artwork speaks
    IDEA: a printed exhibition catalogue that moves — black rooms, white walls, red signal
    PICTURE: the name itself as a monumental type sculpture, then the work at full colour
    COLOUR+TYPE: white #FFF + soft #F3F3F3 grounds, gray ink #444, accent blue #0f7ae2 · Space Grotesk / Inter / JetBrains Mono
    LAYOUT: alternating black/white bands, asymmetric 12-col grid, full-bleed moments */
-:root{/* --k = background, --w = gray text */--k:#FFFFFF;--w:#444444;--r:#0f7ae2;--c:#F3F3F3;--g:#8a8a8a;--disp:"Space Grotesk",system-ui,sans-serif;--body:"Inter",system-ui,sans-serif;--mono:"JetBrains Mono",ui-monospace,monospace;--ease:cubic-bezier(.77,0,.18,1);--out:cubic-bezier(.16,1,.3,1)}
+:root{/* --k = background, --w = gray text */--k:#FFFFFF;--w:#444444;--r:#0f7ae2;--c:#F3F3F3;--g:#8a8a8a;--disp:"Aloevera","Space Grotesk",system-ui,sans-serif;--body:"Aloevera","Inter",system-ui,sans-serif;--hand:"Freehand","Caveat",cursive;--mono:"JetBrains Mono",ui-monospace,monospace;--ease:cubic-bezier(.77,0,.18,1);--out:cubic-bezier(.16,1,.3,1)}
+/* Aloevera: drop the font file into /fonts with one of these names */
+@font-face{font-family:"Aloevera";src:url(fonts/Aloevera.woff2) format("woff2"),url(fonts/Aloevera.woff) format("woff"),url(fonts/Aloevera.otf) format("opentype"),url(fonts/Aloevera.ttf) format("truetype");font-weight:100 900;font-display:swap}
 *{box-sizing:border-box;min-width:0}
 html{scroll-behavior:smooth;scroll-padding-top:0}
 body{margin:0;background:var(--k);color:var(--w);font:16px/1.6 var(--body);overflow-x:clip;-webkit-font-smoothing:antialiased}
@@ -117,7 +119,7 @@ nav.top.hide{transform:translateY(-110%)}
     <a class="big" href="#clients"><span>Clients</span></a>
     <a class="big" href="#contact"><span>Contact<i class="red" style="font-style:normal">.</i></span></a>
   </div>
-  <div class="ovf mono"><span>Independent Graphic Designer</span><a href="#contact" class="red">Let's talk ↗</a></div>
+  <div class="ovf mono"><span>Senior Graphic Designer</span><a href="#contact" class="red">Let's talk ↗</a></div>
 </div>
 
 <main id="top">
@@ -126,6 +128,7 @@ nav.top.hide{transform:translateY(-110%)}
 .hero{position:relative;min-height:100svh;display:flex;flex-direction:column;justify-content:space-between;padding-top:110px;padding-bottom:28px;overflow:hidden}
 .hero .bgart{position:absolute;inset:0;pointer-events:none}
 .hero .bgart .sh{position:absolute;will-change:transform}
+.orb{left:13%;top:25%;width:min(28vw,400px);aspect-ratio:1;border-radius:50%;background:radial-gradient(circle at 35% 30%,#7cc0ff,#0f7ae2 45%,#04284f 100%)}
 .hline{position:absolute;background:rgba(0,0,0,.08)}
 .htop{display:flex;justify-content:space-between;gap:20px;color:var(--g);position:relative;z-index:2}
 .hname{position:relative;z-index:2;font:700 clamp(54px,11vw,210px)/.84 var(--disp);letter-spacing:-.065em;margin:0;will-change:transform}
@@ -133,7 +136,10 @@ nav.top.hide{transform:translateY(-110%)}
 .hname .ln>span{display:inline-block;transform:translateY(108%);transition:transform 1.3s var(--out)}
 .hname .ln:nth-child(2)>span{transition-delay:.12s}
 .ready .hname .ln>span{transform:none}
-.hname .ln:nth-child(2){padding-left:4vw}
+.hname .ln+.ln{padding-left:4vw}
+.nick{position:absolute;left:66%;top:-.5em;z-index:3;font:400 .42em/1 var(--hand);letter-spacing:0;color:var(--r);transform:rotate(-8deg);white-space:nowrap;clip-path:inset(0 100% 0 0);transition:clip-path 1.4s var(--out) 1s}
+.ready .nick{clip-path:inset(-20% -10% -20% -10%)}
+.nick small{display:block;font:500 11px/1 var(--mono);letter-spacing:.1em;text-transform:uppercase;color:var(--g);transform:rotate(8deg);margin:0 0 6px 8px}
 .hname .out{-webkit-text-stroke:1.5px var(--w);color:transparent}
 .hbot{position:relative;z-index:2;display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr) auto;gap:28px;align-items:end;margin-top:28px}
 .hbot h2{margin:0;font:500 clamp(18px,1.8vw,24px)/1.25 var(--disp);letter-spacing:-.01em}
@@ -151,20 +157,19 @@ nav.top.hide{transform:translateY(-110%)}
 .hmid{position:relative;display:grid;grid-template-columns:minmax(0,1fr) min(26vw,380px);gap:3vw;align-items:end}
 .hph{position:relative;margin:0;aspect-ratio:4/5;background:transparent;overflow:hidden;clip-path:inset(100% 0 0 0);transition:clip-path 1.4s var(--ease) .35s}
 .ready .hph{clip-path:inset(0)}
-.hph::before{content:"";position:absolute;left:13%;top:4%;width:76%;aspect-ratio:1;border-radius:50%;background:radial-gradient(circle at 35% 30%,#7cc0ff,#0f7ae2 45%,#04284f 100%);animation:bob 7s ease-in-out infinite}
-@keyframes bob{50%{transform:translateY(-10px)}}
-.hph img{position:relative;mix-blend-mode:multiply;width:100%;height:100%;object-fit:cover;object-position:50% 30%;display:block;transform:scale(1.12);transition:transform 1.8s var(--out) .35s}
+.hph img{position:relative;width:100%;height:100%;object-fit:cover;object-position:50% 30%;display:block;transform:scale(1.12);transition:transform 1.8s var(--out) .35s}
 .ready .hph img{transform:none}
 .hph::after{content:"";position:absolute;left:0;bottom:14%;width:6px;height:30%;background:var(--r)}
 .hph .phe{position:absolute;inset:0;z-index:1;background:#ececec;display:grid;place-items:center;align-content:center;gap:12px;color:#8a8a8a;text-align:center}
 .hph .phe svg{width:46%}
 .hph figcaption{position:absolute;right:10px;bottom:10px;background:#fff;color:var(--w);padding:6px 10px}
 .spin{animation:spin 18s linear infinite}@keyframes spin{to{transform:rotate(360deg)}}
-@media(max-width:860px){.hero .bgart .sh:not([data-d="30"]){display:none}.hmid{grid-template-columns:minmax(0,1fr);margin-top:36px}.hph{width:min(78%,340px);margin-top:22px}.hbot{grid-template-columns:minmax(0,1fr)}.hname .ln:nth-child(2){padding-left:0}.htop .hide-m{display:none}}
+@media(max-width:860px){.hero .bgart .sh:not([data-d="30"]){display:none}.orb{left:-8%;top:13%;width:42vw}.nick{font-size:.5em;left:60%}.hmid{grid-template-columns:minmax(0,1fr);margin-top:36px}.hph{width:min(78%,340px);margin-top:22px}.hbot{grid-template-columns:minmax(0,1fr)}.hname .ln+.ln{padding-left:0}.htop .hide-m{display:none}}
 </style>
 <section class="hero dark wrap" id="hero" data-bg="dark">
   <div class="bgart" aria-hidden="true" id="hart">
     <div class="hline" style="left:0;right:0;top:34%;height:1px"></div>
+    <div class="sh orb" data-d="30"></div>
     <div class="hline" style="top:0;bottom:0;left:62%;width:1px"></div>
     <div class="sh" data-d="-18" style="right:24%;top:52%;width:min(14vw,180px);aspect-ratio:3/4;border:1px solid rgba(245,245,245,.35)"></div>
     <div class="sh" data-d="45" style="left:52%;top:23%;width:14px;height:14px;background:var(--w)"></div>
@@ -175,11 +180,11 @@ nav.top.hide{transform:translateY(-110%)}
   <div class="htop mono"><span>Portfolio / Selected works</span><span class="hide-m">Qatar · Egypt · Saudi Arabia · UAE · Kuwait</span><span>(26)</span></div>
   <div>
     <div class="hmid">
-    <h1 class="hname" id="hname" aria-label="Abdallah Mohamed."><span class="ln"><span>ABDALLAH</span></span><span class="ln"><span>MOHAMED<span class="red">.</span></span></span></h1>
-    <figure class="hph"><img id="heroImg" alt="Abdallah Mohamed" hidden><div class="phe" id="phEmpty"><svg viewBox="0 0 100 110" aria-hidden="true"><circle cx="50" cy="34" r="22" fill="#d6d6d6"/><path d="M8 110 Q12 66 50 62 Q88 66 92 110Z" fill="#d6d6d6"/></svg><span class="mono">Your photo here<br>abdallah.jpg</span></div><figcaption class="mono">AM. — Graphic designer</figcaption></figure>
+    <h1 class="hname" id="hname" aria-label="Abdallah Mohamed, known as Touch."><span class="nick" aria-hidden="true"><small>a.k.a.</small>Touch</span><span class="ln"><span>ABDALLAH</span></span><span class="ln"><span>MOHAMED<span class="red">.</span></span></span></h1>
+    <figure class="hph"><img id="heroImg" alt="Abdallah Mohamed" hidden><div class="phe" id="phEmpty"><svg viewBox="0 0 100 110" aria-hidden="true"><circle cx="50" cy="34" r="22" fill="#d6d6d6"/><path d="M8 110 Q12 66 50 62 Q88 66 92 110Z" fill="#d6d6d6"/></svg><span class="mono">Your photo here<br>abdallah.jpg</span></div><figcaption class="mono">Touch — Senior Graphic Designer</figcaption></figure>
     </div>
     <div class="hbot">
-      <h2>Independent Graphic Designer<br>&amp; Visual Creative</h2>
+      <h2>Senior Graphic<br>Designer</h2>
       <p>Creating visuals that don't just look good — they make people look twice.</p>
       <div class="acts">
         <a href="#work" class="btn solid" data-mag><span class="in">Explore my work <span aria-hidden="true">↓</span></span></a>
@@ -323,7 +328,7 @@ nav.top.hide{transform:translateY(-110%)}
       <p class="mono" style="color:var(--r);margin:0 0 18px">(04) About</p>
       <h2 class="rv">THE PERSON<br>BEHIND THE <span style="-webkit-text-stroke:1.5px var(--w);color:transparent">PIXELS</span><span class="red">.</span></h2>
       <div class="bio rv">
-        <p>I'm Abdallah Mohamed, a graphic designer driven by curiosity, visual storytelling, and the desire to create meaningful design.</p>
+        <p>With 8 years of experience as a multidisciplinary designer, I focus on creating work that's bold, intentional, and visually striking. My specialty lies in shaping distinctive visual directions that empower brands to communicate effectively, differentiate themselves, and remain memorable.</p>
         <p>My work explores the intersection of branding, advertising, digital design, and emerging creative technologies. I believe the strongest visuals are built on clear ideas, thoughtful execution, and a willingness to experiment.</p>
         <p>I'm always looking for opportunities to collaborate, challenge creative boundaries, and turn ideas into distinctive visual experiences.</p>
       </div>
@@ -429,7 +434,7 @@ form.cf{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:26px 24px
       <div class="fld"><label class="mono" for="fn">Name *</label><input id="fn" name="name" autocomplete="name" required><span class="em" aria-live="polite"></span></div>
       <div class="fld"><label class="mono" for="fe">Email *</label><input id="fe" name="email" type="email" autocomplete="email" required><span class="em" aria-live="polite"></span></div>
       <div class="fld"><label class="mono" for="fc">Company or brand</label><input id="fc" name="company" autocomplete="organization"><span class="em"></span></div>
-      <div class="fld"><label class="mono" for="ft">Project type *</label><select id="ft" name="type" required><option value="">Select…</option><option>Social Media Design</option><option>Branding &amp; Visual Identity</option><option>Printing</option><option>Something else</option></select><span class="em" aria-live="polite"></span></div>
+      <div class="fld"><label class="mono" for="ft">Project type *</label><select id="ft" name="type" required><option value="">Select…</option><option>Brand Identity &amp; Visual Systems</option><option>Art Direction</option><option>Social Media Design</option><option>Creative Campaign &amp; Key Visuals</option><option>AI Visuals</option><option>Design System &amp; Guidelines</option><option>Printing</option><option>Something else</option></select><span class="em" aria-live="polite"></span></div>
       <div class="fld full"><label class="mono" for="fm">Message *</label><textarea id="fm" name="message" required placeholder="Tell me about the idea, timeline and budget."></textarea><span class="em" aria-live="polite"></span></div>
       <div class="send"><span class="mono" style="color:#666">* Required</span><button class="btn solid" type="submit" id="fsub" data-mag><span class="in">Send message ↗</span></button></div>
       <div class="fstat" id="fstat" role="status" aria-live="polite"></div>
@@ -453,7 +458,7 @@ footer .fn{font:700 clamp(46px,12.4vw,220px)/.8 var(--disp);letter-spacing:-.07e
 @media(max-width:760px){.fgrid{grid-template-columns:minmax(0,1fr)}}
 </style>
 <footer class="light" data-bg="light">
-  <div style="display:flex;justify-content:space-between;color:#777;margin-bottom:26px" class="mono"><span>Designed to be different.</span><span>Independent Graphic Designer &amp; Visual Creative.</span></div>
+  <div style="display:flex;justify-content:space-between;color:#777;margin-bottom:26px" class="mono"><span>Designed to be different.</span><span>Touch — Senior Graphic Designer.</span></div>
   <p class="fn">ABDALLAH MOHAMED<span class="red">.</span></p>
   <div class="fgrid">
     <span class="mono" style="color:#555">© <span id="yr"></span> Abdallah Mohamed. All rights reserved.</span>
@@ -519,9 +524,9 @@ const CONFIG={
   formEndpoint:""                    // e.g. a Formspree / Getform URL once hosted
 };
 const ABOUT=[ // fill with verified info only
-  ["Experience","Add roles, studios and years"],
+  ["Experience","8 years as a multidisciplinary designer"],
   ["Education","Add degree or qualifications"],
-  ["Creative skills","Art direction · Social media design · Visual identity · Print & prepress · Layout & typography"],
+  ["What I do","Brand identity · Art direction · Social media · Campaigns & key visuals · AI visuals · Design systems"],
   ["Worked across","Qatar · Egypt · Saudi Arabia · UAE · Kuwait"],
   ["Selected clients","Marriott · The Westin Doha · Waldorf Astoria · talabat · ahlibank · and more"]
 ];
@@ -806,14 +811,18 @@ addEventListener("keydown",e=>{
 
 /* ================= EXPERTISE ================= */
 const SV=[
+ ["Brand Identity & Visual Systems","Building identities that go beyond a logo — complete visual systems of type, colour and graphic language that keep a brand consistent everywhere it appears.","branding"],
+ ["Art Direction","Setting the visual direction for campaigns, shoots and content, so every piece feels intentional and part of one clear story.","branding"],
  ["Social Media Design","Creating visually distinctive digital content that strengthens brand identity and captures attention across social platforms.","social"],
- ["Branding & Visual Identity","Developing memorable visual systems that communicate a brand's personality, values, and positioning.","branding"],
- ["Printing","Designing print that holds up in the hand and on the street — posters, flyers, brochures, labels and large-format outdoor, delivered press-ready.","printing"]
+ ["Creative Campaigns & Key Visuals","Turning one strong idea into a key visual, then extending it across digital, outdoor and print touchpoints.","printing"],
+ ["AI Visuals Creation","Using AI as a creative tool to explore concepts and produce striking imagery — always directed, composed and finished by a designer's eye.","ai"],
+ ["Design Systems & Guidelines","Documenting brands into clear guidelines and design systems, so teams and agencies can apply them correctly at any scale.","branding"]
 ];
 $("#svcs").innerHTML=SV.map(([t,d],i)=>`<div class="svc${i===0?" open":""}" data-k="${SV[i][2]}"><button type="button" aria-expanded="${i===0}" aria-controls="sd${i}"><span class="n">0${i+1} —</span><span class="t">${esc(t)}</span><span class="pl" aria-hidden="true">+</span></button><div class="d" id="sd${i}"><div><p>${esc(d)}</p></div></div></div>`).join("");
 $("#svcs").addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;const s=b.parentElement,o=!s.classList.contains("open");s.classList.toggle("open",o);b.setAttribute("aria-expanded",o)});
 const PRINT={t:"Print",k:"printing",st:"advertising",pal:["#0f7ae2","#101010","#f5f5f5","#ffd23f"],r:[4,5]};
-function prevArt(k){const q=P.find(x=>x.k===k)||PRINT;const c=q.i!=null&&IMG[cover(q)];return c?`<img src="${esc(c)}" alt="" style="width:100%;height:100%;object-fit:cover">`:art(q,2,[4,5])}
+const AIP={t:"AI Visuals",k:"ai",st:"ai",pal:["#0b0b2a","#0f7ae2","#05d9e8","#d1f7ff"],r:[4,5]};
+function prevArt(k){const q=P.find(x=>x.k===k)||(k==="ai"?AIP:PRINT);const c=q.i!=null&&IMG[cover(q)];return c?`<img src="${esc(c)}" alt="" style="width:100%;height:100%;object-fit:cover">`:art(q,2,[4,5])}
 if(fine){const pr=$("#prev");let px=0,py=0,tx=0,ty=0,on=false;
  $$(".svc").forEach(s=>{s.addEventListener("pointerenter",()=>{pr.innerHTML=prevArt(s.dataset.k);pr.classList.add("on");on=true});s.addEventListener("pointerleave",()=>{pr.classList.remove("on");on=false})});
  addEventListener("pointermove",e=>{tx=e.clientX+40;ty=e.clientY-180},{passive:true});
