@@ -15,12 +15,12 @@
    PICTURE: the name itself as a monumental type sculpture, then the work at full colour
    COLOUR+TYPE: white #FFF + soft #F3F3F3 grounds, gray ink #444, accent blue #0f7ae2 · Space Grotesk / Inter / JetBrains Mono
    LAYOUT: alternating black/white bands, asymmetric 12-col grid, full-bleed moments */
-:root{/* --k = paper background, --w = gray text */--k:#F4F2EC;--paper:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='300' height='300'%3E%3Cfilter id='f'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9 .05' numOctaves='2' seed='3'/%3E%3CfeColorMatrix values='0 0 0 0 .35 0 0 0 0 .3 0 0 0 0 .22 0 0 0 -1.6 1.05'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23f)'/%3E%3C/svg%3E"),url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='220'%3E%3Cfilter id='g'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.75' numOctaves='3' seed='8'/%3E%3CfeColorMatrix values='0 0 0 0 .3 0 0 0 0 .26 0 0 0 0 .2 0 0 0 -2.2 1.25'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23g)'/%3E%3C/svg%3E"),url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='900' height='900'%3E%3Cfilter id='m'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.004' numOctaves='3' seed='2'/%3E%3CfeColorMatrix values='0 0 0 0 .55 0 0 0 0 .48 0 0 0 0 .35 0 0 0 .18 -.04'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23m)'/%3E%3C/svg%3E");--w:#444444;--r:#0f7ae2;--c:#F3F3F3;--g:#8a8a8a;--disp:"Aloevera","Space Grotesk",system-ui,sans-serif;--body:"Aloevera","Inter",system-ui,sans-serif;--hand:"Freehand","Caveat",cursive;--mono:"JetBrains Mono",ui-monospace,monospace;--ease:cubic-bezier(.77,0,.18,1);--out:cubic-bezier(.16,1,.3,1)}
+:root{/* --k = paper background, --w = gray text */--k:#F4F2EC;--paper:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='300' height='300'%3E%3Cfilter id='f'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9 .05' numOctaves='2' seed='3'/%3E%3CfeColorMatrix values='0 0 0 0 .35 0 0 0 0 .3 0 0 0 0 .22 0 0 0 -1.6 1.05'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23f)' opacity='.16'/%3E%3C/svg%3E"),url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='220'%3E%3Cfilter id='g'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.75' numOctaves='3' seed='8'/%3E%3CfeColorMatrix values='0 0 0 0 .3 0 0 0 0 .26 0 0 0 0 .2 0 0 0 -2.2 1.25'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23g)' opacity='.2'/%3E%3C/svg%3E"),url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='900' height='900'%3E%3Cfilter id='m'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.004' numOctaves='3' seed='2'/%3E%3CfeColorMatrix values='0 0 0 0 .55 0 0 0 0 .48 0 0 0 0 .35 0 0 0 .18 -.04'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23m)'/%3E%3C/svg%3E");--w:#444444;--r:#0f7ae2;--c:#F3F3F3;--g:#8a8a8a;--disp:"Aloevera","Space Grotesk",system-ui,sans-serif;--body:"Aloevera","Inter",system-ui,sans-serif;--hand:"Freehand","Caveat",cursive;--mono:"JetBrains Mono",ui-monospace,monospace;--ease:cubic-bezier(.77,0,.18,1);--out:cubic-bezier(.16,1,.3,1)}
 /* Aloevera: drop the font file into /fonts with one of these names */
 @font-face{font-family:"Aloevera";src:url(fonts/Aloevera.woff2) format("woff2"),url(fonts/Aloevera.woff) format("woff"),url(fonts/Aloevera.otf) format("opentype"),url(fonts/Aloevera.ttf) format("truetype");font-weight:100 900;font-display:swap}
 *{box-sizing:border-box;min-width:0}
 html{scroll-behavior:smooth;scroll-padding-top:0}
-body{margin:0;background:var(--k) var(--paper);color:var(--w);font:16px/1.6 var(--body);overflow-x:clip;-webkit-font-smoothing:antialiased}
+body{margin:0;background-color:var(--k);background-image:var(--paper);color:var(--w);font:16px/1.6 var(--body);overflow-x:clip;-webkit-font-smoothing:antialiased}
 body.lock{overflow:hidden}
 a{color:inherit;text-decoration:none}button{font:inherit;color:inherit;background:none;border:0;cursor:pointer;padding:0}
 img,svg{display:block;max-width:100%}
@@ -41,7 +41,7 @@ img,svg{display:block;max-width:100%}
 <!-- ============ PRELOADER ============ -->
 <style>
 #pre{position:fixed;inset:0;z-index:200;display:grid;place-items:center;pointer-events:all}
-#pre .pn{position:absolute;left:0;right:0;height:50.5%;background:var(--k) var(--paper);transition:transform 1.1s var(--ease)}
+#pre .pn{position:absolute;left:0;right:0;height:50.5%;background-color:var(--k);background-image:var(--paper);transition:transform 1.1s var(--ease)}
 #pre .pn.t{top:0}#pre .pn.b{bottom:0}
 #pre.done .pn.t{transform:translateY(-100%)}#pre.done .pn.b{transform:translateY(100%)}
 #pre.done .pc{opacity:0;transform:scale(.96)}
@@ -91,7 +91,7 @@ nav.top.hide{transform:translateY(-110%)}
 .burger i{position:absolute;left:14px;right:14px;height:1.5px;background:currentColor;transition:transform .5s var(--out),top .5s var(--out)}
 .burger i:nth-child(1){top:19px}.burger i:nth-child(2){top:27px}
 .menu-open .burger i:nth-child(1){top:23px;transform:rotate(45deg)}.menu-open .burger i:nth-child(2){top:23px;transform:rotate(-45deg)}
-#ov{position:fixed;inset:0;z-index:105;background:var(--k) var(--paper);color:var(--w);clip-path:circle(0 at calc(100% - 48px) 44px);transition:clip-path .9s var(--ease);display:flex;flex-direction:column;justify-content:center;padding:100px max(6vw,20px) 40px}
+#ov{position:fixed;inset:0;z-index:105;background-color:var(--k);background-image:var(--paper);color:var(--w);clip-path:circle(0 at calc(100% - 48px) 44px);transition:clip-path .9s var(--ease);display:flex;flex-direction:column;justify-content:center;padding:100px max(6vw,20px) 40px}
 .menu-open #ov{clip-path:circle(150% at calc(100% - 48px) 44px)}
 #ov a.big{display:block;font:700 clamp(46px,13vw,100px)/.95 var(--disp);letter-spacing:-.05em;overflow:hidden}
 #ov a.big span{display:inline-block;transform:translateY(110%);transition:transform .8s var(--out)}
@@ -339,7 +339,7 @@ nav.top.hide{transform:translateY(-110%)}
 .filters button:hover{border-color:var(--w);color:var(--w)}
 .filters button[aria-pressed=true]{background:var(--r);border-color:var(--r);color:#fff}
 .filters button[aria-pressed=true] sup{color:#fff}
-.sample{color:#6b6b6b;margin:-28px 0 34px}
+.wdesc{margin:-24px 0 40px;max-width:68ch;color:#6e6e6e;font-size:17px;min-height:1px}.wdesc:empty{margin:-46px 0 0}
 .grid{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:clamp(18px,2.4vw,36px) clamp(14px,2vw,28px);transition:opacity .4s}
 .grid.fading{opacity:0}
 .card{position:relative;grid-column:span var(--s,6);margin-top:var(--mt,0)}
@@ -374,7 +374,7 @@ nav.top.hide{transform:translateY(-110%)}
     <p>A selection of visual identities, campaigns, digital experiences, and creative experiments.</p>
   </div>
   <div class="filters" id="filters" role="group" aria-label="Filter projects"></div>
-  <p class="sample mono">Project visuals and write-ups are placeholders — add images in work/&lt;project&gt;/ and edit the text in PROJECTS.</p>
+  <p class="wdesc" id="wdesc" aria-live="polite"></p>
   <div class="grid" id="grid"></div>
 </section>
 
@@ -406,6 +406,7 @@ nav.top.hide{transform:translateY(-110%)}
 <section class="exp light wrap" id="expertise" data-bg="light">
   <p class="mono" style="color:#777;margin:0 0 18px">(03) Expertise</p>
   <h2>WHAT I DO<span class="red">.</span></h2>
+  <p style="margin:-26px 0 46px;max-width:52ch;font-size:clamp(17px,1.5vw,21px);color:#6e6e6e">I combine strategic thinking, art direction, and sharp execution to turn early ideas into fully realized visuals, start to finish.</p>
   <div id="svcs"></div>
 </section>
 <div class="prev" id="prev" aria-hidden="true"></div>
@@ -579,7 +580,7 @@ footer .fn{font:700 clamp(46px,12.4vw,220px)/.8 var(--disp);letter-spacing:-.07e
 
 <!-- ============ PROJECT OVERLAY ============ -->
 <style>
-#pv{position:fixed;inset:0;z-index:150;background:var(--k) var(--paper);color:var(--w);overflow-y:auto;overscroll-behavior:contain;visibility:hidden;clip-path:inset(50% 50% 50% 50%)}
+#pv{position:fixed;inset:0;z-index:150;background-color:var(--k);background-image:var(--paper);color:var(--w);overflow-y:auto;overscroll-behavior:contain;visibility:hidden;clip-path:inset(50% 50% 50% 50%)}
 #pv.open{visibility:visible}
 #pv .bar{position:sticky;top:0;z-index:5;display:flex;justify-content:space-between;align-items:center;gap:12px;padding:16px max(4vw,18px);background:rgba(244,242,236,.95);border-bottom:1px solid rgba(0,0,0,.07)}
 #pv .bar .nv{display:flex;gap:8px}
@@ -595,7 +596,7 @@ footer .fn{font:700 clamp(46px,12.4vw,220px)/.8 var(--disp);letter-spacing:-.07e
 .pvmeta dt{color:var(--g);margin-bottom:6px}.pvmeta dd{margin:0}
 .pvtxt{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(20px,3vw,50px);padding:clamp(40px,6vw,90px) max(4vw,18px)}
 .pvtxt h3,.proc h3{margin:0 0 12px;color:var(--r)}
-.pvtxt .wide{grid-column:span 2}.pvtxt .lead{font:500 clamp(22px,2.4vw,34px)/1.25 var(--disp);letter-spacing:-.02em;color:var(--w);max-width:30ch}
+.pvtxt .wide{grid-column:span 2}.pvtxt .about{margin-top:18px;max-width:62ch}.pvtxt .lead{font:500 clamp(22px,2.4vw,34px)/1.25 var(--disp);letter-spacing:-.02em;color:var(--w);max-width:30ch}
 .proc{padding:0 max(4vw,18px) clamp(40px,6vw,90px)}
 .proc ol{list-style:none;margin:18px 0 0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(20px,3vw,44px)}
 .proc li{border-top:1px solid var(--w);padding-top:18px}
@@ -606,7 +607,7 @@ footer .fn{font:700 clamp(46px,12.4vw,220px)/.8 var(--disp);letter-spacing:-.07e
 .pvg{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:clamp(12px,1.6vw,22px);padding:0 max(4vw,18px) clamp(40px,6vw,90px)}
 .pvg>div{overflow:hidden;background:#eee}
 .pvg svg{width:100%;height:auto}
-.pvg .cap{padding:10px 0;color:var(--g);background:var(--k)}
+.pvg .cap{padding:12px 0 4px;margin:0;color:#6e6e6e;background:var(--k);font-size:15px}
 .rot{animation:rot 9s linear infinite;transform-style:preserve-3d}
 @keyframes rot{0%{transform:perspective(900px) rotateY(-28deg)}50%{transform:perspective(900px) rotateY(28deg)}100%{transform:perspective(900px) rotateY(-28deg)}}
 .pvnext{display:block;padding:clamp(40px,6vw,90px) max(4vw,18px);border-top:1px solid #e2e2e2;background:var(--c);color:var(--w)}
@@ -649,47 +650,55 @@ const CATN={social:"Social Media",branding:"Branding",printing:"Printing"};
 // con: one-line concept · think: [title, text] x3 — HOW YOU THOUGHT ABOUT IT · del: deliverables
 // Images: put work/<slug>/cover.jpg and work/<slug>/1.jpg … 12.jpg next to index.html (slug = name in lower-case-with-dashes)
 const P=[
- {t:"Bazooka Fried Chicken",k:"social",s:7,r:[16,10],pal:["#c8102e","#ffcc00","#1a1a1a","#fff3d6"],
-  con:"Social content built to make people hungry in the first second — crunch, heat and loud, confident type.",
-  think:[["Research","Fried chicken is sold on the feed in a split second, so I studied what stops the scroll in the category: tight product close-ups, bold offers and one clear message per post."],["The idea","Treat the name as the attitude. Bazooka means impact, so the layouts use explosive compositions, dynamic angles and punchy headlines that feel like a blast."],["Execution","A template system for offers, new items and seasonal moments, so the brand can post often while the feed still looks like one campaign."]],
-  del:["Feed posts","Stories","Offer & menu posts","Reel covers"]},
+ {t:"Bazooka Fried Chicken",k:"social",s:7,r:[16, 10],pal:["#c8102e", "#ffcc00", "#1a1a1a", "#fff3d6"],
+  con:"One of the biggest fried chicken names across the Gulf and Egypt, built on a simple promise: chicken that hits hard on flavor, every single time.",
+  about:"But Bazooka is more than great chicken. It has a face, and his name is Zooka. As the brand's own character, Zooka brings personality to everything Bazooka does \u2014 fun, loud and full of attitude, just like the food he represents. Where many brands are known only for their logo, Bazooka is known for a character people actually remember.",
+  think:[["Overview", "Bazooka is a fried chicken brand known for serving crispy, juicy, flavor-packed chicken that keeps customers coming back for more."], ["Concept", "The identity is built around impact: great taste should hit hard from the very first bite. Like its name, Bazooka is bold, loud, and impossible to ignore \u2014 a brand about a flavor experience people can't resist."], ["Social media approach", "Content that makes people hungry instantly: mouth-watering visuals, close-ups of crispy, juicy chicken and messaging that triggers appetite \u2014 keeping the brand on people's minds and turning cravings into orders."]],
+  del:["Social media posts", "Campaign key visuals", "Character-led content"]},
  {t:"4T1 Developments",k:"branding",s:5,mt:"120px",r:[4,5],pal:["#0b1f3a","#c8a96a","#f5f1e8","#1f3b63"],
   con:"An identity for a property developer that needs to feel solid, trustworthy and premium from the first look.",
   think:[["Research","Looked at how developers in the region present themselves — most share the same skylines and gold. The goal was premium, but recognisable on its own."],["The idea","Use the name itself as the core of the mark, with a structured, architectural feel that suggests planning, precision and long-term value."],["Execution","A full system — logo, colours, typography and applications — that works on hoardings, brochures, sales centres and social media alike."]],
   del:["Logo & monogram","Colour & typography","Stationery","Brand applications"]},
- {t:"Pearl",k:"social",s:5,r:[4,5],pal:["#0b3d91","#e6f0ff","#ffffff","#7fb2ff"],
-  con:"A social presence that keeps Pearl instantly recognisable in every post — clean, consistent and on-brand.",
-  think:[["Research","Started from the existing brand — logo, colours and tone of voice — to define what must stay fixed in every single post."],["The idea","Let the product and the brand colour lead, with simple layouts so each message reads instantly on a small screen."],["Execution","A flexible set of post and story templates that keeps campaigns consistent month after month."]],
-  del:["Feed posts","Stories","Campaign visuals"]},
- {t:"Aljazeera Perfume",k:"social",s:7,mt:"-60px",r:[16,10],pal:["#0e0e0e","#c9a45c","#f4ead5","#5c4521"],
-  con:"Luxury fragrance content where the bottle and the mood of each scent do the talking.",
-  think:[["Research","A scent can't be seen, so the real challenge was making it visible — through light, colour and texture that match each perfume's character."],["The idea","Pair every bottle with its own mood palette, plus elegant Arabic–English typography that respects the brand's heritage."],["Execution","Bilingual post and story templates with careful product retouching, ready for launches, occasions and offers."]],
-  del:["Product posts","Bilingual stories","Occasion campaigns"]},
- {t:"Gryld",k:"social",s:12,r:[21,9],vid:1,pal:["#1c1c1c","#ff6a13","#f3e9dc","#8c3b0f"],
-  con:"Fire, smoke and grill marks — a feed that sells the flame-grilled experience before the first bite.",
-  think:[["Research","Grill food lives on texture and heat, so I looked for the moments that make people crave it: char, steam and the sizzle."],["The idea","Build the look on dark, smoky backgrounds with warm fire accents, so every product shot glows like it just left the grill."],["Execution","Menu highlights, combos and offer posts designed as one consistent series, with formats for feed, stories and reels."]],
-  del:["Feed posts","Stories","Menu highlights","Reel covers"]},
+ {t:"Pearl",k:"social",s:5,r:[4, 5],pal:["#0b3d91", "#e6f0ff", "#ffffff", "#7fb2ff"],
+  con:"A trusted name in home cleaning across Qatar, Kuwait and the UAE \u2014 fabric detergents, dishwashing liquids, softeners and washing powders families rely on every day.",
+  about:"What sets Pearl apart isn't just the performance, it's the identity built around it. Inspired by the pearl \u2014 a symbol of purity, care, and quiet elegance \u2014 every design is crafted with clean typography, soft gradients, and a fresh red palette, making Pearl instantly recognizable the moment someone sees a post.",
+  think:[["Overview", "Pearl offers a full range of fabric detergents, dishwashing liquids, fabric softeners, and washing powders, designed to bring cleanliness and care into every home."], ["Concept", "Inspired by the pearl: purity, care and quiet elegance. A brand that isn't just about cleaning, but about protecting and preserving what matters most in every home."], ["Social media approach", "Fresh, original concepts with a distinct creative direction. Every post is built around one product, so its look fits what that product does best \u2014 and together the posts feel like one recognizable family."]],
+  del:["Social media posts", "Product key visuals"]},
+ {t:"Al Jazeera Perfumes",k:"social",s:7,mt:"-60px",r:[16, 10],pal:["#0e0e0e", "#c9a45c", "#f4ead5", "#5c4521"],
+  con:"A Qatari fragrance house founded in 1998, with more than 25 years of heritage in luxury perfumery.",
+  about:"From its roots in Doha, Al Jazeera Perfumes has grown into an international presence across Qatar, the GCC and Europe, with more than 200 signature creations and over 30 boutiques \u2014 a balance between Middle Eastern heritage and contemporary luxury.",
+  think:[["Overview", "A Qatari fragrance house with a legacy built on heritage, craftsmanship and contemporary luxury, extending from Doha to an international audience."], ["Concept", "A visual direction that bridges the richness of Middle Eastern perfumery with a refined, contemporary global aesthetic."], ["Identity", "Rooted in Qatari heritage, expressed through luxury, a distinctive fragrance culture and a modern international presence."]],
+  del:["Event invitations", "Campaign key visuals"],
+  caps:["Astronaut \u2014 Some invitations follow the rules. Ours breaks them. Held by an astronaut against the vastness of space, the perfume speaks a language of beauty that knows no boundaries.", "Maha Animal \u2014 Where the Arabian desert meets French elegance: Qatar's iconic wildlife and endless sands on the world stage, inviting guests to a fragrance story only Qatar could tell."]},
+ {t:"Gryld",k:"social",s:12,r:[4,5],pal:["#1c1c1c", "#ff6a13", "#f3e9dc", "#8c3b0f"],
+  con:"One of Qatar's fastest-rising restaurant brands, built around roasted chicken, warak enab and fresh salads like beet hummus.",
+  about:"What sets Gryld apart is its bold, warm visual identity \u2014 an orange and beige palette paired with strong typography that reflects the energy and authenticity of the brand. Every design is crafted to feel fresh, confident, and instantly recognizable in a competitive market.",
+  think:[["Overview", "Gryld is a rising restaurant brand from Qatar. Though still new to the scene, it has quickly created real buzz and a growing, loyal following."], ["Concept", "Inspired by fire and flavor \u2014 warmth, tradition and honest cooking. A brand about a bold, memorable experience with every bite."], ["Social media approach", "Bold typography, warm textures and a rich orange-and-beige palette create an energetic, authentic and unmistakable presence."]],
+  del:["Social media posts", "Campaign visuals", "Packaging in context"]},
  {t:"Gerges Lawendy Obesity & Thinness",k:"branding",s:4,r:[4,5],pal:["#0f766e","#ffffff","#99f6e4","#134e4a"],
   con:"A medical brand for an obesity and thinness clinic — caring and professional, never cold or judgemental.",
   think:[["Research","Patients arrive sensitive about their weight, so the brand had to build trust and comfort before it said anything medical."],["The idea","Balance and transformation became the core idea, expressed through calm colours and a clean, reassuring visual language."],["Execution","Logo, colour system and templates for the clinic, prescriptions and social media, keeping a doctor's credibility with a human tone."]],
   del:["Logo","Colour & type","Clinic stationery","Social templates"]},
- {t:"Salmeen",k:"social",s:8,mt:"60px",r:[16,10],pal:["#2d6a4f","#f1faee","#d8f3dc","#081c15"],
-  con:"A consistent social identity that gives Salmeen one clear, confident voice across every platform.",
-  think:[["Research","Reviewed the brand's audience and previous content to understand what works and where the feed lacked consistency."],["The idea","Define a few strong visual rules — colour, layout and type — and repeat them so the brand is recognised before the name is read."],["Execution","A library of post and story templates for regular content, offers and occasions."]],
-  del:["Feed posts","Stories","Occasion posts"]},
- {t:"Mishakik",k:"social",s:6,r:[1,1],pal:["#7f1d1d","#f59e0b","#fef3c7","#1c1917"],
-  con:"Street-food energy for a grill brand — smoky, warm and full of local character.",
-  think:[["Research","Mishakik is about the street-grill culture and its flavour, so the content needed to feel authentic and local, not corporate."],["The idea","Warm, rich colours, bold Arabic-friendly typography and close-up food shots that bring the grill's energy to the screen."],["Execution","Recurring post formats for menu items, offers and occasions, so the feed stays lively and consistent."]],
-  del:["Feed posts","Stories","Menu & offer posts"]},
+ {t:"Salmeen",k:"social",s:8,mt:"60px",r:[16, 10],pal:["#2d6a4f", "#f1faee", "#d8f3dc", "#081c15"],
+  con:"A fresh new name in Qatar's fragrance scene: musk sprays in distinct scents that are strong, long-lasting and unmistakable.",
+  about:"What sets Salmeen apart isn't just the fragrance, it's the visual identity built around it. Each post is made around its own product and scent, making the brand instantly recognizable \u2014 a strong, scroll-stopping presence that keeps it top of mind.",
+  think:[["Overview", "Salmeen has only just begun its journey in Qatar, yet its products are already selling well and winning people over."], ["Concept", "Instant recognition: a strong presence is impossible to ignore, whether it's a scent in the air or a design on the screen. Each scent has its own character \u2014 and its own visual world."], ["Social media approach", "Every post is designed around a specific product, so its colors, mood and composition reflect that scent's personality. Together they feel like one family that says \u201cthis is Salmeen.\u201d"]],
+  del:["Product posts", "Collection visuals"]},
+ {t:"Mashakik",k:"social",s:6,r:[4, 5],pal:["#7f1d1d", "#f59e0b", "#fef3c7", "#1c1917"],
+  con:"One of Qatar's fastest-rising restaurant brands \u2014 grills, burgers and pasta that keep customers coming back for more.",
+  about:"In just two years, Mashakik has created real buzz across Qatar. What sets it apart isn't just the taste \u2014 it's the visual identity built around it: fresh, original ideas and a distinct creative direction that make every post instantly recognizable.",
+  think:[["Overview", "Mashakik is a two-year-old restaurant brand from Qatar, known for bold flavors and consistently satisfying food."], ["Concept", "Instant recognition: strong, distinctive visuals make a brand impossible to ignore \u2014 a unique identity that immediately tells people \u201cthis is Mashakik.\u201d"], ["Social media approach", "Fresh, original concepts and eye-catching visuals with a distinct creative direction, so every post is recognized at a glance \u2014 bold, fresh and scroll-stopping."]],
+  del:["Social media posts", "Menu & offer visuals", "Catering campaign"]},
  {t:"Pizzata",k:"branding",s:6,mt:"90px",r:[4,5],pal:["#d62828","#f7e8c8","#2a9d8f","#1d1d1d"],
   con:"A playful, appetite-first identity for a pizza brand that people remember and want to share.",
   think:[["Research","The pizza market is crowded with the same red-and-green look, so the brand needed its own personality to stand out."],["The idea","Fun, warmth and sharing: a friendly mark and a lively colour palette that feel as good as the first slice."],["Execution","Logo, packaging-ready graphics, menu and social templates — one system across the box, the shop and the feed."]],
   del:["Logo","Colour & type","Pizza box & menu","Social templates"]},
- {t:"Jeanzy",k:"social",s:5,r:[4,5],pal:["#1e3a5f","#f5f5f5","#8fb8de","#0d1b2a"],
-  con:"A fashion feed with denim at its core — styled looks, real texture and a confident, young voice.",
-  think:[["Research","Fashion audiences scroll fast and judge style instantly, so every post needed to look like an editorial, not an ad."],["The idea","Let the fabric lead: denim tones, clean layouts and editorial type that make each look feel styled and desirable."],["Execution","Templates for new arrivals, collections and offers that keep the feed polished and on-brand."]],
-  del:["Feed posts","Stories","Collection launches"]},
- {t:"InMap",k:"branding",s:7,mt:"-40px",r:[16,10],pal:["#0f7ae2","#ffffff","#22c55e","#0b1b33"],
+ {t:"Jeanzy",k:"social",s:5,r:[4, 5],pal:["#1e3a5f", "#f5f5f5", "#8fb8de", "#0d1b2a"],
+  con:"A trend-driven denim brand and manufacturer for the generation that lives for style \u2014 men and women aged 18 to 35 who want a statement, not just jeans.",
+  about:"From bold streetwear-inspired styles to timeless everyday essentials, Jeanzy offers something for every mood and moment. Built on craftsmanship and an eye for what's next, it's about giving a generation the confidence to wear their identity.",
+  think:[["Overview", "Jeanzy is built on precision, durability and authentic craftsmanship \u2014 jeans made to move with you."], ["Concept", "Inspired by raw denim, a fabric known for its strength, character and ability to age with the wearer: quality, resilience and honest craftsmanship."], ["Identity", "Bold typography, industrial-inspired details and a rich indigo-and-earth-tone palette create a strong, authentic and timeless presence."]],
+  del:["Social media posts", "Promo & sale campaigns"]},
+ {t:"InMap",k:"branding",s:7,mt:"-40px",r:[4,5],pal:["#0f7ae2","#ffffff","#22c55e","#0b1b33"],
   con:"A clear, modern identity built around the idea of finding your way.",
   think:[["Research","Explored how people think about location and direction, and what makes a brand in this space feel simple and reliable."],["The idea","The pin and the path became the core shapes, combined with a clean wordmark so the brand reads instantly at any size."],["Execution","Logo, colour system and applications for digital screens, social media and print."]],
   del:["Logo","Colour & type","App & social applications"]}
@@ -717,12 +726,12 @@ function art(p,variant=0,ratio){
     s+=`<path d="M${cx-R*.55} ${cy-R*.5} L${cx} ${cy+R*.55} L${cx+R*.55} ${cy-R*.5}" fill="none" stroke="${b}" stroke-width="${m*.05}" stroke-linejoin="bevel"/>`;
     s+=`<circle cx="${cx+R*.9}" cy="${cy-R*.9}" r="${m*.03}" fill="${c==="#f5f5f5"?b:c}"/>`;
     [b,c,d].forEach((col,i)=>s+=`<rect x="${W*.06+i*W*.1}" y="${H*.86}" width="${W*.08}" height="${H*.07}" fill="${col}" stroke="${b}" stroke-opacity=".2"/>`);
-    s+=`<text x="${W*.94}" y="${H*.93}" text-anchor="end" fill="${b}" style="${F};font-size:${m*.07}px;letter-spacing:-2px">${esc(p.c||p.t).toUpperCase()}</text>`;
+    s+=`<text x="${W*.94}" y="${H*.93}" text-anchor="end" fill="${b}" style="${F};font-size:${m*.07}px;letter-spacing:-2px">${esc((p.c||p.t).split(" ").slice(0,2).join(" ")).toUpperCase()}</text>`;
   }else if(k==="advertising"){
     s+=`<rect width="${W}" height="${H}" fill="${a}"/><rect y="${H*.68}" width="${W}" height="${H*.32}" fill="${b}"/>`;
     s+=`<g class="mv" style="transform-origin:${W*.66}px ${H*.5}px"><path d="M${W*.42} ${H*.62} Q${W*.5} ${H*.3} ${W*.72} ${H*.36} L${W*.9} ${H*.5} Q${W*.92} ${H*.66} ${W*.8} ${H*.66} Z" fill="${c}"/><path d="M${W*.42} ${H*.62} L${W*.82} ${H*.66}" stroke="${d}" stroke-width="${m*.04}"/><circle cx="${W*.66}" cy="${H*.44}" r="${m*.025}" fill="${b}"/></g>`;
     s+=`<text x="${W*.05}" y="${H*.3}" fill="${b}" style="${F};font-size:${m*.2}px;letter-spacing:-6px">${esc(p.t.split(" ").slice(0,2).join(" ")).toUpperCase()}</text>`;
-    s+=`<text x="${W*.05}" y="${H*.86}" fill="${c}" style="font:500 ${m*.045}px JetBrains Mono,monospace">${esc(p.c||p.t).toUpperCase()} — ${v?"OUT OF HOME":"KEY VISUAL"}</text>`;
+    s+=`<text x="${W*.05}" y="${H*.86}" fill="${c}" style="font:500 ${m*.045}px JetBrains Mono,monospace">${esc((p.c||p.t).split(" ").slice(0,2).join(" ")).toUpperCase()} — ${v?"OUT OF HOME":"KEY VISUAL"}</text>`;
   }else if(k==="packaging"){
     s+=`<rect width="${W}" height="${H}" fill="${c}"/><ellipse cx="${W*.5}" cy="${H*.88}" rx="${m*.3}" ry="${m*.04}" fill="${b}" opacity=".25"/>`;
     const jw=m*.42,jh=m*.62,x=W*.5-jw/2,y=H*.86-jh;
@@ -876,20 +885,21 @@ const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.targ
 $$(".rv").forEach(el=>io.observe(el));
 
 /* ================= REAL IMAGES (work/<slug>/cover.jpg, 1.jpg …) ================= */
-const IMG={};
+const IMG={},DIM={};
 const slug=p=>p.t.toLowerCase().replace(/&/g,"and").replace(/[^a-z0-9]+/g,"-").replace(/^-|-$/g,"");
 const cover=p=>`work/${slug(p)}/cover.jpg`;
-function probe(src){if(src in IMG)return Promise.resolve(IMG[src]);return new Promise(r=>{const i=new Image();i.onload=()=>{IMG[src]=src;r(src)};i.onerror=()=>{IMG[src]=null;r(null)};i.src=src})}
+function probe(src){if(src in IMG)return Promise.resolve(IMG[src]);return new Promise(r=>{const i=new Image();i.onload=()=>{IMG[src]=src;DIM[src]=i.naturalWidth/i.naturalHeight;r(src)};i.onerror=()=>{IMG[src]=null;r(null)};i.src=src})}
 const imgTag=(src,alt,x="")=>`<img src="${esc(src)}" alt="${esc(alt)}" loading="lazy" style="width:100%;height:auto;display:block;${x}">`;
 
 /* ================= WORKS grid + filter ================= */
 let cat="all";
+const WDESC={social:"In a feed full of noise, great design is what makes people stop. I create social media content that's bold, clear, and built with intention — never just decoration. Each design connects visual impact with strategic thinking, turning simple posts into a consistent brand experience."};
 $("#filters").innerHTML=CATS.map(([k,n])=>`<button type="button" data-k="${k}" aria-pressed="${k==="all"}">${n}<sup>${k==="all"?P.length:P.filter(p=>p.k===k).length}</sup></button>`).join("");
 function visible(){return cat==="all"?P:P.filter(p=>p.k===cat)}
 function renderGrid(){
   const list=visible();
   $("#grid").innerHTML=list.length?list.map((p,j)=>{
-    const sp=cat==="all"?p.s:[7,5,5,7,12][j%5], mt=cat==="all"?(p.mt||0):0;
+    const sp=4, mt=["0px","90px","30px"][j%3];
     return `<article class="card${p.vid?" vid":""}" style="--s:${sp};--mt:${mt}">
       <div class="frame"><div class="tilt">${p.ai?'<span class="badge mono">AI-assisted</span>':""}<div class="art">${art(p)}</div></div><div class="more">${esc(p.con)}</div></div>
       <div class="info"><div><span class="num mono">(${String(p.i+1).padStart(2,"0")})</span><h3><span>${esc(p.t)}</span></h3><div class="sub mono">${CATN[p.k]}${p.y?" · "+p.y:""}</div></div><span class="arw" aria-hidden="true">↗</span></div>
@@ -903,7 +913,7 @@ function tilt(c){const t=c.querySelector(".tilt");
   c.addEventListener("pointerleave",()=>t.style.transform="")}
 renderGrid();
 $("#filters").addEventListener("click",e=>{const b=e.target.closest("button");if(!b||b.dataset.k===cat)return;
-  cat=b.dataset.k;$$("#filters button").forEach(x=>x.setAttribute("aria-pressed",x===b));
+  cat=b.dataset.k;$$("#filters button").forEach(x=>x.setAttribute("aria-pressed",x===b));$("#wdesc").textContent=WDESC[cat]||"";
   const g=$("#grid");g.classList.add("fading");setTimeout(()=>{renderGrid();g.classList.remove("fading")},reduce?0:380)});
 
 /* ================= PROJECT OVERLAY ================= */
@@ -923,14 +933,14 @@ function fillPV(i){
   $("#pvBody").innerHTML=`<div class="pvhero">${art(p,0,[16,9])}</div>
    <div class="pvt"><span class="mono red">${CATN[p.k]}${p.ai?" · AI-assisted · Self-initiated":""}</span><h2 id="pvTitle">${esc(p.t)}<span class="red">.</span></h2>
    <dl class="pvmeta mono"><div><dt>Client</dt><dd>${esc(p.c||p.t)}</dd></div><div><dt>Category</dt><dd>${CATN[p.k]}</dd></div><div><dt>Scope</dt><dd>${esc(p.del.slice(0,2).join(" · "))}</dd></div><div><dt>Role</dt><dd>Design & art direction</dd></div></dl></div>
-   <div class="pvtxt"><div class="wide"><h3 class="mono">Creative concept</h3><p class="lead">${esc(p.con)}</p></div><div><h3 class="mono">Deliverables</h3><ul>${p.del.map(o=>`<li>${esc(o)}</li>`).join("")}</ul></div></div>
+   <div class="pvtxt"><div class="wide"><h3 class="mono">Creative concept</h3><p class="lead">${esc(p.con)}</p>${p.about?`<p class="about">${esc(p.about)}</p>`:""}</div><div><h3 class="mono">Deliverables</h3><ul>${p.del.map(o=>`<li>${esc(o)}</li>`).join("")}</ul></div></div>
    <div class="proc"><h3 class="mono">How I approached it</h3><ol>${(p.think||[]).map(([a,b],j)=>`<li><span class="mono">0${j+1}</span><b>${esc(a)}</b><p>${esc(b)}</p></li>`).join("")}</ol></div>
    <div class="pvg">${gallery(p)}</div>
    <a href="#" class="pvnext" data-goto="${n.i}" data-cursor="NEXT"><span class="mono">Next project</span><b>${esc(n.t)} →</b></a>`;
   pv.scrollTop=0;
   const me=i;
   probe(cover(p)).then(src=>{if(src&&cur_i===me)$("#pvBody .pvhero").innerHTML=imgTag(src,p.t,"max-height:92vh;object-fit:contain")});
-  Promise.all(Array.from({length:12},(_,j)=>probe(`work/${slug(p)}/${j+1}.jpg`))).then(r=>{const ok=r.filter(Boolean);if(!ok.length||cur_i!==me)return;const sp=[12,6,6,4,4,4,8,4];$("#pvBody .pvg").innerHTML=ok.map((s,j)=>`<div style="grid-column:span ${sp[j%sp.length]}">${imgTag(s,p.t+" — image "+(j+1))}</div>`).join("")});
+  Promise.all(Array.from({length:12},(_,j)=>probe(`work/${slug(p)}/${j+1}.jpg`))).then(r=>{const ok=r.filter(Boolean);if(!ok.length||cur_i!==me)return;const wide=s=>DIM[s]>1.2,n=ok.length;$("#pvBody .pvg").innerHTML=ok.map((s,j)=>{const sp=wide(s)?12:(n===2?6:4);const cap=p.caps&&p.caps[j];return `<div style="grid-column:span ${sp}">${imgTag(s,p.t+" — design "+(j+1))}${cap?`<p class="cap">${esc(cap)}</p>`:""}</div>`}).join("")});
 }
 function rectClip(el){const r=el.getBoundingClientRect();return `inset(${r.top}px ${innerWidth-r.right}px ${innerHeight-r.bottom}px ${r.left}px)`}
 function openPV(i,fromEl){
